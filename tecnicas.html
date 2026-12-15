@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Técnicas Culinárias — Minhas Receitas</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--text:#0a0a0a;--mut:#707070;--line:#e5e5e5;--strong:#b5b5b5;--soft:#f5f5f5;--green:#5fd543}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 "Instrument Sans",system-ui,sans-serif;color:var(--text);background:#fff}
+/* ── Sidebar ── */
+aside{position:fixed;inset:0 auto 0 0;width:250px;background:#fafafa;border-right:1px solid var(--line);padding:16px 10px;display:flex;flex-direction:column;gap:8px;z-index:10}
+.logo{font-weight:700;font-size:19px;text-transform:uppercase;padding:0 2px 8px;color:inherit;text-decoration:none}
+.search{width:100%;height:34px;border:0;border-radius:99px;background:var(--soft);padding:0 14px;font-size:14px}
+.nav{display:block;width:100%;text-align:left;padding:5px 10px;border-radius:8px;font-size:14px;text-decoration:none;color:inherit}
+.nav:hover,.nav.on{background:var(--soft);font-weight:600}
+/* ── Layout ── */
+main{margin-left:250px}
+header{min-height:60px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:8px 32px}
+header h1{font-size:20px}
+.pw{max-width:900px;padding:36px 32px 96px}
+/* ── Jump nav ── */
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:48px}
+.jump a{height:32px;padding:0 16px;border:1px solid var(--line);border-radius:99px;font-size:13px;font-weight:500;text-decoration:none;color:var(--mut);display:inline-flex;align-items:center;transition:border-color .15s,color .15s}
+.jump a:hover{border-color:var(--text);color:var(--text)}
+/* ── Sections ── */
+.tc-sec{margin-bottom:64px;scroll-margin-top:24px}
+.tc-sec-h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--strong);padding-bottom:12px;margin-bottom:8px;border-bottom:2px solid var(--text)}
+.tc-intro{color:var(--mut);line-height:1.75;margin-top:16px;margin-bottom:28px;max-width:680px}
+/* ── Efeitos do Calor — cards ── */
+.ef-cards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ef-card{background:#fff;padding:20px 22px}
+.ef-card h3{font-size:15px;font-weight:700;margin-bottom:2px}
+.ef-tag{font-size:12px;color:var(--strong);margin-bottom:8px}
+.ef-card p{font-size:14px;color:var(--mut);line-height:1.7}
+strong{font-weight:600;color:var(--text)}
+/* ── Métodos de Cocção ── */
+.method{display:grid;grid-template-columns:1fr;gap:28px;padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:24px}
+.method.has-img{grid-template-columns:1fr 300px}
+.method:last-child{border-bottom:0}
+.method-letter{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--soft);font-size:12px;font-weight:700;color:var(--mut);margin-bottom:10px}
+.method-body h3{font-size:18px;font-weight:700;margin-bottom:12px;line-height:1.3}
+.method-body p{color:var(--mut);line-height:1.75;margin-bottom:10px;font-size:15px}
+.method-body p:last-child{margin-bottom:0}
+.method-fig{border-radius:14px;overflow:hidden;background:var(--soft);box-shadow:0 2px 20px rgba(0,0,0,.07);align-self:start}
+.method-fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
+/* ── Auxiliares ── */
+.aux-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:4px}
+.aux-card{background:var(--soft);border-radius:14px;padding:22px}
+.aux-card h3{font-size:15px;font-weight:700;margin-bottom:8px}
+.aux-card p{font-size:14px;color:var(--mut);line-height:1.7}
+/* ── Contemporâneos ── */
+.cont-list{display:flex;flex-direction:column;gap:0}
+.cont-item{display:grid;grid-template-columns:1fr 260px;gap:28px;padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:24px;align-items:start}
+.cont-item:last-child{border-bottom:0}
+.cont-item h3{font-size:17px;font-weight:700;margin-bottom:12px;line-height:1.3}
+.cont-item p{font-size:15px;color:var(--mut);line-height:1.75;margin-bottom:10px}
+.cont-item p:last-child{margin-bottom:0}
+.cont-fig{border-radius:14px;overflow:hidden;background:var(--soft);box-shadow:0 2px 20px rgba(0,0,0,.07)}
+.cont-fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
+/* ── Aromáticos ── */
+.arom-intro{color:var(--mut);font-size:15px;line-height:1.75;margin-top:16px;margin-bottom:20px;max-width:600px}
+.arom-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.arom-card{background:#fff;padding:20px 22px}
+.arom-card.full{grid-column:1/-1}
+.arom-card h3{font-size:15px;font-weight:700;margin-bottom:8px}
+.arom-card p{font-size:14px;color:var(--mut);line-height:1.65}
+.arom-card ul{font-size:14px;color:var(--mut);padding-left:18px;line-height:1.75}
+.arom-card p+ul,.arom-card ul+p{margin-top:8px}
+.arom-fig{float:right;width:140px;margin:0 0 10px 16px;border-radius:10px;overflow:hidden;background:var(--soft)}
+.arom-fig img{width:100%;display:block}
+.arom-card::after{content:"";display:table;clear:both}
+/* ── Focus & misc ── */
+:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+/* ── Responsive ── */
+@media(max-width:850px){
+  aside{position:static;width:auto}
+  main{margin:0}
+  .pw{padding:24px 20px 64px}
+  .method,.method.has-img,.cont-item{grid-template-columns:1fr}
+  .method-fig,.cont-fig{order:-1}
+  .ef-cards{grid-template-columns:1fr}
+  .aux-cards{grid-template-columns:1fr}
+  .arom-grid{grid-template-columns:1fr}
+  .arom-card.full{grid-column:auto}
+  .arom-fig{width:110px}
+}
+</style>
+</head>
+<body>
+
+<aside>
+  <a class="logo" href="index.html">Minhas Receitas</a>
+  <input id="q" class="search" type="search" placeholder="Buscar técnica" aria-label="Buscar técnica">
+  <a class="nav" href="index.html">Receitas salgadas</a>
+  <a class="nav on" href="tecnicas.html">Técnicas culinárias</a>
+</aside>
+
+<main>
+  <header><h1>Técnicas culinárias</h1></header>
+  <div class="pw">
+
+    <nav class="jump" aria-label="Ir para seção">
+      <a href="#efeitos-do-calor">Efeitos do Calor</a>
+      <a href="#metodos-de-coccao">Métodos de Cocção</a>
+      <a href="#auxiliares">Auxiliares</a>
+      <a href="#contemporaneos">Contemporâneos</a>
+      <a href="#aromaticos">Aromáticos</a>
+    </nav>
+
+    <!-- ─────────────────────────────────────── -->
+    <section class="tc-sec" id="efeitos-do-calor">
+      <h2 class="tc-sec-h">Efeitos do Calor</h2>
+      <p class="tc-intro">Os alimentos são compostos basicamente de proteínas, carboidratos (amidos e açúcares), água, gordura e minerais. As mudanças de textura, formato, cor e sabor ocorrem quando o calor é aplicado a cada um desses componentes:</p>
+      <div class="ef-cards">
+        <div class="ef-card">
+          <h3>Proteínas</h3>
+          <p class="ef-tag">carne, ovos e laticínios</p>
+          <p>O termo próprio para a cocção da proteína é a <strong>coagulação</strong>. Ao cozinhar, a proteína perde umidade, encolhe e se torna firme. Carnes brancas, peixes e ovos não devem ser expostos a calor intenso e/ou prolongado — as moléculas de proteínas se rompem, deixando o alimento com textura borrachuda.</p>
+        </div>
+        <div class="ef-card">
+          <h3>Amido</h3>
+          <p class="ef-tag">&nbsp;</p>
+          <p>O termo próprio é a <strong>gelatinização</strong>. Quando o amido está em contato com um líquido e calor, suas moléculas se expandem. Se há partículas em meio líquido, o amido absorve o líquido e se expande, dando a impressão de que o líquido foi engrossado — o que chamamos de espessamento.</p>
+        </div>
+        <div class="ef-card">
+          <h3>Açúcar</h3>
+          <p class="ef-tag">&nbsp;</p>
+          <p>O termo preciso é a <strong>caramelização</strong>. Os alimentos sofrem alteração de sabor, cor (ficam dourados) e aroma. É o processo responsável pela maior parte dos sabores associados à cocção.</p>
+        </div>
+        <div class="ef-card">
+          <h3>Água</h3>
+          <p class="ef-tag">&nbsp;</p>
+          <p>A água evapora quando submetida ao calor. Quando a temperatura interna dos alimentos aumenta, as moléculas de água se evaporam, causando <strong>desidratação</strong> e perda de peso durante a cocção.</p>
+        </div>
+        <div class="ef-card" style="grid-column:1/-1">
+          <h3>Gordura</h3>
+          <p class="ef-tag">&nbsp;</p>
+          <p>Sua principal característica é a capacidade de <strong>reter calor</strong>, possibilitando o cozimento em altas temperaturas e favorecendo a caramelização. A gordura presente nos alimentos — como em uma posta de salmão — derrete, amaciando o alimento e dando-lhe sabor e umidade.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────── -->
+    <section class="tc-sec" id="metodos-de-coccao">
+      <h2 class="tc-sec-h">Métodos de Cocção</h2>
+      <p class="tc-intro">Uma vez conhecidas as maneiras de transmissão de calor e as características dos principais grupos de alimentos, passa-se aos métodos de cocção. Esses métodos devem ser vistos como fórmulas que, aplicadas a diferentes ingredientes, produzem resultados também diversos.</p>
+
+      <article class="method" id="cozimento-liquido">
+        <div class="method-body">
+          <div class="method-letter">a</div>
+          <h3>Cozimento em Líquido (Fervura)</h3>
+          <p>Consiste em submergir o alimento em meio aquoso (água, fundo, caldo) fervente, até que esteja apto para consumo. Podem ser adicionados temperos e outros ingredientes para melhorar o sabor.</p>
+          <p>A 100°C ocorre a fervura propriamente dita, indicada para vegetais, massas, raízes e algumas carnes. Alimentos mais sensíveis — peixes, frutos do mar, frutas e ovos — pedem <strong>fervura branda</strong>, pois a rápida movimentação da água pode quebrá-los.</p>
+        </div>
+      </article>
+
+      <article class="method has-img" id="cozimento-vapor">
+        <div class="method-body">
+          <div class="method-letter">b</div>
+          <h3>Cozimento no Vapor</h3>
+          <p>Consiste em submeter o alimento ao vapor da água ou de outros líquidos, com ou sem pressão. Ao atingir o alimento frio, o vapor condensa e libera calor. O alimento é cozinhado apenas com o vapor e deve ser disposto numa cesta especial ou superfície vazada, podendo ser coberto para acelerar o cozimento.</p>
+          <p>Este método é o que <strong>mais preserva os componentes nutricionais</strong>, a textura e o sabor dos alimentos.</p>
+        </div>
+        <figure class="method-fig">
+          <img src="metodos_de_coccao__0001_cozimento_no_vapor.jpg" alt="Cozimento no vapor">
+        </figure>
+      </article>
+
+      <article class="method has-img" id="pocher">
+        <div class="method-body">
+          <div class="method-letter">c</div>
+          <h3>Pocher ou Escalfar</h3>
+          <p>Cocção em pequena quantidade de líquido quente (água, leite, vinho), porém <strong>abaixo do ponto de ebulição (&lt;100°C)</strong>, sem utilização de tampa. Pode-se cozinhar à poché na água ou em um fundo.</p>
+          <p>Esta técnica varia conforme tempo e temperatura: o alimento pode (1) permanecer até quase ferver e ser retirado; (2) ser submerso e retirado rapidamente; ou (3) permanecer até ficar macio sem atingir a ebulição. O ovo poché é o exemplo clássico.</p>
+        </div>
+        <figure class="method-fig">
+          <img src="metodos_de_coccao__0007_escalfar.jpg" alt="Ovo poché">
+        </figure>
+      </article>
+
+      <article class="method has-img" id="grelhar">
+        <div class="method-body">
+          <div class="method-letter">d</div>
+          <h3>Grelhar</h3>
+          <p>Consiste na cocção através de chapa de metal quente colocada sobre brasas ou diretamente no fogão, podendo também ser sobre grelhas. O objetivo é fechar os poros do alimento e reter os seus sucos.</p>
+          <p>O calor radiante da grelha forma uma <strong>camada caramelizada</strong> e dá um sabor levemente defumado ao alimento — característica marcante desse método.</p>
+        </div>
+        <figure class="method-fig">
+          <img src="metodos_de_coccao__0006_grelhar.jpg" alt="Chapa de grelhar">
+        </figure>
+      </article>
+
+      <article class="method has-img" id="refogar">
+        <div class="method-body">
+          <div class="method-letter">e</div>
+          <h3>Refogar</h3>
+          <p>Utiliza a gordura e a água interna do alimento como meio — a transmissão do calor é por indução. O alimento deve ser aquecido na gordura em <strong>fogo alto</strong>, mexendo-se rapidamente.</p>
+          <p>A panela permanece destampada para que ocorra redução do suco liberado por evaporação e para que a cor do alimento se mantenha. Apesar da umidade liberada, é classificado como método de <strong>calor seco concentrante</strong>.</p>
+        </div>
+        <figure class="method-fig">
+          <img src="metodos_de_coccao__0005_refogar.jpg" alt="Refogado em panela">
+        </figure>
+      </article>
+
+      <article class="method has-img" id="saltear">
+        <div class="method-body">
+          <div class="method-letter">f</div>
+          <h3>Saltear ou Sauter</h3>
+          <p>Consiste em submeter o alimento, dividido em pequenas porções, à cocção por um curto período de tempo com pouca gordura e fogo alto. Os alimentos devem ser macios ou terem sido branqueados previamente.</p>
+          <p>Devem ser salteados aos poucos para que a cocção se dê em alta temperatura, e mexidos constantemente — é preciso <strong>fazê-los saltar na panela</strong>.</p>
+        </div>
+        <figure class="method-fig">
+          <img src="metodos_de_coccao__0004_saltear.jpg" alt="Salteando legumes">
+        </figure>
+      </article>
+
+      <article class="method has-img" id="fritar">
+        <div class="method-body">
+          <div class="method-letter">g</div>
+          <h3>Fritar (por imersão ou em frigideira)</h3>
+          <p>É imergir o alimento em óleo à alta temperatura. Na <strong>fritura por imersão</strong>, o alimento é completamente submerso em gordura (em geral com fritadeira). <strong>Em frigideira</strong>, usa-se pouca gordura, cobrindo apenas metade do alimento, que é virado no meio do processo.</p>
+          <p>As características sensoriais mais relevantes são <strong>cor, crocância e umidade</strong> no interior do produto.</p>
+        </div>
+        <figure class="method-fig">
+          <img src="metodos_de_coccao__0003_fritar_imersao.jpg" alt="Fritura por imersão">
+        </figure>
+      </article>
+
+      <article class="method has-img" id="guisar">
+        <div class="method-body">
+          <div class="method-letter">h</div>
+          <h3>Guisar</h3>
+          <p>Semelhante ao refogar, porém com adição de pouco líquido. Deriva um <strong>molho mais encorpado</strong>, normalmente com teor lipídico elevado.</p>
+        </div>
+        <figure class="method-fig">
+          <img src="metodos_de_coccao__0002_guisar.jpg" alt="Guisado">
+        </figure>
+      </article>
+
+      <article class="method has-img" id="brasear">
+        <div class="method-body">
+          <div class="method-letter">i</div>
+          <h3>Brasear</h3>
+          <p>Método de cocção lento em chama ou forno, visando dar colorido ao alimento e manter o suco no interior.</p>
+          <p><strong>1ª etapa —</strong> o alimento é corado em alta temperatura, em panela ou assadeira sem tampa, aquecida com gordura.<br>
+          <strong>2ª etapa —</strong> adiciona-se líquido, tampada e cozinha-se lentamente em forno a 180°C por período prolongado.<br>
+          <strong>Finalização —</strong> o líquido restante é peneirado e reduzido para produção de um molho.</p>
+        </div>
+        <figure class="method-fig">
+          <img src="metodos_de_coccao__0000_brasear.jpg" alt="Braseado em panela tampada">
+        </figure>
+      </article>
+    </section>
+
+    <!-- ─────────────────────────────────────── -->
+    <section class="tc-sec" id="auxiliares">
+      <h2 class="tc-sec-h">Auxiliares de Métodos de Cocção</h2>
+      <div class="aux-cards">
+        <div class="aux-card">
+          <h3>Branqueamento</h3>
+          <p>Pré-cocção em água fervente por curto tempo, seguida de resfriamento imediato em água gelada. Objetivos: firmar fibras externas, manter cor, inativar enzimas e inibir micro-organismos. Usado antes de fritar, assar, congelar ou conservar.</p>
+        </div>
+        <div class="aux-card">
+          <h3>Gratinar</h3>
+          <p>Não é um método de cocção — a finalidade é propiciar colorido dourado à superfície do alimento já cozido. Consiste em cobrir ou pincelar a superfície com um produto que doura ao aquecer. Feito em salamandra ou forno com resistência superior.</p>
+        </div>
+        <div class="aux-card">
+          <h3>Banho-maria</h3>
+          <p>O alimento fica em um recipiente dentro de outro com água quente. O calor por condução aquece a água, que aquece o utensílio do alimento. Usado para <strong>manter temperatura constante</strong> em balcões de distribuição ou réchauds.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────── -->
+    <section class="tc-sec" id="contemporaneos">
+      <h2 class="tc-sec-h">Métodos Contemporâneos de Cocção</h2>
+      <div class="cont-list">
+        <div class="cont-item">
+          <div>
+            <h3>Micro-ondas</h3>
+            <p>Funciona pela incidência de ondas eletromagnéticas que penetram até 4 cm de profundidade no alimento em todas as direções. Recomenda-se o uso de tampas ou toalha de papel para evitar a evaporação excessiva da superfície, que resulta em preparações ressecadas.</p>
+          </div>
+          <figure class="cont-fig">
+            <img src="" alt="Forno micro-ondas" onerror="this.parentElement.hidden=true">
+          </figure>
+        </div>
+        <div class="cont-item">
+          <div>
+            <h3>Forno Combinado</h3>
+            <p>Equipamento de alto nível tecnológico que utiliza dois tipos de calor — seco e úmido — separadamente ou em conjunto. Possuem câmaras separadas que permitem cozinhar vários alimentos ao mesmo tempo, sem interferência de odores e sabores.</p>
+          </div>
+          <figure class="cont-fig">
+            <img src="" alt="Forno combinado" onerror="this.parentElement.hidden=true">
+          </figure>
+        </div>
+        <div class="cont-item">
+          <div>
+            <h3>Cocção a Vácuo — Sous-vide</h3>
+            <p>Alimentos selados a vácuo em embalagens plásticas são cozidos no vapor do próprio alimento, em tanques com água aquecida à temperatura constante, e rapidamente resfriados. Podem ser estocados em temperatura de resfriamento ou congelados.</p>
+            <p>É o método mais eficiente na <strong>preservação da qualidade sensorial e nutricional</strong> do alimento.</p>
+          </div>
+          <figure class="cont-fig">
+            <img src="" alt="Equipamento sous-vide" onerror="this.parentElement.hidden=true">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────── -->
+    <section class="tc-sec" id="aromaticos">
+      <h2 class="tc-sec-h">Aromáticos</h2>
+      <p class="arom-intro">Têm função complementar nas preparações culinárias — ajudam a valorizar o sabor. São representados pelos itens abaixo:</p>
+      <div class="arom-grid">
+
+        <div class="arom-card full">
+          <figure class="arom-fig">
+            <img src="" alt="Mirepoix" onerror="this.parentElement.hidden=true">
+          </figure>
+          <h3>Mirepoix</h3>
+          <p>Mistura de legumes aromáticos cortados em tamanho semelhante, usada para dar sabor e aroma a diversas preparações:</p>
+          <ul>
+            <li>50% de cebola</li>
+            <li>25% de cenoura</li>
+            <li>25% de salsão ou aipo-rábano</li>
+          </ul>
+        </div>
+
+        <div class="arom-card">
+          <figure class="arom-fig">
+            <img src="" alt="Mirepoix branca" onerror="this.parentElement.hidden=true">
+          </figure>
+          <h3>Mirepoix Branca</h3>
+          <ul>
+            <li>50% de cebola</li>
+            <li>25% de alho-poró</li>
+            <li>25% de salsão ou aipo-rábano</li>
+          </ul>
+          <p>Muitas vezes contém cogumelos paris: 25% alho-poró · 25% cebola · 25% salsão · 25% cogumelos.</p>
+        </div>
+
+        <div class="arom-card">
+          <figure class="arom-fig">
+            <img src="" alt="Matignon" onerror="this.parentElement.hidden=true">
+          </figure>
+          <h3>Matignon <span style="font-size:12px;font-weight:400;color:var(--strong)">"Mirepoix gorda"</span></h3>
+          <ul>
+            <li>40% de cebola</li>
+            <li>20% de alho-poró</li>
+            <li>10% de salsão ou aipo-rábano</li>
+            <li>10% de cenoura</li>
+            <li>20% de toucinho, bacon ou presunto</li>
+          </ul>
+        </div>
+
+        <div class="arom-card">
+          <figure class="arom-fig">
+            <img src="" alt="Bouquet garni" onerror="this.parentElement.hidden=true">
+          </figure>
+          <h3>Bouquet Garni</h3>
+          <p>Maço de ervas aromáticas amarradas — geralmente talo de salsa, salsão, folha de alho-poró, tomilho e louro. Os ingredientes variam conforme o preparo.</p>
+        </div>
+
+        <div class="arom-card">
+          <figure class="arom-fig">
+            <img src="" alt="Sachet d'épices" onerror="this.parentElement.hidden=true">
+          </figure>
+          <h3>Sachet d'épices</h3>
+          <p>Temperos (pimenta em grão, cravo, alho, louro e tomilho seco) embrulhados em gaze, formando um saquinho.</p>
+        </div>
+
+        <div class="arom-card">
+          <figure class="arom-fig">
+            <img src="" alt="Cebola piquée" onerror="this.parentElement.hidden=true">
+          </figure>
+          <h3>Cebola Piquée</h3>
+          <p>Cebola branca pequena com a incrustação de 2 cravos e 1 folha de louro fresca. Pode ser preparada somente com os cravos.</p>
+        </div>
+
+        <div class="arom-card">
+          <figure class="arom-fig">
+            <img src="" alt="Cebola brûlée" onerror="this.parentElement.hidden=true">
+          </figure>
+          <h3>Cebola Brûlée</h3>
+          <p>Cebola cortada ao meio e "dourada" na chapa. Usada para dar cor e sabor às preparações.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<script>
+const q=document.getElementById("q");
+const sections=document.querySelectorAll(".tc-sec");
+const norm=s=>String(s).normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+q.addEventListener("input",()=>{
+  const v=norm(q.value);
+  sections.forEach(s=>{s.hidden=v?!norm(s.textContent).includes(v):false});
+});
+</script>
+</body>
+</html>
