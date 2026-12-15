@@ -10,7 +10,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 body{font:16px/1.5 "Instrument Sans",system-ui,sans-serif;color:var(--text);background:#fff}
-button,input,textarea{font:inherit;color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none}
 :focus-visible{outline:2px solid var(--text);outline-offset:2px}
 aside{position:fixed;inset:0 auto 0 0;width:250px;background:#fafafa;border-right:1px solid var(--line);padding:16px 10px;display:flex;flex-direction:column;gap:8px}
@@ -18,6 +18,8 @@ aside{position:fixed;inset:0 auto 0 0;width:250px;background:#fafafa;border-righ
 .search{width:100%;height:34px;border:0;border-radius:99px;background:var(--soft);padding:0 14px;font-size:14px}
 .nav{display:block;width:100%;text-align:left;padding:5px 10px;border-radius:8px;font-size:14px;text-decoration:none;color:inherit}
 .nav:hover,.nav.on{background:var(--soft);font-weight:600}
+.nav-sep{border:0;border-top:1px solid var(--line);margin:4px 0}
+.nav-label{font-size:11px;font-weight:700;color:var(--strong);text-transform:uppercase;letter-spacing:.06em;padding:0 10px}
 main{margin-left:250px}
 header{min-height:60px;border-bottom:1px solid #efefef;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 24px}
 h1{font-size:20px}
@@ -33,13 +35,14 @@ h1{font-size:20px}
 .card{color:inherit;text-decoration:none}
 .ph{display:block;background:var(--soft);aspect-ratio:4/5;border-radius:12px;overflow:hidden}
 .ph img{width:100%;height:100%;object-fit:cover}
-.ph-gray{background:var(--gray-ph);aspect-ratio:4/3;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#555;font-size:13px}
-.ph-gray img{width:100%;height:100%;object-fit:cover}
-.url-box{display:flex;gap:8px;margin-top:12px;max-width:460px}
-.url-box input{flex:1;height:36px;border:1px solid var(--line);border-radius:99px;padding:0 14px;font-size:14px}
 .card b{display:block;padding:8px 8px 0;font-weight:600;line-height:22px}
 .card small{display:block;padding:0 8px;font-size:14px;color:var(--mut)}
 .pill{height:34px;padding:0 16px;border-radius:99px;background:var(--soft);font-size:14px;font-weight:600}
+.draft-badge{display:inline-block;background:#fde68a;border-radius:99px;padding:1px 9px;font-size:12px;margin-left:6px;font-weight:500;vertical-align:middle}
+.draft-banner{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:10px 16px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;flex-wrap:wrap}
+.draft-banner-btns{display:flex;gap:8px}
+.empty-state{text-align:center;padding:64px 24px}
+.empty-state p{font-size:17px;margin-bottom:16px;color:var(--mut)}
 .page{max-width:1280px;margin:auto;padding:0 24px 64px}
 .hero{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
 .hero>div{align-self:center;padding:32px 32px 32px 0}
@@ -61,23 +64,6 @@ h3{font-size:24px;margin-bottom:20px}
 .note{background:var(--soft);border-radius:12px;padding:16px;margin-top:32px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
 .tags span{background:var(--soft);border-radius:99px;padding:4px 14px;font-size:14px}
-.tech-list{display:flex;flex-direction:column;gap:16px;max-width:920px}
-.tech-card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
-.tech-card:hover{border-color:var(--strong);background:#fafafa}
-.tech-card small{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
-.tech-card b{display:block;font-size:18px;margin-bottom:6px}
-.tech-card p{font-size:14px;color:var(--mut)}
-.tech-sec{margin-bottom:52px}
-.tech-sec-h{font-size:12px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.08em;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:24px}
-.tech-art{display:grid;grid-template-columns:1fr 280px;gap:36px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
-.tech-art:last-child{border-bottom:0}
-.tech-art-main h3{font-size:19px;margin-bottom:10px}
-.tech-art-main .tech-resumo{color:var(--mut);margin-bottom:14px;line-height:1.65}
-.tech-art-main ul{padding-left:18px;display:flex;flex-direction:column;gap:8px;line-height:1.6}
-.tech-art-side{display:flex;flex-direction:column;gap:10px}
-.timg{border-radius:10px;overflow:hidden;background:var(--soft)}
-.timg img{width:100%;display:block}
-.timg-empty{aspect-ratio:4/3;border:1px dashed var(--strong);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:13px}
 #cook{position:fixed;inset:0;background:#fff;z-index:5;display:flex;flex-direction:column}
 #cook header{border-color:var(--strong);padding:16px max(24px,8vw)}
 #cook h2{font-size:28px;line-height:1.2}
@@ -90,10 +76,11 @@ footer{border-top:1px solid var(--strong);text-align:center;padding:12px;font-si
 footer button{width:144px;height:56px;margin:8px 6px 0;border:1px solid var(--text);border-radius:99px;font-weight:700;color:var(--text);text-transform:uppercase}
 footer button.next{background:var(--text);color:#fff}
 footer button:disabled{opacity:.4}
-dialog{margin:auto;width:min(560px,94vw);max-height:90vh;border:0;border-radius:12px;padding:24px}
+dialog{margin:auto;width:min(560px,94vw);max-height:90vh;border:0;border-radius:12px;padding:24px;overflow-y:auto}
 dialog::backdrop{background:#0006}
+dialog h3{margin-bottom:16px}
 dialog label{display:block;font-size:14px;font-weight:600;margin-bottom:10px}
-dialog :is(input:not([type=checkbox]),textarea){display:block;width:100%;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-weight:400}
+dialog :is(input:not([type=checkbox]),textarea,select){display:block;width:100%;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-weight:400;background:#fff}
 #toast{position:fixed;bottom:16px;right:16px;background:var(--text);color:#fff;border-radius:12px;padding:10px 16px;z-index:9}
 @media(max-width:850px){
 aside{position:static;width:auto}
@@ -102,8 +89,6 @@ main{margin:0}
 .hero,.cols,.cookbody{grid-template-columns:minmax(0,1fr);gap:24px}
 .hero>.ph{order:-1}
 .hero h2{font-size:32px}
-.tech-art{grid-template-columns:1fr}
-.tech-art-side{order:-1}
 }
 </style>
 </head>
@@ -112,8 +97,12 @@ main{margin:0}
 <a class="logo" href="#">Minhas Receitas</a>
 <input id="q" class="search" type="search" placeholder="Buscar título ou ingrediente" aria-label="Buscar">
 <a class="nav" id="nav-receitas" href="#">Receitas salgadas</a>
-<a class="nav" id="nav-tecnicas" href="tecnicas.html">Técnicas culinárias</a>
+<a class="nav" id="nav-confeitaria" href="#confeitaria">Confeitaria</a>
+<a class="nav" href="tecnicas.html">Técnicas culinárias</a>
+<hr class="nav-sep">
 <button class="nav" id="add">+ Nova receita</button>
+<button class="nav" id="btn-gh">↑ Salvar no GitHub</button>
+<button class="nav" id="btn-settings">⚙ GitHub — config.</button>
 </aside>
 <main id="app"></main>
 <div id="cook" hidden></div>
@@ -122,28 +111,19 @@ main{margin:0}
 
 <script>
 const KEY="receitas-v1";
-const TECH_KEY="tecnicas-culinarias-v1";
+const KEY_PHOTOS="receitas-fotos-v1";
+const KEY_GH="gh-config-v1";
 const RECIPES_JSON_URL="receitas.json";
-const TECH_JSON_URL="tecnicas-culinarias.json";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const norm=s=>String(s).normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
 
-const fallbackRecipes=[];
-
-const fallbackTech=[];
-
-let data=fallbackRecipes;
-let techData=fallbackTech;
-let cat="",tags=new Set(),mode="E",open=false,step=0,lock=null,current="",techId="";
+let data=[];
+let cat="",tags=new Set(),mode="E",open=false,step=0,lock=null,current="";
 const checked=new Set();
 
+// Seed from localStorage so the page doesn't flash empty on reload
 try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s)&&s.length)data=s}catch{}
-try{const savedTech=JSON.parse(localStorage.getItem(TECH_KEY));if(Array.isArray(savedTech)&&savedTech.length)techData=savedTech}catch{}
-
-function saveTechStorage(){
-  try{localStorage.setItem(TECH_KEY,JSON.stringify(techData))}catch{}
-}
 
 async function loadRecipesJson(){
   try{
@@ -151,25 +131,19 @@ async function loadRecipesJson(){
     if(!res.ok)return;
     const json=await res.json();
     if(!Array.isArray(json)||!json.length)return;
-    const hasSaved=Boolean(localStorage.getItem(KEY));
-    if(!hasSaved||!data.length){
-      data=json;
-      try{localStorage.setItem(KEY,JSON.stringify(data))}catch{}
-    }
-    if(!location.hash.startsWith("#tecnicas"))route();
-  }catch{}
-}
-
-async function loadTechJson(){
-  try{
-    const res=await fetch(TECH_JSON_URL,{cache:"no-store"});
-    if(!res.ok)return;
-    const json=await res.json();
-    if(!Array.isArray(json)||!json.length)return;
-    const localMap=new Map(techData.map(item=>[item.id,item.imagem||""]));
-    techData=json.map(item=>({...item,imagem:item.imagem||localMap.get(item.id)||""}));
-    saveTechStorage();
-    if(location.hash.startsWith("#tecnicas"))route();
+    const saved=JSON.parse(localStorage.getItem(KEY)||"[]");
+    const jsonIds=new Set(json.map(r=>r.id));
+    // Photos added locally (from file upload) stored separately to avoid quota
+    const photoStore=JSON.parse(localStorage.getItem(KEY_PHOTOS)||"{}");
+    // Also check inline photos in localStorage for existing recipes (legacy + new uploads)
+    const inlinePhotos=new Map(saved.filter(r=>r.imagem&&jsonIds.has(r.id)).map(r=>[r.id,r.imagem]));
+    const photos=id=>photoStore[id]||inlinePhotos.get(id)||"";
+    // Local-only recipes (IDs not in JSON → created in browser, not yet committed)
+    const local=saved.filter(r=>!jsonIds.has(r.id));
+    // JSON = source of truth for all existing recipes; keep local photos; keep local-only recipes
+    data=[...json.map(r=>({...r,imagem:photos(r.id)||r.imagem||""})),...local];
+    try{localStorage.setItem(KEY,JSON.stringify(data))}catch{}
+    route();
   }catch{}
 }
 
@@ -178,66 +152,52 @@ const photo=r=>`<span class="ph">${r.imagem?`<img src="${esc(r.imagem)}" alt="${
 const chip=(label,on,attr)=>`<button class="chip ${on?"on":""}" aria-pressed="${on}" ${attr}="${esc(label)}">${esc(label)}</button>`;
 
 function syncNav(){
-  const isTech=location.hash.startsWith("#tecnicas");
-  $("#nav-receitas").classList.toggle("on",!isTech);
-  $("#nav-tecnicas").classList.toggle("on",isTech);
+  const h=location.hash;
+  $("#nav-receitas").classList.toggle("on",!h||h==="#"||h.startsWith("#r/"));
+  document.getElementById("nav-confeitaria")?.classList.toggle("on",h==="#confeitaria");
+}
+
+function draftBanner(){
+  const n=data.filter(r=>r._draft).length;
+  if(!n)return"";
+  return`<div class="draft-banner"><span>${n} receita${n>1?"s":""} local${n>1?"is":""} não publicada${n>1?"s":""} — exporte ou salve no GitHub para persistir.</span>
+  <div class="draft-banner-btns"><button class="pill" id="banner-gh">↑ Salvar no GitHub</button></div></div>`;
+}
+function bindBanner(){
+  document.getElementById("banner-gh")?.addEventListener("click",ghSave);
 }
 
 function list(){
   const q=norm($("#q").value);
-  const found=data.filter(r=>{
+  const pool=data.filter(r=>r.tipo!=="confeitaria");
+  const found=pool.filter(r=>{
     const has=t=>r.tags_ingredientes.includes(t),sel=[...tags];
     return(!cat||r.categoria===cat)&&norm([r.titulo,...r.ingredientes,...r.tags_ingredientes].join(" ")).includes(q)
       &&(!sel.length||(mode==="E"?sel.every(has):sel.some(has)));
   });
-  const cats=[...new Set(data.map(r=>r.categoria))],all=[...new Set(data.flatMap(r=>r.tags_ingredientes))].sort((a,b)=>a.localeCompare(b));
-  $("#app").innerHTML=`<header><h1>Receitas</h1></header><div class="wrap">
+  const cats=[...new Set(pool.map(r=>r.categoria))];
+  const all=[...new Set(pool.flatMap(r=>r.tags_ingredientes))].sort((a,b)=>a.localeCompare(b,"pt-BR"));
+  $("#app").innerHTML=`<header><h1>Receitas salgadas</h1></header><div class="wrap">
+  ${draftBanner()}
   <div class="chips">${cats.map(c=>chip(c,c===cat,"data-cat")).join("")}<button class="chip more" data-more aria-expanded="${open}">Mais filtros${tags.size?` (${tags.size})`:""}</button></div>
   ${open?`<div class="seg"><button data-mode="E" class="${mode==="E"?"on":""}">Todas as tags (E)</button><button data-mode="OU" class="${mode==="OU"?"on":""}">Qualquer uma (OU)</button></div>
   <div class="chips">${all.map(t=>chip(t,tags.has(t),"data-tag")).join("")}</div>`:""}
-  <div class="grid">${found.map(r=>`<a class="card" href="#r/${encodeURIComponent(r.id)}">${photo(r)}<b>${esc(r.titulo)}</b><small>${esc(r.categoria)}</small></a>`).join("")}</div>
+  <div class="grid">${found.map(r=>`<a class="card" href="#r/${encodeURIComponent(r.id)}">${photo(r)}<b>${esc(r.titulo)}${r._draft?`<span class="draft-badge">rascunho</span>`:""}</b><small>${esc(r.categoria)}</small></a>`).join("")}</div>
   ${found.length?"":"<p>Nenhuma receita encontrada. Ajuste a busca ou os filtros.</p>"}</div>`;
+  bindBanner();
 }
 
-function techList(scrollToId){
+function confeitariaList(){
   const q=norm($("#q").value);
-  const found=techData.filter(t=>norm([t.titulo,t.categoria,t.resumo,...(t.topicos||[]),t.observacoes||""].join(" ")).includes(q));
-  const catOrder=["Técnicas Culinárias","Métodos de Cocção","Técnicas Auxiliares","Métodos Contemporâneos","Bases Aromáticas"];
-  const bycat=new Map(catOrder.map(c=>[c,[]]));
-  found.forEach(t=>{const c=t.categoria||"Técnica";if(!bycat.has(c))bycat.set(c,[]);bycat.get(c).push(t)});
-  const catSlug=c=>norm(c).replace(/\s+/g,"-");
-  const photoSide=t=>{
-    const form=`<form class="url-box" id="tif-${esc(t.id)}"><input type="url" name="imgUrl" value="${esc(t.imagem||"")}" placeholder="URL da foto…"><button class="pill" type="submit">Salvar</button></form>`;
-    if(t.imagem)return`<div class="timg"><img src="${esc(t.imagem)}" alt="${esc(t.titulo)}" onerror="this.closest('.timg').classList.add('timg-empty');this.remove()"></div>${form}`;
-    return`<div class="timg-empty">📷 sem foto</div>${form}`;
-  };
-  const artHtml=t=>`<article class="tech-art" id="${esc(t.id)}">
-    <div class="tech-art-main">
-      <h3>${esc(t.titulo)}</h3>
-      ${t.resumo?`<p class="tech-resumo">${esc(t.resumo)}</p>`:""}
-      ${(t.topicos||[]).length?`<ul>${(t.topicos||[]).map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}
-      ${t.observacoes?`<div class="note" style="margin-top:16px"><p>${esc(t.observacoes)}</p></div>`:""}
-    </div>
-    <div class="tech-art-side">${photoSide(t)}</div>
-  </article>`;
-  const secHtml=[...bycat.entries()].filter(([,items])=>items.length).map(([cat,items])=>
-    `<section class="tech-sec" id="cat-${catSlug(cat)}"><h2 class="tech-sec-h">${esc(cat)}</h2>${items.map(artHtml).join("")}</section>`
-  ).join("");
-  const chips=[...bycat.entries()].filter(([,items])=>items.length)
-    .map(([cat])=>`<button class="chip" data-scroll="cat-${catSlug(cat)}">${esc(cat)}</button>`).join("");
-  $("#app").innerHTML=`<header><h1>Técnicas culinárias</h1></header><div class="wrap"><div style="max-width:960px">
-    <div class="chips" style="margin-bottom:32px">${chips}</div>
-    ${secHtml}
-    ${!found.length?"<p>Nenhuma técnica encontrada para a busca.</p>":""}
-  </div></div>`;
-  found.forEach(t=>{
-    const f=document.getElementById(`tif-${t.id}`);
-    if(f)f.onsubmit=e=>{e.preventDefault();t.imagem=f.elements.imgUrl.value.trim();saveTechStorage();toast("Foto salva.");techList(t.id)};
-  });
-  if(scrollToId)requestAnimationFrame(()=>{const el=document.getElementById(scrollToId);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})});
+  const found=data.filter(r=>r.tipo==="confeitaria"&&norm([r.titulo,...(r.ingredientes||[]),...(r.tags_ingredientes||[])].join(" ")).includes(q));
+  $("#app").innerHTML=`<header><h1>Confeitaria</h1></header><div class="wrap">
+  ${draftBanner()}
+  ${found.length?`<div class="grid">${found.map(r=>`<a class="card" href="#r/${encodeURIComponent(r.id)}">${photo(r)}<b>${esc(r.titulo)}${r._draft?`<span class="draft-badge">rascunho</span>`:""}</b><small>${esc(r.categoria)}</small></a>`).join("")}</div>`
+  :`<div class="empty-state"><p>Nenhuma receita de confeitaria ainda.</p><button class="cta" id="add-conf">+ Adicionar receita de confeitaria</button></div>`}
+  </div>`;
+  bindBanner();
+  document.getElementById("add-conf")?.addEventListener("click",()=>form({tipo:"confeitaria"}));
 }
-
-function techDetail(t){techList(t.id)}
 
 function ingredients(r){
   const groups=[{name:"Ingredientes da receita",items:[]}];
@@ -252,8 +212,12 @@ function ingredients(r){
 const clean=s=>s.replace(/^\s*\d+[.)]\s+/,"");
 
 function detail(r){
-  $("#app").innerHTML=`<header><nav><a class="nav" href="#">‹ Receitas / ${esc(r.titulo)}</a></nav><button class="pill" data-edit="${esc(r.id)}">Editar / foto</button></header>
-  <article class="page"><div class="hero"><div><h2>${esc(r.titulo)}</h2><p>${esc(r.categoria)}<br>Tempo: ${esc(r.tempo_preparo)}<br>Rendimento: ${esc(r.rendimento)}</p>
+  const back=r.tipo==="confeitaria"?"#confeitaria":"#";
+  const backLabel=r.tipo==="confeitaria"?"Confeitaria":"Receitas";
+  $("#app").innerHTML=`<header><nav><a class="nav" href="${back}">‹ ${backLabel} / ${esc(r.titulo)}</a></nav><button class="pill" data-edit="${esc(r.id)}">Editar / foto</button></header>
+  <article class="page"><div class="hero"><div>
+  <h2>${esc(r.titulo)}${r._draft?`<span class="draft-badge">rascunho local</span>`:""}</h2>
+  <p>${esc(r.categoria)}<br>Tempo: ${esc(r.tempo_preparo)}<br>Rendimento: ${esc(r.rendimento)}</p>
   <button class="cta" data-cook>Modo Passo-a-Passo</button></div>${photo(r)}</div>
   <div class="cols"><section><h3>Ingredientes</h3>${ingredients(r)}</section>
   <section><h3>Modo de preparo</h3>${r.modo_preparo.map((s,i)=>`<div class="step"><h4>Passo ${i+1}</h4><p>${esc(clean(s))}</p></div>`).join("")}
@@ -262,7 +226,6 @@ function detail(r){
 }
 
 const find=()=>data.find(r=>r.id===current);
-const findTech=()=>techData.find(t=>t.id===techId);
 
 function cookView(){
   const r=find(),n=r.modo_preparo.length,isOpen=$("#cook details")?.open??innerWidth>850;
@@ -285,18 +248,13 @@ function route(){
   syncNav();
   const h=location.hash;
   if(!$("#cook").hidden)stopCook();
-  if(h.startsWith("#tecnicas/")){
-    techId=decodeURIComponent(h.slice(10));
-    current="";
-    techList(techId);
-  }else if(h==="#tecnicas"){
-    techId="";current="";techList();
-  }else if(h.startsWith("#r/")){
+  if(h.startsWith("#r/")){
     current=decodeURIComponent(h.slice(3));
-    techId="";
     find()?detail(find()):list();
+  }else if(h==="#confeitaria"){
+    current="";confeitariaList();
   }else{
-    current="";techId="";list();
+    current="";list();
   }
   scrollTo(0,0);
 }
@@ -304,46 +262,102 @@ function route(){
 function form(r={}){
   const up=(r.imagem||"").startsWith("data:");
   const field=(name,label,value,rows)=>`<label>${label}${rows?`<textarea name="${name}" rows="${rows}">${esc(value)}</textarea>`:`<input name="${name}" value="${esc(value)}" ${name==="titulo"||name==="categoria"?"required":""}>`}</label>`;
+  const tipo=r.tipo||"salgado";
   $("#dlg").innerHTML=`<form><h3>${r.id?"Editar receita":"Nova receita"}</h3>
-  ${field("titulo","Título",r.titulo)}${field("categoria","Categoria",r.categoria)}${field("tempo_preparo","Tempo de preparo",r.tempo_preparo)}${field("rendimento","Rendimento",r.rendimento)}
+  <label>Tipo<select name="tipo"><option value="salgado"${tipo==="salgado"?" selected":""}>Salgado</option><option value="confeitaria"${tipo==="confeitaria"?" selected":""}>Confeitaria</option></select></label>
+  ${field("titulo","Título",r.titulo||"")}${field("categoria","Categoria",r.categoria||"")}${field("tempo_preparo","Tempo de preparo",r.tempo_preparo||"")}${field("rendimento","Rendimento",r.rendimento||"")}
   ${field("tags","Tags (separadas por vírgula)",(r.tags_ingredientes||[]).join(", "),2)}
   ${field("ingredientes","Ingredientes (um por linha; termine com : para criar grupo)",(r.ingredientes||[]).join("\n"),6)}
   ${field("modo","Modo de preparo (um passo por linha)",(r.modo_preparo||[]).join("\n"),6)}
-  ${field("observacoes","Observações",r.observacoes,2)}
-  ${field("url",up?"URL da foto (já existe uma foto enviada)":"URL da foto",up?"":r.imagem)}
+  ${field("observacoes","Observações",r.observacoes||"",2)}
+  ${field("url",up?"URL da foto (já existe foto enviada)":"URL da foto",up?"":r.imagem||"")}
   <label>Ou envie um arquivo<input type="file" name="file" accept="image/*"></label>
   <label><input type="checkbox" name="remove"> Remover foto</label>
   <button class="cta">Salvar receita</button> <button type="button" class="pill" data-cancel>Cancelar</button></form>`;
   $("#dlg form").onsubmit=e=>{e.preventDefault();save(e.target,r)};
   $("#dlg").showModal();
 }
+
 async function shrink(file){
   const img=await createImageBitmap(file),k=Math.min(1,900/Math.max(img.width,img.height));
   const c=document.createElement("canvas");c.width=img.width*k;c.height=img.height*k;
   const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);
   return c.toDataURL("image/jpeg",.8);
 }
+
 async function save(f,old){
   const v=n=>f.elements[n].value.trim(),lines=n=>v(n).split("\n").map(s=>s.trim()).filter(Boolean);
   if(!v("titulo")||!v("categoria"))return toast("Preencha título e categoria.");
   let imagem=v("url")||((old.imagem||"").startsWith("data:")?old.imagem:"");
   try{if(f.elements.file.files[0])imagem=await shrink(f.elements.file.files[0])}catch{return toast("Não consegui ler essa imagem. Tente JPG ou PNG.")}
   if(f.elements.remove.checked)imagem="";
-  const r={...old,id:old.id||"r-"+Date.now(),titulo:v("titulo"),categoria:v("categoria"),tempo_preparo:v("tempo_preparo")||"Não informado",rendimento:v("rendimento")||"Não informado",
-    tags_ingredientes:v("tags").split(",").map(s=>s.trim().toLowerCase()).filter(Boolean),ingredientes:lines("ingredientes"),modo_preparo:lines("modo"),observacoes:v("observacoes"),imagem};
+  const id=old.id||"r-"+Date.now();
+  // Persist photos separately to avoid bloating the main localStorage key
+  if(imagem&&imagem.startsWith("data:")){
+    try{const ph=JSON.parse(localStorage.getItem(KEY_PHOTOS)||"{}");ph[id]=imagem;localStorage.setItem(KEY_PHOTOS,JSON.stringify(ph))}catch{}
+  }else if(f.elements.remove.checked){
+    try{const ph=JSON.parse(localStorage.getItem(KEY_PHOTOS)||"{}");delete ph[id];localStorage.setItem(KEY_PHOTOS,JSON.stringify(ph))}catch{}
+  }
+  const r={...old,id,titulo:v("titulo"),categoria:v("categoria"),tipo:v("tipo")||"salgado",
+    tempo_preparo:v("tempo_preparo")||"Não informado",rendimento:v("rendimento")||"Não informado",
+    tags_ingredientes:v("tags").split(",").map(s=>s.trim().toLowerCase()).filter(Boolean),
+    ingredientes:lines("ingredientes"),modo_preparo:lines("modo"),observacoes:v("observacoes"),imagem,
+    _draft:old._draft??(!old.id)};
   data=old.id?data.map(x=>x.id===old.id?r:x):[...data,r];
   [...checked].filter(k=>k.startsWith(r.id+"|")).forEach(k=>checked.delete(k));
   tags.clear();cat="";
   try{localStorage.setItem(KEY,JSON.stringify(data));toast("Receita salva.")}
   catch{toast("Não deu para salvar no navegador.")}
   $("#dlg").close();
-  location.hash==="#r/"+encodeURIComponent(r.id)?route():location.hash="r/"+encodeURIComponent(r.id);
+  location.hash==="#r/"+encodeURIComponent(r.id)?route():location.hash="#r/"+encodeURIComponent(r.id);
+}
+
+function ghSettings(){
+  const cfg=JSON.parse(localStorage.getItem(KEY_GH)||"{}");
+  $("#dlg").innerHTML=`<form id="gh-form"><h3>Configurações GitHub</h3>
+  <label>Fine-grained PAT (token)<input name="token" type="password" value="${esc(cfg.token||"")}" placeholder="github_pat_…" autocomplete="off"></label>
+  <label>Owner (usuário ou organização)<input name="owner" value="${esc(cfg.owner||"")}" placeholder="seu-usuario"></label>
+  <label>Repositório<input name="repo" value="${esc(cfg.repo||"")}" placeholder="nome-do-repo"></label>
+  <label>Branch<input name="branch" value="${esc(cfg.branch||"main")}" placeholder="main"></label>
+  <p style="font-size:13px;color:var(--mut);margin-bottom:12px">O token precisa de permissão <b>Contents: Read and write</b> no repositório.</p>
+  <button class="cta" type="submit">Salvar configurações</button> <button type="button" class="pill" data-cancel>Cancelar</button></form>`;
+  $("#dlg form").onsubmit=e=>{
+    e.preventDefault();const f=e.target,v=n=>f.elements[n].value.trim();
+    localStorage.setItem(KEY_GH,JSON.stringify({token:v("token"),owner:v("owner"),repo:v("repo"),branch:v("branch")||"main"}));
+    toast("Configurações salvas.");$("#dlg").close();
+  };
+  $("#dlg").showModal();
+}
+
+async function ghSave(){
+  const cfg=JSON.parse(localStorage.getItem(KEY_GH)||"{}");
+  if(!cfg.token||!cfg.owner||!cfg.repo){toast("Configure o GitHub primeiro.");return ghSettings()}
+  const out=data.map(r=>{const c={...r};delete c._draft;return c});
+  const json=JSON.stringify(out,null,2);
+  const content=btoa(unescape(encodeURIComponent(json)));
+  toast("Enviando para o GitHub…");
+  try{
+    const url=`https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/receitas.json`;
+    const headers={Authorization:`Bearer ${cfg.token}`,Accept:"application/vnd.github+json","Content-Type":"application/json"};
+    const getRes=await fetch(url,{headers});
+    const sha=getRes.ok?(await getRes.json()).sha:undefined;
+    const putRes=await fetch(url,{method:"PUT",headers,body:JSON.stringify({message:"chore: atualizar receitas.json",content,branch:cfg.branch||"main",...(sha?{sha}:{})})});
+    if(!putRes.ok){const err=await putRes.json().catch(()=>({}));toast("Erro: "+(err.message||putRes.status))}
+    else{
+      data=data.map(r=>{const c={...r};delete c._draft;return c});
+      try{localStorage.setItem(KEY,JSON.stringify(data))}catch{}
+      toast("Salvo no GitHub ✓");
+      route();
+    }
+  }catch(e){toast("Falha na conexão: "+e.message)}
 }
 
 document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   const d=b.dataset;
   if(b.id==="add")form();
+  else if(b.id==="btn-gh")ghSave();
+  else if(b.id==="btn-settings")ghSettings();
   else if("cat" in d){cat=cat===d.cat?"":d.cat;list()}
   else if("tag" in d){tags.has(d.tag)?tags.delete(d.tag):tags.add(d.tag);list()}
   else if("mode" in d){mode=d.mode;list()}
@@ -352,7 +366,6 @@ document.addEventListener("click",e=>{
   else if("cook" in d)startCook();
   else if("close" in d)stopCook();
   else if("go" in d)go(+d.go);
-  else if("scroll" in d){const el=document.getElementById(d.scroll);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}
   else if("cancel" in d)$("#dlg").close();
 });
 document.addEventListener("change",e=>{const k=e.target.dataset.key;if(k)e.target.checked?checked.add(k):checked.delete(k)});
@@ -365,13 +378,11 @@ document.addEventListener("keydown",e=>{
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!$("#cook").hidden)wake()});
 $("#q").oninput=()=>{
   if(location.hash.startsWith("#r/"))location.hash="";
-  else if(location.hash.startsWith("#tecnicas/"))location.hash="#tecnicas";
   else route();
 };
 addEventListener("hashchange",route);
 route();
 loadRecipesJson();
-loadTechJson();
 </script>
 </body>
 </html>

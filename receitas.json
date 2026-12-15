@@ -5,9 +5,36 @@
     "categoria": "Carnes",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["músculo sem osso","peito bovino","bacon defumado","cebola","fundo de boi","cominho em pó","pimenta calabresa em flocos","louro seco","sal refinado"],
-    "ingredientes": ["2,5 kg Músculo sem osso","2 kg Peito Bovino","300 g Bacon defumado","300 g Cebola","3 L Fundo de Boi","25 g Cominho em pó","1 g Pimenta Calabresa em flocos","2 g Louro seco","20 g Sal refinado"],
-    "modo_preparo": ["Em uma panela à parte frite o bacon, já cortado em cubos pequenos, por 15 minutos;","Adicione junto ao bacon toda a cebola, também já cortada em cubos pequenos, e deixe fritar por mais 15 minutos, ou até que esteja dourada;","Corte o músculo e o peito bovino em pedaços grandes de 5 cm e asse-os por 30 minutos à 200°;","Coloque o fundo de boi na panela de pressão, adicione a carne assada, o bacon com a cebola refogados e os demais temperos;","Tampe a panela de pressão e deixe cozinhar por 4 horas e 30 minutos em fogo médio;","Abra a panela, reserve e desfie a carne, ajuste o tempero e sirva."],
+    "tags_ingredientes": [
+      "músculo sem osso",
+      "peito bovino",
+      "bacon defumado",
+      "cebola",
+      "fundo de boi",
+      "cominho em pó",
+      "pimenta calabresa em flocos",
+      "louro seco",
+      "sal refinado"
+    ],
+    "ingredientes": [
+      "2,5 kg Músculo sem osso",
+      "2 kg Peito Bovino",
+      "300 g Bacon defumado",
+      "300 g Cebola",
+      "3 L Fundo de Boi",
+      "25 g Cominho em pó",
+      "1 g Pimenta Calabresa em flocos",
+      "2 g Louro seco",
+      "20 g Sal refinado"
+    ],
+    "modo_preparo": [
+      "Em uma panela à parte frite o bacon, já cortado em cubos pequenos, por 15 minutos;",
+      "Adicione junto ao bacon toda a cebola, também já cortada em cubos pequenos, e deixe fritar por mais 15 minutos, ou até que esteja dourada;",
+      "Corte o músculo e o peito bovino em pedaços grandes de 5 cm e asse-os por 30 minutos à 200°;",
+      "Coloque o fundo de boi na panela de pressão, adicione a carne assada, o bacon com a cebola refogados e os demais temperos;",
+      "Tampe a panela de pressão e deixe cozinhar por 4 horas e 30 minutos em fogo médio;",
+      "Abra a panela, reserve e desfie a carne, ajuste o tempero e sirva."
+    ],
     "observacoes": "Após cozimento é necessário adicionar mais fundo de boi pois o barreado fica quase seco, com muito pouco caldo."
   },
   {
@@ -16,21 +43,42 @@
     "categoria": "Salgados",
     "tempo_preparo": "2h",
     "rendimento": "4.600g ou cerca de 300un",
-    "tags_ingredientes": ["parmesão","manteiga","margarina","orégano","gema","massa de coxinha","queijo prato","clara de ovo","farinha de rosca","óleo de soja"],
-    "ingredientes": ["Massa:","100g de parmesão","30g de manteiga ou margarina","4g de orégano","40g de gemas","1 receita de massa de coxinha (ver ficha técnica nº10)","Recheio:","1.500g de queijo prato cortados em cubos de aproximadamente 5g."],
-    "modo_preparo": ["1. Com o parmesão, manteiga ou margarina, orégano e gemas, fazer uma pasta, misturando bem todos os ingredientes em um recipiente. Reservar.","2. Quando a massa de coxinha estiver pronta, trazer para a bancada, e trabalhar a mesma com o rolo de abrir massa, acrescentando a pasta de queijo aos poucos.","3. Trabalhar a massa na bancada, sovando-a com o rolo, até obter uma massa completamente homogênea.","4. Pesar porções de 15g de massa e bolear cada uma delas até obter uma bolinha lisa.","5. Encostar um cubo de queijo na massa, exatamente onde houver uma marca e empurrar o mesmo até que o queijo esteja bem envolvido pela massa.","6. Fechar a bolinhas, escondendo completamente o queijo no interior da massa, e bolear novamente entre as mãos até obter uma bolinha lisa e perfeita.","5. Em uma tigela colocar as claras de ovos. Passar as mãos na clara e pegar cerca de 4 a 5 bolinhas de queijo nas mãos, envolvendo-as com clara.","7. Passar as bolinhas de queijo na farinha de rosca. Retirar o excesso.","8. Em uma panela colocar o óleo de soja e levar ao fogo.","9. Fritar as bolinhas de queijo no óleo pré-aquecido a 180° C até que o salgado esteja dourado.","10. Retirar da fritura, deixar escorrer o excesso de gordura e servir."],
+    "tags_ingredientes": [
+      "parmesão",
+      "manteiga",
+      "margarina",
+      "orégano",
+      "gema",
+      "massa de coxinha",
+      "queijo prato",
+      "clara de ovo",
+      "farinha de rosca",
+      "óleo de soja"
+    ],
+    "ingredientes": [
+      "Massa:",
+      "100g de parmesão",
+      "30g de manteiga ou margarina",
+      "4g de orégano",
+      "40g de gemas",
+      "1 receita de massa de coxinha (ver ficha técnica nº10)",
+      "Recheio:",
+      "1.500g de queijo prato cortados em cubos de aproximadamente 5g."
+    ],
+    "modo_preparo": [
+      "1. Com o parmesão, manteiga ou margarina, orégano e gemas, fazer uma pasta, misturando bem todos os ingredientes em um recipiente. Reservar.",
+      "2. Quando a massa de coxinha estiver pronta, trazer para a bancada, e trabalhar a mesma com o rolo de abrir massa, acrescentando a pasta de queijo aos poucos.",
+      "3. Trabalhar a massa na bancada, sovando-a com o rolo, até obter uma massa completamente homogênea.",
+      "4. Pesar porções de 15g de massa e bolear cada uma delas até obter uma bolinha lisa.",
+      "5. Encostar um cubo de queijo na massa, exatamente onde houver uma marca e empurrar o mesmo até que o queijo esteja bem envolvido pela massa.",
+      "6. Fechar a bolinhas, escondendo completamente o queijo no interior da massa, e bolear novamente entre as mãos até obter uma bolinha lisa e perfeita.",
+      "5. Em uma tigela colocar as claras de ovos. Passar as mãos na clara e pegar cerca de 4 a 5 bolinhas de queijo nas mãos, envolvendo-as com clara.",
+      "7. Passar as bolinhas de queijo na farinha de rosca. Retirar o excesso.",
+      "8. Em uma panela colocar o óleo de soja e levar ao fogo.",
+      "9. Fritar as bolinhas de queijo no óleo pré-aquecido a 180° C até que o salgado esteja dourado.",
+      "10. Retirar da fritura, deixar escorrer o excesso de gordura e servir."
+    ],
     "observacoes": "Total: 12.849 kcal | Unitário: 43 kcal."
-  },
-  {
-    "id": "03-coxinha-de-batata-1",
-    "titulo": "Coxinha de Batata",
-    "categoria": "Salgados",
-    "tempo_preparo": "Não informado",
-    "rendimento": "Não informado",
-    "tags_ingredientes": ["caldo de frango","manteiga","margarina","farinha de trigo","sal","batata","peito de frango","óleo de soja","colorau","creme de leite","requeijão cremoso","cheiro verde","farinha panko","farinha de rosca","fubá"],
-    "ingredientes": ["Massa:","500ml de caldo de frango FT 01","20 g de manteiga ou margarina com 80% de lipídeos","350 g de farinha de trigo","5 g de sal","600 g de batata cozida e amassada","Recheio:","500 g de peito de frango cozido e desfiado da FT 01","60 ml de óleo de soja","5 g de colorau","Sal","100 g de creme de leite ou requeijão cremoso","Cheiro verde a gosto","Acabamento:","Farinha panko ou uma mistura de farinha de rosca e fubá na proporção de 1 x 1","Óleo de soja para fritura"],
-    "modo_preparo": ["Massa:","1. Leve ao fogo o caldo de frango, a manteiga, o sal e a batata","2. Quando levantar fervura adicione a farinha de trigo toda de uma vez e mexa até soltar da panela e cozinhar a farinha","3. Retire do fogo, coloque sobre uma superfície untada e fria e deixe esfriar.","4. Depois que a massa estiver fria sove até que fique macia","Recheio:","1. Aqueça o óleo adicione o colorau para dar cor, se quiser o recheio branquinho não precisa utilizar","2. Quando o colorau soltar a cor adicione o creme de leite mexa bem e em seguida o frango desfiado","3. Acerte o sal","4. Retire do fogo adicione o cheiro verde e deixe esfriar","Acabamento:","1. Modele as coxinhas e recheie","2. Passe as coxinhas na água e empane na farinha panko","3. Frite em óleo quente"],
-    "observacoes": ""
   },
   {
     "id": "04-quiche-lorraine",
@@ -38,9 +86,39 @@
     "categoria": "Tortas e Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["massa patê brisée","creme de leite","ovo","noz moscada","sal","pimenta","bacon","queijo gruyère"],
-    "ingredientes": ["1 receita de massa Patê Brisée","Creme Royale","375 g de creme de leite","270 g de ovos","Pitada de noz moscada","sal","Pimenta moída","Recheio:","300 g de bacon em cubinhos","80 g de queijo gruyère"],
-    "modo_preparo": ["1. Prepare a massa, forre forminhas de fundo falso e de uma pré-assada","Recheio:","1. Bata levemente os ovos, acrescente o creme de leite e o sal e reserve","2. Frite o bacon até ficar bem sequinho e reserve","Montagem:","1. Na forminha já forrada com a massa e pré-assada coloque uma cama de queijo no fundo,","2. Derrame o creme sobre o queijo","3. Sobre ele o bacon frito e esmigalhado","4. Leve ao forno pré-aquecido até dourar"],
+    "tags_ingredientes": [
+      "massa patê brisée",
+      "creme de leite",
+      "ovo",
+      "noz moscada",
+      "sal",
+      "pimenta",
+      "bacon",
+      "gruyère"
+    ],
+    "ingredientes": [
+      "1 receita de massa Patê Brisée",
+      "Creme Royale",
+      "375 g de creme de leite",
+      "270 g de ovos",
+      "Pitada de noz moscada",
+      "sal",
+      "Pimenta moída",
+      "Recheio:",
+      "300 g de bacon em cubinhos",
+      "80 g de queijo gruyère"
+    ],
+    "modo_preparo": [
+      "1. Prepare a massa, forre forminhas de fundo falso e de uma pré-assada",
+      "Recheio:",
+      "1. Bata levemente os ovos, acrescente o creme de leite e o sal e reserve",
+      "2. Frite o bacon até ficar bem sequinho e reserve",
+      "Montagem:",
+      "1. Na forminha já forrada com a massa e pré-assada coloque uma cama de queijo no fundo,",
+      "2. Derrame o creme sobre o queijo",
+      "3. Sobre ele o bacon frito e esmigalhado",
+      "4. Leve ao forno pré-aquecido até dourar"
+    ],
     "observacoes": "Esta quiche é clássica, hoje se faz de qualquer sabor, o que precisamos saber é que o que caracteriza uma quiche é uma massa quebradiça e o creme Royale. A quantidade de recheio deve ser somente para dar sabor e este recheio deve ser seco, nunca um refogado, pois perderia a característica do creme da torta. Também temos que cuidar com o tempo de forno para não coagular os ovos e dar uma textura talhada"
   },
   {
@@ -49,9 +127,26 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["farinha de trigo","manteiga","sal","ovo","água"],
-    "ingredientes": ["500 g de farinha de trigo","250 g de manteiga","10 g de sal","120 g de ovo","60 ml de água"],
-    "modo_preparo": ["1. Misture a manteiga, a água, o ovo e o sal em um bowl e mexa com um fouet até formar uma mistura homogênea.","2. Adicione a farinha de trigo e misture até formar uma massa lisa, porém sem sovar muito.","3. Descanse a massa na geladeira dentro de plástico para não ressecar por pelo menos 20 minutos","4. Abra a massa forre uma forma de fundo falso e asse em forno pré-aquecido com ou sem o recheio conforme sua receita"],
+    "tags_ingredientes": [
+      "farinha de trigo",
+      "manteiga",
+      "sal",
+      "ovo",
+      "água"
+    ],
+    "ingredientes": [
+      "500 g de farinha de trigo",
+      "250 g de manteiga",
+      "10 g de sal",
+      "120 g de ovo",
+      "60 ml de água"
+    ],
+    "modo_preparo": [
+      "1. Misture a manteiga, a água, o ovo e o sal em um bowl e mexa com um fouet até formar uma mistura homogênea.",
+      "2. Adicione a farinha de trigo e misture até formar uma massa lisa, porém sem sovar muito.",
+      "3. Descanse a massa na geladeira dentro de plástico para não ressecar por pelo menos 20 minutos",
+      "4. Abra a massa forre uma forma de fundo falso e asse em forno pré-aquecido com ou sem o recheio conforme sua receita"
+    ],
     "observacoes": "Entre as massas quebradiças esta é massa mais elástica devido a presença da água. É uma massa que pode ser utilizada em tortas doces ou salgadas"
   },
   {
@@ -60,9 +155,56 @@
     "categoria": "Salgados",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["caldo de frango","manteiga","margarina","farinha de trigo","sal","batata","peito de frango","óleo de soja","colorau","creme de leite","requeijão cremoso","cheiro verde","farinha panko","farinha de rosca","fubá"],
-    "ingredientes": ["Massa:","500 ml de caldo de frango","20 g de manteiga ou margarina com 80% de lipídeos","350 g de farinha de trigo","5 g de sal","600 g de batata cozida e amassada","Recheio:","500 g de peito de frango cozido e desfiado 60 ml de óleo de soja","5 g de colorau","Sal","100 g de creme de leite ou requeijão cremoso","Cheiro verde a gosto","Acabamento:","Farinha panko ou uma mistura de farinha de rosca e fubá na proporção de 1 x 1","Óleo de soja para fritura"],
-    "modo_preparo": ["Massa:","1. Leve ao fogo o caldo de frango, a manteiga, o sal e a batata","2. Quando levantar fervura adicione a farinha de trigo toda de uma vez e mexa até soltar da panela e cozinhar a farinha","3. Retire do fogo, coloque sobre uma bancada levemente untada.","4. Com o auxílio de um rolo, sove a massa até ficar completamente lisa conforme indicação da professora.","Recheio:","1. Aqueça o óleo adicione o colorau para dar cor, se quiser o recheio branquinho não precisa utilizar","2. Quando o colorau soltar a cor adicione o creme de leite mexa bem e em seguida o frango desfiado","3. Acerte o sal","4. Retire do fogo adicione o cheiro verde e deixe esfriar","Acabamento:","1. Modele as coxinhas e recheie","2. Passe as coxinhas na água e empane na farinha panko","3. Frite em óleo quente"],
+    "tags_ingredientes": [
+      "caldo de frango",
+      "manteiga",
+      "margarina",
+      "farinha de trigo",
+      "sal",
+      "batata",
+      "peito de frango",
+      "óleo de soja",
+      "colorau",
+      "creme de leite",
+      "requeijão cremoso",
+      "cheiro verde",
+      "farinha panko",
+      "farinha de rosca",
+      "fubá"
+    ],
+    "ingredientes": [
+      "Massa:",
+      "500 ml de caldo de frango",
+      "20 g de manteiga ou margarina com 80% de lipídeos",
+      "350 g de farinha de trigo",
+      "5 g de sal",
+      "600 g de batata cozida e amassada",
+      "Recheio:",
+      "500 g de peito de frango cozido e desfiado 60 ml de óleo de soja",
+      "5 g de colorau",
+      "Sal",
+      "100 g de creme de leite ou requeijão cremoso",
+      "Cheiro verde a gosto",
+      "Acabamento:",
+      "Farinha panko ou uma mistura de farinha de rosca e fubá na proporção de 1 x 1",
+      "Óleo de soja para fritura"
+    ],
+    "modo_preparo": [
+      "Massa:",
+      "1. Leve ao fogo o caldo de frango, a manteiga, o sal e a batata",
+      "2. Quando levantar fervura adicione a farinha de trigo toda de uma vez e mexa até soltar da panela e cozinhar a farinha",
+      "3. Retire do fogo, coloque sobre uma bancada levemente untada.",
+      "4. Com o auxílio de um rolo, sove a massa até ficar completamente lisa conforme indicação da professora.",
+      "Recheio:",
+      "1. Aqueça o óleo adicione o colorau para dar cor, se quiser o recheio branquinho não precisa utilizar",
+      "2. Quando o colorau soltar a cor adicione o creme de leite mexa bem e em seguida o frango desfiado",
+      "3. Acerte o sal",
+      "4. Retire do fogo adicione o cheiro verde e deixe esfriar",
+      "Acabamento:",
+      "1. Modele as coxinhas e recheie",
+      "2. Passe as coxinhas na água e empane na farinha panko",
+      "3. Frite em óleo quente"
+    ],
     "observacoes": "Para congelar coloque as coxinhas prontas numa assadeira cubra com filme e leve ao freezer. Quando estiverem congeladas retire do freezer porcione e embale deixando o mínimo de ar possível dentro da embalagem para elas não estourarem na hora de fritar. Validade de congelamento em torno de 90 dias. Quando for fritar retire do freezer pelo menos 1 hora antes para que na fritura dê tempo de elas aquecerem no centro. As coxinhas grandes devem ser fritas e depois levadas ao forno pois o tempo que ficam na fritura não será suficiente para aquecer a parte interna. Coxinha de coquetel pode ser porcionada com 15 g de massa, coxinha de festa 25 a 30 g de massa, coxinha de lanche 50 g de massa e coxinha de lanchonete 90 a 100 g de massa, porém estas medidas não são padrão, são apenas uma referência."
   },
   {
@@ -71,9 +213,67 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["coxão mole","shoyu","água","caldo de legumes","açúcar refinado","amido de milho","macarrão para yakissoba","alho","gengibre","pimenta dedo de moça","cebola roxa","pimentão amarelo","pimentão vermelho","cogumelo shitake","cogumelo shimeji","brócolis","cenoura","repolho roxo","acelga","sal","pimenta branca","gergelim","amendoim","óleo neutro","óleo de amendoim"],
-    "ingredientes": ["400g de coxão mole (tiras / emincé)","300ml de shoyu","200ml de água (ou caldo de legumes)","150g de açúcar refinado","30g de amido de milho","500g de macarrão para yakissoba","3 dentes de alho (lâminas)","10g de gengibre (ralado ou bem picado)","1 pimenta dedo de moça (picada sem semente)","1 cebola roxa","1 pimentão amarelo (julienne)","1 pimentão vermelho (julienne)","1 bandeja de cogumelos shitake ou shimeji (picados)","½ brócolis (floretes)","1 cenoura (chanfrado)","½ repolho roxo (quadrados 2cmx2cm)","4 folhas de acelga (chiffonade)","Q.B. de sal e pimenta branca","Q.B. de gergelim preto e branco torrado","Q.B. de amendoim torrado","Q.B. de óleo neutro ou de amendoim"],
-    "modo_preparo": ["1. Em uma panela, misture a água, o shoyu, o açúcar e o amido de milho. Mexa bem e leve ao fogo até atingir uma consistência espessa;","2. Branqueie os brócolis e a cenoura e reserve;","3. Cozinhe o macarrão (conforme a embalagem), e reserve;","4. Tempere a carne com sal e pimenta e reserve;","5. Aqueça uma wok grande (panela oriental), adicione óleo e frite a proteína em fogo alto;","6. Quando estiver quase no ponto, adicione o alho, o gengibre, a cebola, a pimenta e o pimentão, refogue por mais 2 minutos;","7. Adicione os legumes branqueados e mexa bem. Em seguida adicione o macarrão e o molho previamente preparado e misture;","8. Quando estiver tudo bem incorporado, desligue o fogo, misture as folhas (acelga e repolho), corrija o sal e adicione pimenta branca;","9. Finalize com amendoim e gergelim torrados. Sirva ainda quente."],
+    "tags_ingredientes": [
+      "coxão mole",
+      "shoyu",
+      "água",
+      "caldo de legumes",
+      "açúcar refinado",
+      "amido de milho",
+      "macarrão para yakissoba",
+      "alho",
+      "gengibre",
+      "pimenta dedo de moça",
+      "cebola roxa",
+      "pimentão amarelo",
+      "pimentão vermelho",
+      "shiitake",
+      "cogumelo shimeji",
+      "brócolis",
+      "cenoura",
+      "repolho roxo",
+      "acelga",
+      "sal",
+      "pimenta branca",
+      "gergelim",
+      "amendoim",
+      "óleo neutro",
+      "óleo de amendoim"
+    ],
+    "ingredientes": [
+      "400g de coxão mole (tiras / emincé)",
+      "300ml de shoyu",
+      "200ml de água (ou caldo de legumes)",
+      "150g de açúcar refinado",
+      "30g de amido de milho",
+      "500g de macarrão para yakissoba",
+      "3 dentes de alho (lâminas)",
+      "10g de gengibre (ralado ou bem picado)",
+      "1 pimenta dedo de moça (picada sem semente)",
+      "1 cebola roxa",
+      "1 pimentão amarelo (julienne)",
+      "1 pimentão vermelho (julienne)",
+      "1 bandeja de cogumelos shitake ou shimeji (picados)",
+      "½ brócolis (floretes)",
+      "1 cenoura (chanfrado)",
+      "½ repolho roxo (quadrados 2cmx2cm)",
+      "4 folhas de acelga (chiffonade)",
+      "Q.B. de sal e pimenta branca",
+      "Q.B. de gergelim preto e branco torrado",
+      "Q.B. de amendoim torrado",
+      "Q.B. de óleo neutro ou de amendoim"
+    ],
+    "modo_preparo": [
+      "1. Em uma panela, misture a água, o shoyu, o açúcar e o amido de milho. Mexa bem e leve ao fogo até atingir uma consistência espessa;",
+      "2. Branqueie os brócolis e a cenoura e reserve;",
+      "3. Cozinhe o macarrão (conforme a embalagem), e reserve;",
+      "4. Tempere a carne com sal e pimenta e reserve;",
+      "5. Aqueça uma wok grande (panela oriental), adicione óleo e frite a proteína em fogo alto;",
+      "6. Quando estiver quase no ponto, adicione o alho, o gengibre, a cebola, a pimenta e o pimentão, refogue por mais 2 minutos;",
+      "7. Adicione os legumes branqueados e mexa bem. Em seguida adicione o macarrão e o molho previamente preparado e misture;",
+      "8. Quando estiver tudo bem incorporado, desligue o fogo, misture as folhas (acelga e repolho), corrija o sal e adicione pimenta branca;",
+      "9. Finalize com amendoim e gergelim torrados. Sirva ainda quente."
+    ],
     "observacoes": ""
   },
   {
@@ -82,9 +282,19 @@
     "categoria": "Bases e Gorduras",
     "tempo_preparo": "20 a 30 minutos",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["manteiga"],
-    "ingredientes": ["3 kg Manteiga em barra integral sem sal"],
-    "modo_preparo": ["1. Coloque a manteiga numa panela alta e levar ao fogo baixo. Deve derreter lentamente, deixar cozinhar por cerca de 20 a 30 minutos, o tempo irá variar de acordo com a quantidade de manteiga utilizada.","2. Durante o cozimento aparecerá na superfície uma camada de espuma, retire de tempos em tempos com uma escumadeira.","3. Dependendo da manteiga, a quantidade de sólidos pode ser grande. Se quiser, é possível coar o líquido para remoção total. Ou esperar que decantem ao fundo da panela.","4. Armazene em recipiente com tampa. Tecnicamente poderia deixar fora da geladeira, mas recomendo guardar na geladeira para aumentar a validade. A durabilidade é grande, porém o produto absorve odores fortes, assim é o ideal é usar o quanto antes.","Na hora de porcioná-la, cuidar para que as proteínas do leite, que ficaram no fundo da panela não caiam junto com a gordura. Pode ser usado uma touca descartável ou perfex para coar."],
+    "tags_ingredientes": [
+      "manteiga"
+    ],
+    "ingredientes": [
+      "3 kg Manteiga em barra integral sem sal"
+    ],
+    "modo_preparo": [
+      "1. Coloque a manteiga numa panela alta e levar ao fogo baixo. Deve derreter lentamente, deixar cozinhar por cerca de 20 a 30 minutos, o tempo irá variar de acordo com a quantidade de manteiga utilizada.",
+      "2. Durante o cozimento aparecerá na superfície uma camada de espuma, retire de tempos em tempos com uma escumadeira.",
+      "3. Dependendo da manteiga, a quantidade de sólidos pode ser grande. Se quiser, é possível coar o líquido para remoção total. Ou esperar que decantem ao fundo da panela.",
+      "4. Armazene em recipiente com tampa. Tecnicamente poderia deixar fora da geladeira, mas recomendo guardar na geladeira para aumentar a validade. A durabilidade é grande, porém o produto absorve odores fortes, assim é o ideal é usar o quanto antes.",
+      "Na hora de porcioná-la, cuidar para que as proteínas do leite, que ficaram no fundo da panela não caiam junto com a gordura. Pode ser usado uma touca descartável ou perfex para coar."
+    ],
     "observacoes": "Tipos diferentes: O mais básico é manteiga de clarificada clássica, mas mesma técnica é possível obter produtos com características diferentes. Manteiga de garrafa: mais utilizada nas regiões nordeste e norte do Brasil. De acordo com a Instrução Normativa nº30/2001 do MAPA (Ministério da Agricultura, Pecuária e Abastecimento) é o produto obtido a partir do creme de leite. O aspecto geral pode ser pastoso e/ou líquido, podendo ocorrer separação de fase entre a gordura insaturada (líquida) e gordura saturada (sólida à temperatura ambiente) e a coloração amarela na fase líquida, podendo apresentar coloração amarelo-esbranquiçada na fase sólida (Instrução Normativa n°68/2006). Ghee: manteiga clarificada indiana, tradicionalmente é feita a partir de manteiga produzida com leite acidificado por ação bacteriana. Na indústria tem se optado por utilizado o creme de leite como base. O tempo e a temperatura variam para tostar/queimar os sólidos de leite e agregar sabor ao produto. Beurre noisette: na tradução livre significada manteiga de avelã, assim como ghee, é cozida por mais tempo para permitir que os sólidos de leite \"queimem\" e proporcione o sabor de avelã e tostado, e coloração âmbar. Dependendo do uso, os sólidos não são retirados."
   },
   {
@@ -93,9 +303,35 @@
     "categoria": "Fundos e Caldos",
     "tempo_preparo": "40 minutos",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["óleo","mirepoix branco","cebola","salsão","alho-poró","carcaça de peixe branco","crustáceo","água","vinho branco seco","suco de limão","bouquet garni","tomilho","salsa","louro"],
-    "ingredientes": ["10 ml de óleo","400 g de mirepoix branco (200 g de cebola, 100 g de salsão e 100 g de alho-poró, todos em cubos)","2 kg de carcaça de peixe branco ou crustáceos (bem lavadas, limpas e sem vestígios de sangue)","4 litros de água fria","200 ml de vinho branco seco ou suco de limão","1 bouquet garni (amarrado de alho-poró, tomilho, talos de salsa, louro)"],
-    "modo_preparo": ["1. Numa panela, aqueça o óleo e sue o mirepoix e a carcaça.","2. Adicione a água fria, o vinho e o bouquet garni e cozinhe em fogo baixo por 40 minutos, escumando as impurezas da superfície.","3. Coe o líquido numa peneira fina ou chinois, forrada com pano fino, resfrie e refrigere para uso posterior."],
+    "tags_ingredientes": [
+      "óleo",
+      "mirepoix branco",
+      "cebola",
+      "salsão",
+      "alho-poró",
+      "carcaça de peixe branco",
+      "crustáceo",
+      "água",
+      "vinho branco seco",
+      "suco de limão",
+      "bouquet garni",
+      "tomilho",
+      "salsa",
+      "louro"
+    ],
+    "ingredientes": [
+      "10 ml de óleo",
+      "400 g de mirepoix branco (200 g de cebola, 100 g de salsão e 100 g de alho-poró, todos em cubos)",
+      "2 kg de carcaça de peixe branco ou crustáceos (bem lavadas, limpas e sem vestígios de sangue)",
+      "4 litros de água fria",
+      "200 ml de vinho branco seco ou suco de limão",
+      "1 bouquet garni (amarrado de alho-poró, tomilho, talos de salsa, louro)"
+    ],
+    "modo_preparo": [
+      "1. Numa panela, aqueça o óleo e sue o mirepoix e a carcaça.",
+      "2. Adicione a água fria, o vinho e o bouquet garni e cozinhe em fogo baixo por 40 minutos, escumando as impurezas da superfície.",
+      "3. Coe o líquido numa peneira fina ou chinois, forrada com pano fino, resfrie e refrigere para uso posterior."
+    ],
     "observacoes": ""
   },
   {
@@ -104,9 +340,37 @@
     "categoria": "Fundos e Caldos",
     "tempo_preparo": "30 a 40 minutos",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["óleo","cebola","salsão","cenoura","vegetal sem amido","alho-poró","alho","tomate","cogumelo","água","bouquet garni","tomilho","salsa","louro"],
-    "ingredientes": ["20 ml de óleo","100 g de cebola em cubos grandes","50 g de salsão em cubos grandes","50 g de cenoura em cubos grandes","300 g de vegetais sem amido (alho-poró, alho, tomate, cogumelos, etc)","2 litros de água fria","1 bouquet garni (amarrado de alho-poró, tomilho, talos de salsa, louro)"],
-    "modo_preparo": ["1. Em uma panela, aqueça o óleo e sue os vegetais.","2. Cubra com a água, junte as especiarias e cozinhe em fogo baixo sem deixar ferver (até 92°C).","3. Cozinhe por mais 30 a 40 minutos, sempre em fogo muito baixo.","4. Coe o líquido, resfrie e guarde sob refrigeração para uso posterior."],
+    "tags_ingredientes": [
+      "óleo",
+      "cebola",
+      "salsão",
+      "cenoura",
+      "vegetal sem amido",
+      "alho-poró",
+      "alho",
+      "tomate",
+      "cogumelo",
+      "água",
+      "bouquet garni",
+      "tomilho",
+      "salsa",
+      "louro"
+    ],
+    "ingredientes": [
+      "20 ml de óleo",
+      "100 g de cebola em cubos grandes",
+      "50 g de salsão em cubos grandes",
+      "50 g de cenoura em cubos grandes",
+      "300 g de vegetais sem amido (alho-poró, alho, tomate, cogumelos, etc)",
+      "2 litros de água fria",
+      "1 bouquet garni (amarrado de alho-poró, tomilho, talos de salsa, louro)"
+    ],
+    "modo_preparo": [
+      "1. Em uma panela, aqueça o óleo e sue os vegetais.",
+      "2. Cubra com a água, junte as especiarias e cozinhe em fogo baixo sem deixar ferver (até 92°C).",
+      "3. Cozinhe por mais 30 a 40 minutos, sempre em fogo muito baixo.",
+      "4. Coe o líquido, resfrie e guarde sob refrigeração para uso posterior."
+    ],
     "observacoes": ""
   },
   {
@@ -115,9 +379,41 @@
     "categoria": "Fundos e Caldos",
     "tempo_preparo": "4 horas e 30 minutos (30 min assando + 4h cozinhando)",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["osso de frango","óleo","água","mirepoix","cebola","salsão","cenoura","extrato de tomate","sachet d'épices","pimenta-do-reino","louro","tomilho","alho","salsinha","cravo"],
-    "ingredientes": ["2 kg de ossos de frango limpos","20 ml de óleo","4 litros de água fria","400 g de mirepoix (200 g de cebola, 100 g de salsão e 100 g de cenoura, todos em cubos grandes)","20 g de extrato de tomate (opcional)","1 sachet d'épices (grãos de pimenta-do-reino a gosto, uma folha de louro, um ramo de tomilho, um dente de alho, dois talos de salsinha e um cravo)"],
-    "modo_preparo": ["1. Coloque os ossos numa assadeira e asse à 218°C por 30 minutos ou até que fiquem bem dourados.","2. Caramelize (salteie lentamente até corar) o mirepoix em um caldeirão com um pouco de óleo e junte o extrato de tomate, cozinhe por mais 3 minutos.","3. Transfira os ossos para este caldeirão.","4. Acrescente a água fria e cozinhe em fogo baixo, sem deixar ferver (a temperatura máxima deve ser de 92°C).","5. Com uma escumadeira, retire as impurezas que se formarem na superfície do líquido durante o processo.","6. Deglace a assadeira com um pouco do líquido do cozimento dos ossos e junte tudo, mais o sachet d'épices, à panela.","7. Cozinhe por 4 horas em fogo baixo.","8. Coe o caldo numa peneira fina ou chinois, forrada com pano fino, resfrie e guarde sob refrigeração para uso posterior."],
+    "tags_ingredientes": [
+      "osso de frango",
+      "óleo",
+      "água",
+      "mirepoix",
+      "cebola",
+      "salsão",
+      "cenoura",
+      "extrato de tomate",
+      "sachet d'épices",
+      "pimenta-do-reino",
+      "louro",
+      "tomilho",
+      "alho",
+      "salsinha",
+      "cravo"
+    ],
+    "ingredientes": [
+      "2 kg de ossos de frango limpos",
+      "20 ml de óleo",
+      "4 litros de água fria",
+      "400 g de mirepoix (200 g de cebola, 100 g de salsão e 100 g de cenoura, todos em cubos grandes)",
+      "20 g de extrato de tomate (opcional)",
+      "1 sachet d'épices (grãos de pimenta-do-reino a gosto, uma folha de louro, um ramo de tomilho, um dente de alho, dois talos de salsinha e um cravo)"
+    ],
+    "modo_preparo": [
+      "1. Coloque os ossos numa assadeira e asse à 218°C por 30 minutos ou até que fiquem bem dourados.",
+      "2. Caramelize (salteie lentamente até corar) o mirepoix em um caldeirão com um pouco de óleo e junte o extrato de tomate, cozinhe por mais 3 minutos.",
+      "3. Transfira os ossos para este caldeirão.",
+      "4. Acrescente a água fria e cozinhe em fogo baixo, sem deixar ferver (a temperatura máxima deve ser de 92°C).",
+      "5. Com uma escumadeira, retire as impurezas que se formarem na superfície do líquido durante o processo.",
+      "6. Deglace a assadeira com um pouco do líquido do cozimento dos ossos e junte tudo, mais o sachet d'épices, à panela.",
+      "7. Cozinhe por 4 horas em fogo baixo.",
+      "8. Coe o caldo numa peneira fina ou chinois, forrada com pano fino, resfrie e guarde sob refrigeração para uso posterior."
+    ],
     "observacoes": ""
   },
   {
@@ -126,9 +422,45 @@
     "categoria": "Sopas",
     "tempo_preparo": "1h (clarificando)",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["peito de frango","salsão","alho poró","cebola","clara de ovo","vinho branco seco","fundo de frango","alho","louro","aspargo","massa","cenoura","royale"],
-    "ingredientes": ["300 g peito de frango processado","50 g salsão brunoise","50 g alho poró brunoise","50 g cebola brunoise","4 claras","100 ml vinho branco seco","2 I fundo de frango","1 dente de alho","1 folha de louro","Guarnições","Aspargos","Massa","Cenoura","Royale (pg 451)"],
-    "modo_preparo": ["1. Misturar as claras com o frango e o mirepoix até formar uma massa.","2. Em uma panela adicionar o caldo, o vinho, o alho e o louro.","3. 3° Agregar a \"massa\" ao líquido ainda frios e levar ao fogo brando.","4. Quando iniciar a fervura, baixar o fogo no mínimo e deixar clarificando por 1h.","5. Com uma concha retirar apenas o líquido, coando no chinoix com um perfex.","6. Fazer o consomê temperando o caldo fortificado e agregando legumes branqueados e/ou massa."],
+    "tags_ingredientes": [
+      "peito de frango",
+      "salsão",
+      "alho-poró",
+      "cebola",
+      "clara de ovo",
+      "vinho branco seco",
+      "fundo de frango",
+      "alho",
+      "louro",
+      "aspargo",
+      "massa",
+      "cenoura",
+      "royale"
+    ],
+    "ingredientes": [
+      "300 g peito de frango processado",
+      "50 g salsão brunoise",
+      "50 g alho poró brunoise",
+      "50 g cebola brunoise",
+      "4 claras",
+      "100 ml vinho branco seco",
+      "2 I fundo de frango",
+      "1 dente de alho",
+      "1 folha de louro",
+      "Guarnições",
+      "Aspargos",
+      "Massa",
+      "Cenoura",
+      "Royale (pg 451)"
+    ],
+    "modo_preparo": [
+      "1. Misturar as claras com o frango e o mirepoix até formar uma massa.",
+      "2. Em uma panela adicionar o caldo, o vinho, o alho e o louro.",
+      "3. 3° Agregar a \"massa\" ao líquido ainda frios e levar ao fogo brando.",
+      "4. Quando iniciar a fervura, baixar o fogo no mínimo e deixar clarificando por 1h.",
+      "5. Com uma concha retirar apenas o líquido, coando no chinoix com um perfex.",
+      "6. Fazer o consomê temperando o caldo fortificado e agregando legumes branqueados e/ou massa."
+    ],
     "observacoes": ""
   },
   {
@@ -137,9 +469,43 @@
     "categoria": "Sopas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["bacon","cebola","farinha de trigo","caldo de peixe","marisco","batata","leite integral","creme de leite","sal","pimenta branca","pimenta tabasco","molho inglês"],
-    "ingredientes": ["50 g de bacon em cubos de 1cm","1½ cebola brunoise","30 g de farinha de trigo","400 ml de caldo de peixe","200 g de marisco limpo","150 g de batatas em cubos 1cm","200 ml de leite integral","100 g de creme de leite","Sal e pimenta branca a gosto","1½ colher (café) de pimenta tabasco","1 colher (sopa) de molho Inglês"],
-    "modo_preparo": ["1. Cozinhe as batatas na água, escorra-as e reserve.","2. Aqueça uma panela média, adicione o bacon e frite até dourar.","3. Acrescente a cebola e doure também.","4. Acrescente a farinha de trigo e frite rapidamente, em seguida acrescente o caldo de peixe.","5. Mexa muito bem com auxílio de um fouet para não ficar grumos de farinha.","6. Na sequência acrescente o leite, o creme de leite e cozinhe por aproximadamente 15 minutos.","7. Por último, acrescente os mariscos, as batatas pré-cozidas e tempere com sal, pimenta branca e molho inglês e pimenta tabasco.","8. Sirva quente."],
+    "tags_ingredientes": [
+      "bacon",
+      "cebola",
+      "farinha de trigo",
+      "caldo de peixe",
+      "marisco",
+      "batata",
+      "leite integral",
+      "creme de leite",
+      "sal",
+      "pimenta branca",
+      "pimenta tabasco",
+      "molho inglês"
+    ],
+    "ingredientes": [
+      "50 g de bacon em cubos de 1cm",
+      "1½ cebola brunoise",
+      "30 g de farinha de trigo",
+      "400 ml de caldo de peixe",
+      "200 g de marisco limpo",
+      "150 g de batatas em cubos 1cm",
+      "200 ml de leite integral",
+      "100 g de creme de leite",
+      "Sal e pimenta branca a gosto",
+      "1½ colher (café) de pimenta tabasco",
+      "1 colher (sopa) de molho Inglês"
+    ],
+    "modo_preparo": [
+      "1. Cozinhe as batatas na água, escorra-as e reserve.",
+      "2. Aqueça uma panela média, adicione o bacon e frite até dourar.",
+      "3. Acrescente a cebola e doure também.",
+      "4. Acrescente a farinha de trigo e frite rapidamente, em seguida acrescente o caldo de peixe.",
+      "5. Mexa muito bem com auxílio de um fouet para não ficar grumos de farinha.",
+      "6. Na sequência acrescente o leite, o creme de leite e cozinhe por aproximadamente 15 minutos.",
+      "7. Por último, acrescente os mariscos, as batatas pré-cozidas e tempere com sal, pimenta branca e molho inglês e pimenta tabasco.",
+      "8. Sirva quente."
+    ],
     "observacoes": "Em algumas regiões dos EUA este Chowder é servido dentro do pão Italiano. (São Francisco)"
   },
   {
@@ -148,9 +514,37 @@
     "categoria": "Sopas",
     "tempo_preparo": "Não informado",
     "rendimento": "4 pratos fundos (ou tigelas)",
-    "tags_ingredientes": ["batata","alho-poró","cebola","fundo de frango","manteiga","creme de leite fresco","sal","pimenta-do-reino","cebolete","cebolinha francesa"],
-    "ingredientes": ["2 batatas","2 talos de alho-poró","1 cebola","1,5 litro de fundo de frango","2 colheres (sopa) de manteiga","½ xícara de creme de leite fresco gelado","Sal e pimenta-do-reino moída na hora","Cebolete fatiada a gosto"],
-    "modo_preparo": ["1. Lave, descarte as folhas e corte a parte branca do alho-poró em rodelas finas. Descasque e pique fino a cebola.","2. Lave e descasque as batatas. Sobre um prato (ou assadeira pequena) passe as batatas na parte fina do ralador - assim elas desmancham ao cozinhar e engrossam a sopa. Reserve as batatas raladas com o líquido.","3. Coloque a manteiga numa panela média e leve ao fogo médio. Assim que derreter, acrescente a cebola, tempere com sal e refogue por cerca de 3 minutos até ficar bem murcha. Junte o alho-poró e refogue por mais 3 minutos, até murchar.","4. Regue com o caldo de frango, acrescente as batatas raladas (com o líquido) e misture bem. Tempere com sal e pimenta-do-reino a gosto e aumente o fogo para alto. Deixe cozinhar até ferver.","5. Assim que ferver, diminua o fogo para baixo e deixe cozinhar por 30 minutos, até a sopa engrossar, mexendo de vez em quando para não grudar no fundo da panela.","6. Desligue o fogo e transfira a sopa para uma tigela. Leve para a geladeira e deixe por, no mínimo, 40 minutos para esfriar.","7. Na hora de servir, retire a sopa da geladeira e misture ½ xícara (chá) de creme de leite fresco. Divida em 4 pratos fundos (ou tigelas) e salpique com cebolinha francesa fatiada. Sirva a seguir."],
+    "tags_ingredientes": [
+      "batata",
+      "alho-poró",
+      "cebola",
+      "fundo de frango",
+      "manteiga",
+      "creme de leite fresco",
+      "sal",
+      "pimenta-do-reino",
+      "cebolete",
+      "cebolinha francesa"
+    ],
+    "ingredientes": [
+      "2 batatas",
+      "2 talos de alho-poró",
+      "1 cebola",
+      "1,5 litro de fundo de frango",
+      "2 colheres (sopa) de manteiga",
+      "½ xícara de creme de leite fresco gelado",
+      "Sal e pimenta-do-reino moída na hora",
+      "Cebolete fatiada a gosto"
+    ],
+    "modo_preparo": [
+      "1. Lave, descarte as folhas e corte a parte branca do alho-poró em rodelas finas. Descasque e pique fino a cebola.",
+      "2. Lave e descasque as batatas. Sobre um prato (ou assadeira pequena) passe as batatas na parte fina do ralador - assim elas desmancham ao cozinhar e engrossam a sopa. Reserve as batatas raladas com o líquido.",
+      "3. Coloque a manteiga numa panela média e leve ao fogo médio. Assim que derreter, acrescente a cebola, tempere com sal e refogue por cerca de 3 minutos até ficar bem murcha. Junte o alho-poró e refogue por mais 3 minutos, até murchar.",
+      "4. Regue com o caldo de frango, acrescente as batatas raladas (com o líquido) e misture bem. Tempere com sal e pimenta-do-reino a gosto e aumente o fogo para alto. Deixe cozinhar até ferver.",
+      "5. Assim que ferver, diminua o fogo para baixo e deixe cozinhar por 30 minutos, até a sopa engrossar, mexendo de vez em quando para não grudar no fundo da panela.",
+      "6. Desligue o fogo e transfira a sopa para uma tigela. Leve para a geladeira e deixe por, no mínimo, 40 minutos para esfriar.",
+      "7. Na hora de servir, retire a sopa da geladeira e misture ½ xícara (chá) de creme de leite fresco. Divida em 4 pratos fundos (ou tigelas) e salpique com cebolinha francesa fatiada. Sirva a seguir."
+    ],
     "observacoes": ""
   },
   {
@@ -159,9 +553,35 @@
     "categoria": "Sopas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["bacon","mirepoix","lentilha","fundo de galinha escuro","sal","pimenta do reino","sachet d'épices","suco de limão"],
-    "ingredientes": ["85 g de bacon","225 g de mirepoix","450 g de lentilhas","2,350 I de fundo de galinha escuro","Sal, a gosto","Pimenta do reino moída","1 sachet d'épices","30 ml de suco de limão"],
-    "modo_preparo": ["1. Frite o bacon em um caldeirão médio, em fogo baixo, até a gordura derreter. Reserve os pedacinhos de bacon para guarnição.","2. Junte o mirepoix e cozinhe até que fique macio e ligeiramente dourado, em cerca de 15 minutos.","3. Adicione as lentilhas e toste ligeiramente antes de juntar o fundo, o sal e a pimenta do reino moída. Ferva suavemente e escume conforme necessário.","4. Acrescente o sachet e ferva suavemente por 30 minutos ou até que as lentilhas estejam macias. Retire do fogo e despreze o sachet.","5. Coe a mistura, reservando o caldo. Transforme os sólidos em purê usando um processador de alimentos ou um mixer. Acrescente o caldo de sopa reservado, em quantidade suficiente para chegar a consistência correta.","6. Tempere com o suco de limão. Coloque a sopa no fogo e ferva suavemente para o serviço. Ajuste o tempero com sal e pimenta.","7. Guarneça porções individuais com o bacon reservado e sirva em tigelas aquecidas."],
+    "tags_ingredientes": [
+      "bacon",
+      "mirepoix",
+      "lentilha",
+      "fundo de galinha escuro",
+      "sal",
+      "pimenta-do-reino",
+      "sachet d'épices",
+      "suco de limão"
+    ],
+    "ingredientes": [
+      "85 g de bacon",
+      "225 g de mirepoix",
+      "450 g de lentilhas",
+      "2,350 I de fundo de galinha escuro",
+      "Sal, a gosto",
+      "Pimenta do reino moída",
+      "1 sachet d'épices",
+      "30 ml de suco de limão"
+    ],
+    "modo_preparo": [
+      "1. Frite o bacon em um caldeirão médio, em fogo baixo, até a gordura derreter. Reserve os pedacinhos de bacon para guarnição.",
+      "2. Junte o mirepoix e cozinhe até que fique macio e ligeiramente dourado, em cerca de 15 minutos.",
+      "3. Adicione as lentilhas e toste ligeiramente antes de juntar o fundo, o sal e a pimenta do reino moída. Ferva suavemente e escume conforme necessário.",
+      "4. Acrescente o sachet e ferva suavemente por 30 minutos ou até que as lentilhas estejam macias. Retire do fogo e despreze o sachet.",
+      "5. Coe a mistura, reservando o caldo. Transforme os sólidos em purê usando um processador de alimentos ou um mixer. Acrescente o caldo de sopa reservado, em quantidade suficiente para chegar a consistência correta.",
+      "6. Tempere com o suco de limão. Coloque a sopa no fogo e ferva suavemente para o serviço. Ajuste o tempero com sal e pimenta.",
+      "7. Guarneça porções individuais com o bacon reservado e sirva em tigelas aquecidas."
+    ],
     "observacoes": ""
   },
   {
@@ -170,9 +590,39 @@
     "categoria": "Sopas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["cebola","manteiga","vinho branco","conhaque","farinha de trigo","caldo de carne","caldo de frango","pão italiano","queijo gruyère","sal","pimenta-do-reino"],
-    "ingredientes": ["4 cebolas grandes","2 colheres (sopa) de manteiga","1¼ de xícara de vinho branco ou conhaque","1 colher (sopa) de farinha de trigo","1,5 litro do caldo de carne ou frango","3 fatias de pão italiano grossas (cerca de 3 cm de espessura)","1½ xícara de queijo gruyère ralado fino (cerca de 40 g)","Sal e pimenta-do-reino moída na hora a gosto"],
-    "modo_preparo": ["1. Descasque e fatie as cebolas em julienne.","2. Numa panela média, leve a manteiga para derreter em fogo médio. Acrescente as cebolas e tempere com uma pitada de sal. Deixe cozinhar, mexendo de vez em quando, por cerca de 30 minutos, até ficarem bem macias e douradas. Se precisar, deixe cozinhar por mais tempo.","3. Junte o vinho e misture, raspando o fundo da panela para deglaçar até evaporar o álcool. Polvilhe com a farinha de trigo e mexa por cerca de 1 minuto.","4. Junte o caldo de uma só vez e misture bem com uma espátula, para dissolver os grumos de farinha. Assim que ferver, abaixe o fogo e deixe cozinhar por 30 minutos, mexendo de vez em quando para não grudar no fundo.","5. Enquanto isso, pré-aqueça o forno a 200°C. Aqueça uma frigideira em fogo médio e toste apenas um lado dos pães por cerca de 2 minutos.","6. Após os 30 minutos, desligue o fogo e tempere com sal e pimenta-do-reino a gosto. Transfira a sopa para um refratário ou panela que possa ir ao forno. Disponha as fatias de pão italiano, uma ao lado da outra, com a parte tostada para baixo assim elas absorvem menos líquido e não desmancham. Polvilhe com o queijo ralado e leve ao forno.","7. Deixe por cerca de 10 minutos para gratinar.","8. Com cuidado, retire a panela do forno e sirva a sopa imediatamente."],
+    "tags_ingredientes": [
+      "cebola",
+      "manteiga",
+      "vinho branco",
+      "conhaque",
+      "farinha de trigo",
+      "caldo de carne",
+      "caldo de frango",
+      "pão italiano",
+      "gruyère",
+      "sal",
+      "pimenta-do-reino"
+    ],
+    "ingredientes": [
+      "4 cebolas grandes",
+      "2 colheres (sopa) de manteiga",
+      "1¼ de xícara de vinho branco ou conhaque",
+      "1 colher (sopa) de farinha de trigo",
+      "1,5 litro do caldo de carne ou frango",
+      "3 fatias de pão italiano grossas (cerca de 3 cm de espessura)",
+      "1½ xícara de queijo gruyère ralado fino (cerca de 40 g)",
+      "Sal e pimenta-do-reino moída na hora a gosto"
+    ],
+    "modo_preparo": [
+      "1. Descasque e fatie as cebolas em julienne.",
+      "2. Numa panela média, leve a manteiga para derreter em fogo médio. Acrescente as cebolas e tempere com uma pitada de sal. Deixe cozinhar, mexendo de vez em quando, por cerca de 30 minutos, até ficarem bem macias e douradas. Se precisar, deixe cozinhar por mais tempo.",
+      "3. Junte o vinho e misture, raspando o fundo da panela para deglaçar até evaporar o álcool. Polvilhe com a farinha de trigo e mexa por cerca de 1 minuto.",
+      "4. Junte o caldo de uma só vez e misture bem com uma espátula, para dissolver os grumos de farinha. Assim que ferver, abaixe o fogo e deixe cozinhar por 30 minutos, mexendo de vez em quando para não grudar no fundo.",
+      "5. Enquanto isso, pré-aqueça o forno a 200°C. Aqueça uma frigideira em fogo médio e toste apenas um lado dos pães por cerca de 2 minutos.",
+      "6. Após os 30 minutos, desligue o fogo e tempere com sal e pimenta-do-reino a gosto. Transfira a sopa para um refratário ou panela que possa ir ao forno. Disponha as fatias de pão italiano, uma ao lado da outra, com a parte tostada para baixo assim elas absorvem menos líquido e não desmancham. Polvilhe com o queijo ralado e leve ao forno.",
+      "7. Deixe por cerca de 10 minutos para gratinar.",
+      "8. Com cuidado, retire a panela do forno e sirva a sopa imediatamente."
+    ],
     "observacoes": ""
   },
   {
@@ -181,9 +631,39 @@
     "categoria": "Sopas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["brócolis","manteiga clarificada","mirepoix branco","fundo escuro de frango","manteiga","farinha de trigo","sachet d'épices","creme de leite integral","sal","pimenta do reino"],
-    "ingredientes": ["900 g de brócolis (com caule)","30 ml de manteiga clarificada","225 g de mirepoix branco em cubos médios","1,8 I de fundo escuro de frango","90 g de manteiga","90 g de farinha de trigo","1 sache d'épices","240 ml de creme de leite integral, quente","Sal","Pimenta do reino moída"],
-    "modo_preparo": ["1. Retire os caules dos brócolis e reserve os floretes para guarnecer. Descasque os caules e corte em cubos.","2. Aqueça a manteiga e acrescente o mirepoix. Refogue até que as cebolas estejam translúcidas, em 6 a 8 minutos. Adicione os caules dos brócolis e cozinhe até que amaciem um pouco.","3. Em outra panela, faça um velouté com o fundo escuro, a manteiga e a farinha de trigo.","4. Junte o velouté à panela e espere ferver. Reduza a chama e ferva suavemente até que a sopa tenha engrossado, em cerca de 35 minutos. Adicione o sachet e continue a ferver suavemente por mais 25 minutos. Mexa frequentemente e escume conforme necessário.","5. Corte os floretes em tamanhos pequenos, mantendo a forma, e branqueie-os em água salgada fervente até que fiquem macios. Retire os floretes e esfrie-os sobre um recipiente com gelo. Reserve-os para o serviço.","6. Escorra os sólidos da sopa e transforme-os em purê bem homogêneo. Junte novamente a sopa coada ao purê. Coe outra vez, usando uma peneira de malha fina ou um pedaço de musselina.","7. Volte a ferver a sopa suavemente. Adicione o creme de leite e tempere com sal e a pimenta do reino. Aqueça os floretes de brócolis em fundo ou água fervendo suavemente, e guarneça em porções individuais. Sirva em tigelas ou xícaras aquecidas."],
+    "tags_ingredientes": [
+      "brócolis",
+      "manteiga clarificada",
+      "mirepoix branco",
+      "fundo escuro de frango",
+      "manteiga",
+      "farinha de trigo",
+      "sachet d'épices",
+      "creme de leite integral",
+      "sal",
+      "pimenta-do-reino"
+    ],
+    "ingredientes": [
+      "900 g de brócolis (com caule)",
+      "30 ml de manteiga clarificada",
+      "225 g de mirepoix branco em cubos médios",
+      "1,8 I de fundo escuro de frango",
+      "90 g de manteiga",
+      "90 g de farinha de trigo",
+      "1 sache d'épices",
+      "240 ml de creme de leite integral, quente",
+      "Sal",
+      "Pimenta do reino moída"
+    ],
+    "modo_preparo": [
+      "1. Retire os caules dos brócolis e reserve os floretes para guarnecer. Descasque os caules e corte em cubos.",
+      "2. Aqueça a manteiga e acrescente o mirepoix. Refogue até que as cebolas estejam translúcidas, em 6 a 8 minutos. Adicione os caules dos brócolis e cozinhe até que amaciem um pouco.",
+      "3. Em outra panela, faça um velouté com o fundo escuro, a manteiga e a farinha de trigo.",
+      "4. Junte o velouté à panela e espere ferver. Reduza a chama e ferva suavemente até que a sopa tenha engrossado, em cerca de 35 minutos. Adicione o sachet e continue a ferver suavemente por mais 25 minutos. Mexa frequentemente e escume conforme necessário.",
+      "5. Corte os floretes em tamanhos pequenos, mantendo a forma, e branqueie-os em água salgada fervente até que fiquem macios. Retire os floretes e esfrie-os sobre um recipiente com gelo. Reserve-os para o serviço.",
+      "6. Escorra os sólidos da sopa e transforme-os em purê bem homogêneo. Junte novamente a sopa coada ao purê. Coe outra vez, usando uma peneira de malha fina ou um pedaço de musselina.",
+      "7. Volte a ferver a sopa suavemente. Adicione o creme de leite e tempere com sal e a pimenta do reino. Aqueça os floretes de brócolis em fundo ou água fervendo suavemente, e guarneça em porções individuais. Sirva em tigelas ou xícaras aquecidas."
+    ],
     "observacoes": ""
   },
   {
@@ -192,9 +672,49 @@
     "categoria": "Molhos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["tomate rasteiro","cenoura","cebola","alho poró","salsão","bouquet garni","alho","manjericão","sal","pimenta"],
-    "ingredientes": ["30 kg tomate rasteiro maduro","2 kg cenoura brunoise","4 kg cebola brunoise","2 maços alho poró brunoise","1 maço salsão brunoise","4 bouquet garni","200 g alho picado","2 maços manjericão fresco","Q.B. de sal e pimenta","Tomate concassé"],
-    "modo_preparo": ["1. Lavar os tomates e dividir 15 kg para o molho sugo e 15 kg para o concassé.","Para o molho sugo:","1. Cortar os tomates ao meio e assar a 200°C até que comece a caramelizar.","2. Retirar do forno e processar num processador.","3. Passar pelo chinoix e reservar.","4. Em uma panela de fundo grosso refogar metade do mirepoix até caramelizar.","5. Adicionar o alho e em seguida a polpa do tomate.","6. Agregar 2 bouquet garni e 1 maço de manjericão fresco.","7. Tampar e cozinhar por 1h.","8. Temperar com sal e pimenta e corrigir a acidez se necessário.","Para o molho concassé:","1. Retirar a pele e as sementes do tomate, cortar em cubos e reservar.","2. Em uma panela de fundo grosso refogar a outra metade do mirepoix até caramelizar.","3. Adicionar o alho e em seguida o tomate concassé.","4. Agregar 2 bouquet garni e o manjericão fresco.","5. Tampar e cozinhar por 1h","6. Temperar com sal e pimenta e corrigir a acidez se necessário."],
+    "tags_ingredientes": [
+      "tomate rasteiro",
+      "cenoura",
+      "cebola",
+      "alho-poró",
+      "salsão",
+      "bouquet garni",
+      "alho",
+      "manjericão",
+      "sal",
+      "pimenta"
+    ],
+    "ingredientes": [
+      "30 kg tomate rasteiro maduro",
+      "2 kg cenoura brunoise",
+      "4 kg cebola brunoise",
+      "2 maços alho poró brunoise",
+      "1 maço salsão brunoise",
+      "4 bouquet garni",
+      "200 g alho picado",
+      "2 maços manjericão fresco",
+      "Q.B. de sal e pimenta",
+      "Tomate concassé"
+    ],
+    "modo_preparo": [
+      "1. Lavar os tomates e dividir 15 kg para o molho sugo e 15 kg para o concassé.",
+      "Para o molho sugo:",
+      "1. Cortar os tomates ao meio e assar a 200°C até que comece a caramelizar.",
+      "2. Retirar do forno e processar num processador.",
+      "3. Passar pelo chinoix e reservar.",
+      "4. Em uma panela de fundo grosso refogar metade do mirepoix até caramelizar.",
+      "5. Adicionar o alho e em seguida a polpa do tomate.",
+      "6. Agregar 2 bouquet garni e 1 maço de manjericão fresco.",
+      "7. Tampar e cozinhar por 1h.",
+      "8. Temperar com sal e pimenta e corrigir a acidez se necessário.",
+      "Para o molho concassé:",
+      "1. Retirar a pele e as sementes do tomate, cortar em cubos e reservar.",
+      "2. Em uma panela de fundo grosso refogar a outra metade do mirepoix até caramelizar.",
+      "3. Adicionar o alho e em seguida o tomate concassé.",
+      "4. Agregar 2 bouquet garni e o manjericão fresco.",
+      "5. Tampar e cozinhar por 1h",
+      "6. Temperar com sal e pimenta e corrigir a acidez se necessário."
+    ],
     "observacoes": ""
   },
   {
@@ -203,9 +723,29 @@
     "categoria": "Molhos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["manteiga","farinha de trigo","leite","cebola piqué","sal","pimenta","noz moscada"],
-    "ingredientes": ["50 g manteiga","50 g farinha de trigo","1 I de Leite","1 Cebola Piqué","Q.B de Sal e pimenta","Noz Moscada a gosto"],
-    "modo_preparo": ["1. Numa panela grande, derreta a manteiga. Junte a farinha e mexa vigorosamente com a colher de silicone, por cerca de 2 minutos. Essa mistura é chamada de roux.","2. Coloque o leite em duas vezes e, com a ajuda de um fouet, misture bem, até levantar fervura.","3. Adicione a cebola piqué e abaixe o fogo e deixe cozinhar por cerca de 10 minutos, mexendo de vez em quando.","4. No fim, tempere com noz-moscada, sal e pimenta-do-reino moída na hora."],
+    "tags_ingredientes": [
+      "manteiga",
+      "farinha de trigo",
+      "leite",
+      "cebola piqué",
+      "sal",
+      "pimenta",
+      "noz moscada"
+    ],
+    "ingredientes": [
+      "50 g manteiga",
+      "50 g farinha de trigo",
+      "1 I de Leite",
+      "1 Cebola Piqué",
+      "Q.B de Sal e pimenta",
+      "Noz Moscada a gosto"
+    ],
+    "modo_preparo": [
+      "1. Numa panela grande, derreta a manteiga. Junte a farinha e mexa vigorosamente com a colher de silicone, por cerca de 2 minutos. Essa mistura é chamada de roux.",
+      "2. Coloque o leite em duas vezes e, com a ajuda de um fouet, misture bem, até levantar fervura.",
+      "3. Adicione a cebola piqué e abaixe o fogo e deixe cozinhar por cerca de 10 minutos, mexendo de vez em quando.",
+      "4. No fim, tempere com noz-moscada, sal e pimenta-do-reino moída na hora."
+    ],
     "observacoes": ""
   },
   {
@@ -214,9 +754,43 @@
     "categoria": "Molhos",
     "tempo_preparo": "1h30min",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["fundo escuro de carne","bacon","cenoura","cebola","cogumelo","alho","tomate rasteiro","extrato de tomate","bouquet garni","manteiga","farinha","pimenta em grão"],
-    "ingredientes": ["1,5 I fundo escuro de carne","500 g bacon","500 g cenoura","500  cebola","500 g cogumelo","100 g alho","350 g tomate rasteiro","30 g extrato de tomate","1 bouquet garni","70 g manteiga","70 g farinha","Q.b. de Pimentas em grãos"],
-    "modo_preparo": ["1. Refogar o bacon com a manteiga em uma panela.","2. Incorporar a guarnição aromática e cozinhar até caramelizar.","3. Polvilhar a farinha até fazer um roux escuro.","4. Acrescentar o tomate e o extrato e fazer a pinçage.","5. Despejar o fundo escuro mexendo aos poucos para não formar grumos.","6. Colocar o bouquet garni e cozinhar tampado por 1h30min.","7. Passar o molho pelo chinoix assim que adquirir consistência espessa."],
+    "tags_ingredientes": [
+      "fundo escuro de carne",
+      "bacon",
+      "cenoura",
+      "cebola",
+      "cogumelo",
+      "alho",
+      "tomate rasteiro",
+      "extrato de tomate",
+      "bouquet garni",
+      "manteiga",
+      "farinha",
+      "pimenta em grão"
+    ],
+    "ingredientes": [
+      "1,5 I fundo escuro de carne",
+      "500 g bacon",
+      "500 g cenoura",
+      "500  cebola",
+      "500 g cogumelo",
+      "100 g alho",
+      "350 g tomate rasteiro",
+      "30 g extrato de tomate",
+      "1 bouquet garni",
+      "70 g manteiga",
+      "70 g farinha",
+      "Q.b. de Pimentas em grãos"
+    ],
+    "modo_preparo": [
+      "1. Refogar o bacon com a manteiga em uma panela.",
+      "2. Incorporar a guarnição aromática e cozinhar até caramelizar.",
+      "3. Polvilhar a farinha até fazer um roux escuro.",
+      "4. Acrescentar o tomate e o extrato e fazer a pinçage.",
+      "5. Despejar o fundo escuro mexendo aos poucos para não formar grumos.",
+      "6. Colocar o bouquet garni e cozinhar tampado por 1h30min.",
+      "7. Passar o molho pelo chinoix assim que adquirir consistência espessa."
+    ],
     "observacoes": ""
   },
   {
@@ -225,9 +799,31 @@
     "categoria": "Arroz, Cereais e Grãos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["manteiga","cebola","arroz arbóreo","arroz carnaroli","arroz vialone nano","vinho branco","caldo de legumes","sal"],
-    "ingredientes": ["80 g Manteiga","2 uni Cebola brunoise","1 kg Arroz Arbóreo/carnaroli /vialone nano","500 ml Vinho Branco","Q.B. de Caldo de Legumes","Q.B. de Sal"],
-    "modo_preparo": ["1. Em uma panela, acrescentar a manteiga derretida e, em seguida, a cebola. Refogar até murchar e colocar o arroz sem lavá-lo.","2. Acrescente o vinho branco e deixe que o álcool evapore e o arroz comece a soltar o amido, sempre mexendo. Adicione um pouco de sal.","3. Neste momento começa o processo de hidratação do risoto com o caldo. Uma concha por vez e sempre mexendo.","4. Quando verificar que o líquido fique espesso por causa do amido do arroz, refogue por mais 5 minutos e depois retire do fogo e despeje em uma forma grande para resfriar rapidamente e parar a cocção.","5. Essa base pode ser usada em seguida, ou pode ser porcionada para posterior congelamento ou apenas refrigeração."],
+    "tags_ingredientes": [
+      "manteiga",
+      "cebola",
+      "arroz arbóreo",
+      "arroz carnaroli",
+      "arroz vialone nano",
+      "vinho branco",
+      "caldo de legumes",
+      "sal"
+    ],
+    "ingredientes": [
+      "80 g Manteiga",
+      "2 uni Cebola brunoise",
+      "1 kg Arroz Arbóreo/carnaroli /vialone nano",
+      "500 ml Vinho Branco",
+      "Q.B. de Caldo de Legumes",
+      "Q.B. de Sal"
+    ],
+    "modo_preparo": [
+      "1. Em uma panela, acrescentar a manteiga derretida e, em seguida, a cebola. Refogar até murchar e colocar o arroz sem lavá-lo.",
+      "2. Acrescente o vinho branco e deixe que o álcool evapore e o arroz comece a soltar o amido, sempre mexendo. Adicione um pouco de sal.",
+      "3. Neste momento começa o processo de hidratação do risoto com o caldo. Uma concha por vez e sempre mexendo.",
+      "4. Quando verificar que o líquido fique espesso por causa do amido do arroz, refogue por mais 5 minutos e depois retire do fogo e despeje em uma forma grande para resfriar rapidamente e parar a cocção.",
+      "5. Essa base pode ser usada em seguida, ou pode ser porcionada para posterior congelamento ou apenas refrigeração."
+    ],
     "observacoes": ""
   },
   {
@@ -236,9 +832,40 @@
     "categoria": "Arroz, Cereais e Grãos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["base de risoto","queijo parmesão","paellero","ovo","farinha de trigo","farinha de rosca","farinha panko","óleo","queijo gruyere","muçarela","cogumelo","linguiça"],
-    "ingredientes": ["1 xícara de base de risoto","25 g de queijo parmesão ralado","½ pacote de paellero","Empanamento","1 ovo","½ xícara de farinha de trigo","½ xícara de farinha de rosca ou farinha panko","2 xícaras de óleo para fritar","Opções de recheio","Queijo gruyere/muçarela/cogumelos/linguiça"],
-    "modo_preparo": ["1. Finalize a base de risoto com paellero e queijo parmesão e resfrie.","2. Corte a muçarela em 8 cubinhos de aproximadamente 1,5 cm. Separe três recipientes fundos. Em um, quebre o ovo e bata com um garfo para misturar. No outro, coloque a farinha de trigo e no último coloque a farinha de rosca ou panko.","3. Para moldar os bolinhos: separe uma tigela com um pouco de água; umedeça as mãos e enrole uma porção de risoto do tamanho de uma bola de pingue-pongue aperte bem para firmar e deixar o bolinho compacto. Com o dedo, faça um buraco no bolinho e recheie com um cubo de queijo. Aperte e enrole novamente para fechar. Transfira para uma assadeira e repita com o restante.","4. Para empanar: primeiro, passe o bolinho na farinha de trigo, depois pelo ovo batido e deixe escorrer o excesso; em seguida, passe pela farinha de rosca ou panko, cobrindo toda a superfície, e volte para a assadeira. Repita com os outros.","5. Leve uma panela pequena com o óleo para aquecer em fogo médio. Forre uma travessa com papel toalha.","6. Assim que o óleo aquecer, diminua o fogo. Com uma escumadeira, mergulhe os bolinhos e deixe fritar por cerca de 3 minutos, até dourar mexa delicadamente para que dourem por igual e não grudem no fundo. Com a escumadeira, retire e transfira para a travessa forrada com papel toalha. Frite o restante e sirva a seguir, ainda quente."],
+    "tags_ingredientes": [
+      "base de risoto",
+      "parmesão",
+      "paellero",
+      "ovo",
+      "farinha de trigo",
+      "farinha de rosca",
+      "farinha panko",
+      "óleo",
+      "gruyère",
+      "mussarela",
+      "cogumelo",
+      "linguiça"
+    ],
+    "ingredientes": [
+      "1 xícara de base de risoto",
+      "25 g de queijo parmesão ralado",
+      "½ pacote de paellero",
+      "Empanamento",
+      "1 ovo",
+      "½ xícara de farinha de trigo",
+      "½ xícara de farinha de rosca ou farinha panko",
+      "2 xícaras de óleo para fritar",
+      "Opções de recheio",
+      "Queijo gruyere/muçarela/cogumelos/linguiça"
+    ],
+    "modo_preparo": [
+      "1. Finalize a base de risoto com paellero e queijo parmesão e resfrie.",
+      "2. Corte a muçarela em 8 cubinhos de aproximadamente 1,5 cm. Separe três recipientes fundos. Em um, quebre o ovo e bata com um garfo para misturar. No outro, coloque a farinha de trigo e no último coloque a farinha de rosca ou panko.",
+      "3. Para moldar os bolinhos: separe uma tigela com um pouco de água; umedeça as mãos e enrole uma porção de risoto do tamanho de uma bola de pingue-pongue aperte bem para firmar e deixar o bolinho compacto. Com o dedo, faça um buraco no bolinho e recheie com um cubo de queijo. Aperte e enrole novamente para fechar. Transfira para uma assadeira e repita com o restante.",
+      "4. Para empanar: primeiro, passe o bolinho na farinha de trigo, depois pelo ovo batido e deixe escorrer o excesso; em seguida, passe pela farinha de rosca ou panko, cobrindo toda a superfície, e volte para a assadeira. Repita com os outros.",
+      "5. Leve uma panela pequena com o óleo para aquecer em fogo médio. Forre uma travessa com papel toalha.",
+      "6. Assim que o óleo aquecer, diminua o fogo. Com uma escumadeira, mergulhe os bolinhos e deixe fritar por cerca de 3 minutos, até dourar mexa delicadamente para que dourem por igual e não grudem no fundo. Com a escumadeira, retire e transfira para a travessa forrada com papel toalha. Frite o restante e sirva a seguir, ainda quente."
+    ],
     "observacoes": ""
   },
   {
@@ -247,9 +874,44 @@
     "categoria": "Arroz, Cereais e Grãos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["cebola","azeite","arroz para risoto","vinho branco","cogumelo shiitake","cogumelo-de-paris","caldo de legumes","sal","pimenta-do-reino","parmesão","manteiga","salsinha"],
-    "ingredientes": ["1 cebola brunoise","2 colheres (sopa) de azeite","3 xícaras de arroz para risoto","11½ xícara de vinho branco","200 g de cogumelos shiitake","200 g de cogumelos-de-paris","9 xícaras do caldo de legumes","Sal e pimenta-do-reino moída na hora a gosto","100 a 150 g de parmesão ralado","50 g de manteiga gelada","1¼ de xícara de salsinha"],
-    "modo_preparo": ["1. Lave, seque e pique a salsinha. Reserve.","2. Lave os cogumelos, corte-os em 4 partes.","3. Leve uma frigideira grande ao fogo até esquentar bastante. Coloque uma colher de azeite e adicione o shitake, aguarde dourar, tempere com sal, pimenta-do-reino a gosto e transfira para uma tigela. Repita o processo com o cogumelo Paris, reserve.","4. Numa panela, coloque as 9 xícaras de caldo coado e leve ao fogo alto. Quando ferver, abaixe o fogo.","5. Numa outra panela, coloque o azeite, a cebola e leve ao fogo baixo. Quando a cebola ficar transparente, aumente o fogo, coloque o arroz e refogue por aproximadamente 2 minutos.","6. Coloque o vinho e mexa vigorosamente até evaporar.","7. Junte o caldo aos poucos e mexa até secar.","8. Quando estiver al dente adicione os cogumelos salteados, agregue o parmesão e finalize com a manteiga gelada para dar brilho","9. Acerte o tempero, decore com a salsinha e sirva imediatamente."],
+    "tags_ingredientes": [
+      "cebola",
+      "azeite",
+      "arroz para risoto",
+      "vinho branco",
+      "shiitake",
+      "cogumelo-de-paris",
+      "caldo de legumes",
+      "sal",
+      "pimenta-do-reino",
+      "parmesão",
+      "manteiga",
+      "salsinha"
+    ],
+    "ingredientes": [
+      "1 cebola brunoise",
+      "2 colheres (sopa) de azeite",
+      "3 xícaras de arroz para risoto",
+      "11½ xícara de vinho branco",
+      "200 g de cogumelos shiitake",
+      "200 g de cogumelos-de-paris",
+      "9 xícaras do caldo de legumes",
+      "Sal e pimenta-do-reino moída na hora a gosto",
+      "100 a 150 g de parmesão ralado",
+      "50 g de manteiga gelada",
+      "1¼ de xícara de salsinha"
+    ],
+    "modo_preparo": [
+      "1. Lave, seque e pique a salsinha. Reserve.",
+      "2. Lave os cogumelos, corte-os em 4 partes.",
+      "3. Leve uma frigideira grande ao fogo até esquentar bastante. Coloque uma colher de azeite e adicione o shitake, aguarde dourar, tempere com sal, pimenta-do-reino a gosto e transfira para uma tigela. Repita o processo com o cogumelo Paris, reserve.",
+      "4. Numa panela, coloque as 9 xícaras de caldo coado e leve ao fogo alto. Quando ferver, abaixe o fogo.",
+      "5. Numa outra panela, coloque o azeite, a cebola e leve ao fogo baixo. Quando a cebola ficar transparente, aumente o fogo, coloque o arroz e refogue por aproximadamente 2 minutos.",
+      "6. Coloque o vinho e mexa vigorosamente até evaporar.",
+      "7. Junte o caldo aos poucos e mexa até secar.",
+      "8. Quando estiver al dente adicione os cogumelos salteados, agregue o parmesão e finalize com a manteiga gelada para dar brilho",
+      "9. Acerte o tempero, decore com a salsinha e sirva imediatamente."
+    ],
     "observacoes": ""
   },
   {
@@ -258,9 +920,49 @@
     "categoria": "Arroz, Cereais e Grãos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["cebola","cenoura","salsão","alho poró","azeite","arroz para risoto","vinho branco","camarão","caldo de peixe","caldo de camarão","sal","pimenta-do-reino","parmesão","manteiga","cebolete"],
-    "ingredientes": ["1 cebola brunoise","½ cenoura brunoise","2 talos de salsão brunoise","1 bulbo de alho poró brunoise","2 colheres (sopa) de azeite","3 xícaras de arroz para risoto","1 ½ xícara de vinho branco","400 g de camarão limpo","9 xícaras do caldo de peixe ou de camarão","Sal e pimenta-do-reino moída na hora a gosto","100 a 150 g de parmesão ralado","50 g de manteiga gelada","1 maço de cebolete"],
-    "modo_preparo": ["1. Lave, seque e pique a cebolete. Reserve.","2. Tempere o camarão com sal, pimenta e azeite. Reserve.","3. Numa panela, coloque as 9 xícaras de caldo coado e leve ao fogo alto. Quando ferver, abaixe o fogo.","4. Numa outra panela salteie os camarões deixando-os dourados e levemente mal passados e reserve.","5. Na mesma panela, coloque o azeite, a cebola e leve ao fogo baixo. Quando a cebola ficar transparente, aumente o fogo, coloque o arroz e refogue por aproximadamente 2 minutos.","6. Coloque o vinho e mexa vigorosamente até evaporar.","7. Junte o caldo aos poucos e mexa até secar.","8. Quando estiver al dente adicione os camarões salteados, agregue o parmesão e finalize com a manteiga gelada para dar brilho","9. Acerte o tempero, decore com a cebolete e sirva imediatamente."],
+    "tags_ingredientes": [
+      "cebola",
+      "cenoura",
+      "salsão",
+      "alho-poró",
+      "azeite",
+      "arroz para risoto",
+      "vinho branco",
+      "camarão",
+      "caldo de peixe",
+      "caldo de camarão",
+      "sal",
+      "pimenta-do-reino",
+      "parmesão",
+      "manteiga",
+      "cebolete"
+    ],
+    "ingredientes": [
+      "1 cebola brunoise",
+      "½ cenoura brunoise",
+      "2 talos de salsão brunoise",
+      "1 bulbo de alho poró brunoise",
+      "2 colheres (sopa) de azeite",
+      "3 xícaras de arroz para risoto",
+      "1 ½ xícara de vinho branco",
+      "400 g de camarão limpo",
+      "9 xícaras do caldo de peixe ou de camarão",
+      "Sal e pimenta-do-reino moída na hora a gosto",
+      "100 a 150 g de parmesão ralado",
+      "50 g de manteiga gelada",
+      "1 maço de cebolete"
+    ],
+    "modo_preparo": [
+      "1. Lave, seque e pique a cebolete. Reserve.",
+      "2. Tempere o camarão com sal, pimenta e azeite. Reserve.",
+      "3. Numa panela, coloque as 9 xícaras de caldo coado e leve ao fogo alto. Quando ferver, abaixe o fogo.",
+      "4. Numa outra panela salteie os camarões deixando-os dourados e levemente mal passados e reserve.",
+      "5. Na mesma panela, coloque o azeite, a cebola e leve ao fogo baixo. Quando a cebola ficar transparente, aumente o fogo, coloque o arroz e refogue por aproximadamente 2 minutos.",
+      "6. Coloque o vinho e mexa vigorosamente até evaporar.",
+      "7. Junte o caldo aos poucos e mexa até secar.",
+      "8. Quando estiver al dente adicione os camarões salteados, agregue o parmesão e finalize com a manteiga gelada para dar brilho",
+      "9. Acerte o tempero, decore com a cebolete e sirva imediatamente."
+    ],
     "observacoes": ""
   },
   {
@@ -269,9 +971,42 @@
     "categoria": "Arroz, Cereais e Grãos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["cebola","azeite","arroz para risoto","vinho branco","mignon","caldo de carne","sal","pimenta-do-reino","parmesão","manteiga","cebolete"],
-    "ingredientes": ["1 cebola brunoise","2 colheres (sopa) de azeite","3 xícaras de arroz para risoto","11½ xícara de vinho branco","400 g de emincé de mignon","9 xícaras do caldo de carne","Sal e pimenta-do-reino moída na hora a gosto","100 a 150 g de parmesão ralado","50 g de manteiga gelada","1 maço de cebolete"],
-    "modo_preparo": ["1. Lave, seque e pique a cebolete. Reserve.","2. Tempere o mignon com sal, pimenta e azeite. Reserve.","3. Numa panela, coloque as 9 xícaras de caldo coado e leve ao fogo alto. Quando ferver, abaixe o fogo.","4. Numa outra panela sele o mignon deixando-os dourados e mal passados e reserve.","5. Na mesma panela, coloque o azeite, a cebola e leve ao fogo baixo. Quando a cebola ficar transparente, aumente o fogo, coloque o arroz e refogue por aproximadamente 2 minutos.","6. Coloque o vinho e mexa vigorosamente até evaporar.","7. Junte o caldo aos poucos e mexa até secar.","8. Quando estiver al dente adicione o mignon selado, agregue o parmesão e finalize com a manteiga gelada para dar brilho","9. Acerte o tempero, decore com a cebolete e sirva imediatamente."],
+    "tags_ingredientes": [
+      "cebola",
+      "azeite",
+      "arroz para risoto",
+      "vinho branco",
+      "mignon",
+      "caldo de carne",
+      "sal",
+      "pimenta-do-reino",
+      "parmesão",
+      "manteiga",
+      "cebolete"
+    ],
+    "ingredientes": [
+      "1 cebola brunoise",
+      "2 colheres (sopa) de azeite",
+      "3 xícaras de arroz para risoto",
+      "11½ xícara de vinho branco",
+      "400 g de emincé de mignon",
+      "9 xícaras do caldo de carne",
+      "Sal e pimenta-do-reino moída na hora a gosto",
+      "100 a 150 g de parmesão ralado",
+      "50 g de manteiga gelada",
+      "1 maço de cebolete"
+    ],
+    "modo_preparo": [
+      "1. Lave, seque e pique a cebolete. Reserve.",
+      "2. Tempere o mignon com sal, pimenta e azeite. Reserve.",
+      "3. Numa panela, coloque as 9 xícaras de caldo coado e leve ao fogo alto. Quando ferver, abaixe o fogo.",
+      "4. Numa outra panela sele o mignon deixando-os dourados e mal passados e reserve.",
+      "5. Na mesma panela, coloque o azeite, a cebola e leve ao fogo baixo. Quando a cebola ficar transparente, aumente o fogo, coloque o arroz e refogue por aproximadamente 2 minutos.",
+      "6. Coloque o vinho e mexa vigorosamente até evaporar.",
+      "7. Junte o caldo aos poucos e mexa até secar.",
+      "8. Quando estiver al dente adicione o mignon selado, agregue o parmesão e finalize com a manteiga gelada para dar brilho",
+      "9. Acerte o tempero, decore com a cebolete e sirva imediatamente."
+    ],
     "observacoes": "Pode adicionar bacon em cubos ou parma crocante para finalização."
   },
   {
@@ -280,9 +1015,22 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["farinha de trigo","ovo"],
-    "ingredientes": ["500 g de farinha de trigo","5 ovos"],
-    "modo_preparo": ["1. Coloque a farinha de trigo e o sal sobre uma superfície e faça uma cova no centro.","2. Quebre os ovos um a um dentro da cova.","3. Sove a massa. Amasse com o punho e vá recolhendo com os dedos até a massa ficar lisa e elástica. Se for necessário, coloque um pouco de água ou farinha.","4. A massa deverá ficar bem firme.","5. Descanse a massa por pelo menos 30 minutos.","6. Lamine a massa no cilindro e dê o formato desejado."],
+    "tags_ingredientes": [
+      "farinha de trigo",
+      "ovo"
+    ],
+    "ingredientes": [
+      "500 g de farinha de trigo",
+      "5 ovos"
+    ],
+    "modo_preparo": [
+      "1. Coloque a farinha de trigo e o sal sobre uma superfície e faça uma cova no centro.",
+      "2. Quebre os ovos um a um dentro da cova.",
+      "3. Sove a massa. Amasse com o punho e vá recolhendo com os dedos até a massa ficar lisa e elástica. Se for necessário, coloque um pouco de água ou farinha.",
+      "4. A massa deverá ficar bem firme.",
+      "5. Descanse a massa por pelo menos 30 minutos.",
+      "6. Lamine a massa no cilindro e dê o formato desejado."
+    ],
     "observacoes": ""
   },
   {
@@ -291,9 +1039,24 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["farinha de trigo","ovo","beterraba"],
-    "ingredientes": ["400 g farinha de trigo","3 ovos","150 g purê de beterraba","20 g beterraba em pó"],
-    "modo_preparo": ["1. Cozinhe a beterraba e depois que esfriar bata no liquidificador com os ovos.","2. Misturar o trigo com a beterraba em pó e o sal e reserve.","3. Sove a massa até ficar homogênea.","4. Descanse a massa por pelo menos 30 minutos.","5. Lamine a massa no cilindro e dê o formato desejado."],
+    "tags_ingredientes": [
+      "farinha de trigo",
+      "ovo",
+      "beterraba"
+    ],
+    "ingredientes": [
+      "400 g farinha de trigo",
+      "3 ovos",
+      "150 g purê de beterraba",
+      "20 g beterraba em pó"
+    ],
+    "modo_preparo": [
+      "1. Cozinhe a beterraba e depois que esfriar bata no liquidificador com os ovos.",
+      "2. Misturar o trigo com a beterraba em pó e o sal e reserve.",
+      "3. Sove a massa até ficar homogênea.",
+      "4. Descanse a massa por pelo menos 30 minutos.",
+      "5. Lamine a massa no cilindro e dê o formato desejado."
+    ],
     "observacoes": ""
   },
   {
@@ -302,9 +1065,25 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["espinafre","farinha de trigo","ovo","sal"],
-    "ingredientes": ["1 maço de espinafre fresco (só folhas)","300 g farinha de trigo","2 ovos","Q.B. de sal"],
-    "modo_preparo": ["1. Branqueie as folhas de espinafre e esprema até ficar seco.","2. Bata o espinafre com os ovos no liquidificador e depois agregue aos ingredientes secos.","3. Sove a massa até ficar homogênea.","4. Descanse a massa por pelo menos 30 minutos.","5. Lamine a massa no cilindro e dê o formato desejado."],
+    "tags_ingredientes": [
+      "espinafre",
+      "farinha de trigo",
+      "ovo",
+      "sal"
+    ],
+    "ingredientes": [
+      "1 maço de espinafre fresco (só folhas)",
+      "300 g farinha de trigo",
+      "2 ovos",
+      "Q.B. de sal"
+    ],
+    "modo_preparo": [
+      "1. Branqueie as folhas de espinafre e esprema até ficar seco.",
+      "2. Bata o espinafre com os ovos no liquidificador e depois agregue aos ingredientes secos.",
+      "3. Sove a massa até ficar homogênea.",
+      "4. Descanse a massa por pelo menos 30 minutos.",
+      "5. Lamine a massa no cilindro e dê o formato desejado."
+    ],
     "observacoes": ""
   },
   {
@@ -313,9 +1092,28 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["massa pré-cozida","ricota","presunto","queijo mussarela","cream cheese"],
-    "ingredientes": ["Massa pré-cozida em formatos retangulares (10X15 cm)","Recheio","200 g de Ricota amassada","200 g de presunto ralado","200 g de queijo mussarela ralado","60 g de cream cheese"],
-    "modo_preparo": ["1. Misture todos os ingredientes do recheio em um bowl até formar uma \"pasta\" homogênea.","2. Disponha o recheio sobre a massa de canelone e enrole formando um \"caninho\" recheado.","3. Coloque o molho de sua preferência em uma travessa e coloque os canelones com 1 cm de distância.","4. Cubra com mais molho e salpique parmesão ralado.","5. Leve ao forno para gratinar e sirva quente."],
+    "tags_ingredientes": [
+      "massa pré-cozida",
+      "ricota",
+      "presunto",
+      "mussarela",
+      "cream cheese"
+    ],
+    "ingredientes": [
+      "Massa pré-cozida em formatos retangulares (10X15 cm)",
+      "Recheio",
+      "200 g de Ricota amassada",
+      "200 g de presunto ralado",
+      "200 g de queijo mussarela ralado",
+      "60 g de cream cheese"
+    ],
+    "modo_preparo": [
+      "1. Misture todos os ingredientes do recheio em um bowl até formar uma \"pasta\" homogênea.",
+      "2. Disponha o recheio sobre a massa de canelone e enrole formando um \"caninho\" recheado.",
+      "3. Coloque o molho de sua preferência em uma travessa e coloque os canelones com 1 cm de distância.",
+      "4. Cubra com mais molho e salpique parmesão ralado.",
+      "5. Leve ao forno para gratinar e sirva quente."
+    ],
     "observacoes": ""
   },
   {
@@ -324,9 +1122,31 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["presunto","muçarela","ricota","sal","pimenta","cream cheese","massa fresca pré-cozida"],
-    "ingredientes": ["Recheio","1 xícara de presunto ralado","1 xícara de muçarela ralada","1 xícara de ricota","Q.B. de sal e pimenta moída","1/2 xícara de cream cheese","2 placas de Massa fresca pré-cozida para rondele"],
-    "modo_preparo": ["1. Misture todos os ingredientes do molho e aqueça até que homogeneíze.","2. Misture todos os ingredientes do recheio até formar uma pasta e reserve.","3. Disponha uma camada fina de recheio sobre 1 das placas de massa.","4. Enrole a massa recheada formando um \"rocambole\"; corte com uma largura de 3 a 4 cm e disponha sobre o molho de sua preferência em uma travessa.","5. Cubra a massa com mais molho, salpique parmesão ralado e leve ao forno para gratinar."],
+    "tags_ingredientes": [
+      "presunto",
+      "mussarela",
+      "ricota",
+      "sal",
+      "pimenta",
+      "cream cheese",
+      "massa fresca pré-cozida"
+    ],
+    "ingredientes": [
+      "Recheio",
+      "1 xícara de presunto ralado",
+      "1 xícara de muçarela ralada",
+      "1 xícara de ricota",
+      "Q.B. de sal e pimenta moída",
+      "1/2 xícara de cream cheese",
+      "2 placas de Massa fresca pré-cozida para rondele"
+    ],
+    "modo_preparo": [
+      "1. Misture todos os ingredientes do molho e aqueça até que homogeneíze.",
+      "2. Misture todos os ingredientes do recheio até formar uma pasta e reserve.",
+      "3. Disponha uma camada fina de recheio sobre 1 das placas de massa.",
+      "4. Enrole a massa recheada formando um \"rocambole\"; corte com uma largura de 3 a 4 cm e disponha sobre o molho de sua preferência em uma travessa.",
+      "5. Cubra a massa com mais molho, salpique parmesão ralado e leve ao forno para gratinar."
+    ],
     "observacoes": ""
   },
   {
@@ -335,9 +1155,43 @@
     "categoria": "Molhos",
     "tempo_preparo": "2 horas",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["carne moída bovina","bacon","pancetta","cenoura","salsão","alho poró","cebola","molho de tomate","tomate pelatti","vinho tinto seco","sal","pimenta-do-reino","bouquet garni","leite"],
-    "ingredientes": ["1 kg de carne moída bovina","400 g de bacon ou pancetta","150 g de cenoura brunoise","150 g de salsão brunoise","150 g de alho poró brunoise","150 g de cebola brunoise","11 molho de tomate ou tomate pelatti","500 ml vinho tinto seco","Q.B. de Sal e pimenta-do-reino","1 bouquet garni","800 ml leite"],
-    "modo_preparo": ["1. Coloque o bacon picado em uma panela de fundo grosso, deixando cozinhar na própria gordura.","2. Adicione o mirepoix e deixe dourar.","3. Acrescente a carne moída ou picada e mexa até começar a fritar.","4. Junte o vinho tinto e deixar evaporar o álcool.","5. Agregue o tomate e deixar ferver durante duas horas.","6. Nesse período, vá acrescentando, aos poucos, o leite, o sal e a pimenta."],
+    "tags_ingredientes": [
+      "carne moída bovina",
+      "bacon",
+      "pancetta",
+      "cenoura",
+      "salsão",
+      "alho-poró",
+      "cebola",
+      "molho de tomate",
+      "tomate pelatti",
+      "vinho tinto seco",
+      "sal",
+      "pimenta-do-reino",
+      "bouquet garni",
+      "leite"
+    ],
+    "ingredientes": [
+      "1 kg de carne moída bovina",
+      "400 g de bacon ou pancetta",
+      "150 g de cenoura brunoise",
+      "150 g de salsão brunoise",
+      "150 g de alho poró brunoise",
+      "150 g de cebola brunoise",
+      "11 molho de tomate ou tomate pelatti",
+      "500 ml vinho tinto seco",
+      "Q.B. de Sal e pimenta-do-reino",
+      "1 bouquet garni",
+      "800 ml leite"
+    ],
+    "modo_preparo": [
+      "1. Coloque o bacon picado em uma panela de fundo grosso, deixando cozinhar na própria gordura.",
+      "2. Adicione o mirepoix e deixe dourar.",
+      "3. Acrescente a carne moída ou picada e mexa até começar a fritar.",
+      "4. Junte o vinho tinto e deixar evaporar o álcool.",
+      "5. Agregue o tomate e deixar ferver durante duas horas.",
+      "6. Nesse período, vá acrescentando, aos poucos, o leite, o sal e a pimenta."
+    ],
     "observacoes": ""
   },
   {
@@ -346,9 +1200,40 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["leite","manteiga","sal","farinha de trigo","floco de batata","amido de milho","muçarela","molho de tomate","queijo parmesão","manjericão"],
-    "ingredientes": ["Massa","1125 ml de leite","160 g de manteiga","Q.b. de sal","200 g de farinha de trigo","250 g de flocos de batata","80 g de amido de milho","150 g de muçarela em cubos","Molho Marguerita","21 Base de Molho de tomate","50 g de Queijo parmesão ralado","1 bdj de manjericão fresco (folhas)"],
-    "modo_preparo": ["1. Em uma panela de fundo grosso e larga adicione o leite, o sal e a manteiga e ferva.","2. Adicione os secos de uma só vez, mexendo sem parar até que forme uma massa homogênea e que desgrude do fundo da panela.","3. Retire a massa e coloque sobre a bancada e trabalhando-a até ficar lisa.","4. Boleie a massa com 20 g e recheie com o queijo.","5. Disponha as bolinhas em uma travessa com molho de tomate, manjericão e cubra o nhocão com mais molho.","6. Salpique queijo ralado e leve ao forno para gratinar."],
+    "tags_ingredientes": [
+      "leite",
+      "manteiga",
+      "sal",
+      "farinha de trigo",
+      "floco de batata",
+      "amido de milho",
+      "mussarela",
+      "molho de tomate",
+      "parmesão",
+      "manjericão"
+    ],
+    "ingredientes": [
+      "Massa",
+      "1125 ml de leite",
+      "160 g de manteiga",
+      "Q.b. de sal",
+      "200 g de farinha de trigo",
+      "250 g de flocos de batata",
+      "80 g de amido de milho",
+      "150 g de muçarela em cubos",
+      "Molho Marguerita",
+      "21 Base de Molho de tomate",
+      "50 g de Queijo parmesão ralado",
+      "1 bdj de manjericão fresco (folhas)"
+    ],
+    "modo_preparo": [
+      "1. Em uma panela de fundo grosso e larga adicione o leite, o sal e a manteiga e ferva.",
+      "2. Adicione os secos de uma só vez, mexendo sem parar até que forme uma massa homogênea e que desgrude do fundo da panela.",
+      "3. Retire a massa e coloque sobre a bancada e trabalhando-a até ficar lisa.",
+      "4. Boleie a massa com 20 g e recheie com o queijo.",
+      "5. Disponha as bolinhas em uma travessa com molho de tomate, manjericão e cubra o nhocão com mais molho.",
+      "6. Salpique queijo ralado e leve ao forno para gratinar."
+    ],
     "observacoes": ""
   },
   {
@@ -357,9 +1242,28 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["batata asterix","gema","farinha de trigo","sal"],
-    "ingredientes": ["1 kg de batata asterix","2 gemas","⅔ a 1 de xícara de farinha de trigo","1 ½ colher (chá) de sal","Farinha de trigo para polvilhar a bancada"],
-    "modo_preparo": ["1. Lave, descasque e corte as batatas em pedaços grandes, de cerca de 4 cm. Transfira para uma panela média, cubra com água e leve ao fogo alto. Assim que ferver, junte 1 colher (sopa) de sal, abaixe o fogo e deixe cozinhar por 20 minutos, até ficarem macias - espete com um garfo para verificar o ponto.","2. Escorra bem a água e passe as batatas ainda quentes por um espremedor, sobre uma tigela grande.","3. Quando a batata amassada amornar o suficiente para manusear, tempere com 1 1/2 colher (chá) de sal e acrescente 14 de xícara (chá) da farinha de trigo. Misture bem com as mãos.","4. Junte as gemas e amasse bem. Aos poucos, adicione o restante da farinha, amassando bem com as mãos, até dar o ponto de enrolar. Para verificar o ponto, lave as mãos e modele uma bolinha; se não grudar na mão, está no ponto. A quantidade de farinha de trigo usada na receita pode variar, mas evite adicionar em excesso, pois a massa ainda vai absorver mais farinha na hora de modelar.","5. Leve uma panela grande com água ao fogo alto. Unte duas assadeiras grandes (ou refratários) com óleo. Assim que a água ferver, misture 1 colher (sopa) de sal.","6. Enquanto a água ferve, polvilhe a bancada e duas assadeiras com farinha. Para modelar os nhoques, com uma porção de massa, faça um rolinho de cerca de 1 cm de diâmetro; corte em nhoques de cerca de 2 cm cada. Transfira para as assadeiras polvilhadas e repita o procedimento com o restante da massa.","7. Com uma escumadeira, mergulhe cerca de 15 nhoques por vez na água fervente e deixe cozinhar até subirem à superfície. Retire os nhoques com a escumadeira, escorrendo bem a água, e transfira para a assadeira untada com óleo. Cozinhe todos os nhoques."],
+    "tags_ingredientes": [
+      "batata asterix",
+      "gema",
+      "farinha de trigo",
+      "sal"
+    ],
+    "ingredientes": [
+      "1 kg de batata asterix",
+      "2 gemas",
+      "⅔ a 1 de xícara de farinha de trigo",
+      "1 ½ colher (chá) de sal",
+      "Farinha de trigo para polvilhar a bancada"
+    ],
+    "modo_preparo": [
+      "1. Lave, descasque e corte as batatas em pedaços grandes, de cerca de 4 cm. Transfira para uma panela média, cubra com água e leve ao fogo alto. Assim que ferver, junte 1 colher (sopa) de sal, abaixe o fogo e deixe cozinhar por 20 minutos, até ficarem macias - espete com um garfo para verificar o ponto.",
+      "2. Escorra bem a água e passe as batatas ainda quentes por um espremedor, sobre uma tigela grande.",
+      "3. Quando a batata amassada amornar o suficiente para manusear, tempere com 1 1/2 colher (chá) de sal e acrescente 14 de xícara (chá) da farinha de trigo. Misture bem com as mãos.",
+      "4. Junte as gemas e amasse bem. Aos poucos, adicione o restante da farinha, amassando bem com as mãos, até dar o ponto de enrolar. Para verificar o ponto, lave as mãos e modele uma bolinha; se não grudar na mão, está no ponto. A quantidade de farinha de trigo usada na receita pode variar, mas evite adicionar em excesso, pois a massa ainda vai absorver mais farinha na hora de modelar.",
+      "5. Leve uma panela grande com água ao fogo alto. Unte duas assadeiras grandes (ou refratários) com óleo. Assim que a água ferver, misture 1 colher (sopa) de sal.",
+      "6. Enquanto a água ferve, polvilhe a bancada e duas assadeiras com farinha. Para modelar os nhoques, com uma porção de massa, faça um rolinho de cerca de 1 cm de diâmetro; corte em nhoques de cerca de 2 cm cada. Transfira para as assadeiras polvilhadas e repita o procedimento com o restante da massa.",
+      "7. Com uma escumadeira, mergulhe cerca de 15 nhoques por vez na água fervente e deixe cozinhar até subirem à superfície. Retire os nhoques com a escumadeira, escorrendo bem a água, e transfira para a assadeira untada com óleo. Cozinhe todos os nhoques."
+    ],
     "observacoes": ""
   },
   {
@@ -368,9 +1272,37 @@
     "categoria": "Molhos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["cebola","manteiga","cogumelo paris","shitake","vinho branco seco","sal","pimenta","demi-glace","fundo escuro de carne","tomilho"],
-    "ingredientes": ["1 cebola brunoise","50 g de manteiga","1 bdj de cogumelo Paris cortado em 4 partes","1 bdj de shitake cortado em 4 partes","200 ml de vinho branco seco","Q.B. de sal e pimenta moída","500 ml de demi-glace ou fundo escuro de carne","3 ramos de tomilho fresco"],
-    "modo_preparo": ["1. Refogue a cebola na manteiga em fogo médio.","2. Adicione os cogumelos e continue a refogar até que os sucos evaporem.","3. Adicione o vinho para deglaçar a panela.","4. Cozinhe até que o vinho esteja reduzido.","5. Adicione o Demi-glace ou o fundo escuro e o tomilho e ferva até que o molho tenha boa consistência e sabor.","6. Tempere com sal e pimenta.","7. Sirva com o gnocchi."],
+    "tags_ingredientes": [
+      "cebola",
+      "manteiga",
+      "cogumelo-de-paris",
+      "shiitake",
+      "vinho branco seco",
+      "sal",
+      "pimenta",
+      "demi-glace",
+      "fundo escuro de carne",
+      "tomilho"
+    ],
+    "ingredientes": [
+      "1 cebola brunoise",
+      "50 g de manteiga",
+      "1 bdj de cogumelo Paris cortado em 4 partes",
+      "1 bdj de shitake cortado em 4 partes",
+      "200 ml de vinho branco seco",
+      "Q.B. de sal e pimenta moída",
+      "500 ml de demi-glace ou fundo escuro de carne",
+      "3 ramos de tomilho fresco"
+    ],
+    "modo_preparo": [
+      "1. Refogue a cebola na manteiga em fogo médio.",
+      "2. Adicione os cogumelos e continue a refogar até que os sucos evaporem.",
+      "3. Adicione o vinho para deglaçar a panela.",
+      "4. Cozinhe até que o vinho esteja reduzido.",
+      "5. Adicione o Demi-glace ou o fundo escuro e o tomilho e ferva até que o molho tenha boa consistência e sabor.",
+      "6. Tempere com sal e pimenta.",
+      "7. Sirva com o gnocchi."
+    ],
     "observacoes": ""
   },
   {
@@ -379,9 +1311,41 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["farinha de trigo","ovo","manteiga","sal","água","azeite","ricota","batata"],
-    "ingredientes": ["Massa","500 g de Farinha de Trigo","1 ovo","1 colher (sopa) de manteiga","Q.B. de sal","Água até dar o ponto (aproximadamente 150 ml)","Recheio","3 colheres (sopa) de azeite","200 g de ricota","150 g de batata","Sal à gosto"],
-    "modo_preparo": ["Massa:","1. Em uma vasilha misture a farinha de trigo, o ovo e o óleo. Aos poucos acrescente a água e vá sovando bem a massa até que fique homogênea e desgrude com facilidade de sua mão.","2. A seguir abra a massa até adquirir uma espessura fina, depois corte a massa em discos com um cortador redondo (9 cm de diâmetro).","3. Em seguida coloque o recheio no centro do disco e dobre a massa sobre o recheio, formando uma meia lua.","4. Para fechar bem, com os dedos dê \"beliscões\" na lateral arredondada da massa, ou use um garfo e feche como pastel.","5. Depois de pronto é só ferver água com sal e cozinhar os Pierogi até que fiquem al dente. E servir com o molho de sua preferência.","Recheio:","1. Coloque as batatas em um espremedor de batatas ainda quente e amasse-as. Espere esfriar.","2. Moa a ricota e reserve.","3. Depois de frio misture a batata, a ricota, o azeite e o sal a gosto até que forme uma mistura homogênea. Recheie os pierogi."],
+    "tags_ingredientes": [
+      "farinha de trigo",
+      "ovo",
+      "manteiga",
+      "sal",
+      "água",
+      "azeite",
+      "ricota",
+      "batata"
+    ],
+    "ingredientes": [
+      "Massa",
+      "500 g de Farinha de Trigo",
+      "1 ovo",
+      "1 colher (sopa) de manteiga",
+      "Q.B. de sal",
+      "Água até dar o ponto (aproximadamente 150 ml)",
+      "Recheio",
+      "3 colheres (sopa) de azeite",
+      "200 g de ricota",
+      "150 g de batata",
+      "Sal à gosto"
+    ],
+    "modo_preparo": [
+      "Massa:",
+      "1. Em uma vasilha misture a farinha de trigo, o ovo e o óleo. Aos poucos acrescente a água e vá sovando bem a massa até que fique homogênea e desgrude com facilidade de sua mão.",
+      "2. A seguir abra a massa até adquirir uma espessura fina, depois corte a massa em discos com um cortador redondo (9 cm de diâmetro).",
+      "3. Em seguida coloque o recheio no centro do disco e dobre a massa sobre o recheio, formando uma meia lua.",
+      "4. Para fechar bem, com os dedos dê \"beliscões\" na lateral arredondada da massa, ou use um garfo e feche como pastel.",
+      "5. Depois de pronto é só ferver água com sal e cozinhar os Pierogi até que fiquem al dente. E servir com o molho de sua preferência.",
+      "Recheio:",
+      "1. Coloque as batatas em um espremedor de batatas ainda quente e amasse-as. Espere esfriar.",
+      "2. Moa a ricota e reserve.",
+      "3. Depois de frio misture a batata, a ricota, o azeite e o sal a gosto até que forme uma mistura homogênea. Recheie os pierogi."
+    ],
     "observacoes": ""
   },
   {
@@ -390,9 +1354,26 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["água","ovo","farinha de trigo","sal"],
-    "ingredientes": ["250 ml de água","5 ovos","500 g Farinha de trigo","Q.B. de sal"],
-    "modo_preparo": ["1. Em 1 bowl bater a água e os ovos com o fouet.","2. Em seguida juntar os demais ingredientes até que a massa esteja lisa.","3. Colocar a massa de späetzle dentro do spaetzle maker, sobre uma panela com água fervente.","4. Assim que verter a massa no cozedor passe uma espátula para que a mesma caia na água como \"gotinhas\".","5. Assim que subir à superfície, retirar com uma peneira, dar choque térmico e colocar a massa em uma vasilha com óleo ou azeite para que a massa não grude.","6. Conservar em geladeira por até 3 dias."],
+    "tags_ingredientes": [
+      "água",
+      "ovo",
+      "farinha de trigo",
+      "sal"
+    ],
+    "ingredientes": [
+      "250 ml de água",
+      "5 ovos",
+      "500 g Farinha de trigo",
+      "Q.B. de sal"
+    ],
+    "modo_preparo": [
+      "1. Em 1 bowl bater a água e os ovos com o fouet.",
+      "2. Em seguida juntar os demais ingredientes até que a massa esteja lisa.",
+      "3. Colocar a massa de späetzle dentro do spaetzle maker, sobre uma panela com água fervente.",
+      "4. Assim que verter a massa no cozedor passe uma espátula para que a mesma caia na água como \"gotinhas\".",
+      "5. Assim que subir à superfície, retirar com uma peneira, dar choque térmico e colocar a massa em uma vasilha com óleo ou azeite para que a massa não grude.",
+      "6. Conservar em geladeira por até 3 dias."
+    ],
     "observacoes": ""
   },
   {
@@ -401,9 +1382,24 @@
     "categoria": "Ovos",
     "tempo_preparo": "8 minutos (fervura) + 1 minuto (água com gelo)",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["ovo","água","vinagre de álcool","sal"],
-    "ingredientes": ["1 Ovo","1 litro de água","10 ml de vinagre de álcool","1 pitada de sal"],
-    "modo_preparo": ["1. Numa panela coloque água para ferver com vinagre e uma pitada de sal.","2. Quando a água estiver fervendo coloque delicadamente o ovo dentro da panela e deixe ferver por 8 minutos.","3. Retire o ovo com uma escumadeira e coloque numa tigela de água com gelo por 1 minuto.","4. Descasque todo o ovo debaixo de água corrente e sirva."],
+    "tags_ingredientes": [
+      "ovo",
+      "água",
+      "vinagre de álcool",
+      "sal"
+    ],
+    "ingredientes": [
+      "1 Ovo",
+      "1 litro de água",
+      "10 ml de vinagre de álcool",
+      "1 pitada de sal"
+    ],
+    "modo_preparo": [
+      "1. Numa panela coloque água para ferver com vinagre e uma pitada de sal.",
+      "2. Quando a água estiver fervendo coloque delicadamente o ovo dentro da panela e deixe ferver por 8 minutos.",
+      "3. Retire o ovo com uma escumadeira e coloque numa tigela de água com gelo por 1 minuto.",
+      "4. Descasque todo o ovo debaixo de água corrente e sirva."
+    ],
     "observacoes": "*O tempo pode sofrer uma alteração devido à quantidade de ovos/temperatura da água. Para um melhor resultado utilize o ovo em temperatura ambiente. *Para saber se ele está no ponto, ao descascar ele deve ter uma textura flexível ao ser apertado. *Ao cortar a clara deve ficar firme (coagulada) e a gema cremosa."
   },
   {
@@ -412,9 +1408,24 @@
     "categoria": "Ovos",
     "tempo_preparo": "14 minutos (fervura) + 1 minuto (água com gelo)",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["ovo","água","vinagre de álcool","sal"],
-    "ingredientes": ["1 Ovo","1 litro de água","10 ml de vinagre de álcool","1 pitada de sal"],
-    "modo_preparo": ["1. Numa panela coloque água para ferver com vinagre e uma pitada de sal.","2. Quando a água estiver fervendo coloque delicadamente o ovo dentro da panela e deixe ferver por 14 minutos.","3. Retire o ovo com uma escumadeira e coloque numa tigela de água com gelo por 1 minuto.","4. Descasque todo o ovo debaixo de água corrente e sirva."],
+    "tags_ingredientes": [
+      "ovo",
+      "água",
+      "vinagre de álcool",
+      "sal"
+    ],
+    "ingredientes": [
+      "1 Ovo",
+      "1 litro de água",
+      "10 ml de vinagre de álcool",
+      "1 pitada de sal"
+    ],
+    "modo_preparo": [
+      "1. Numa panela coloque água para ferver com vinagre e uma pitada de sal.",
+      "2. Quando a água estiver fervendo coloque delicadamente o ovo dentro da panela e deixe ferver por 14 minutos.",
+      "3. Retire o ovo com uma escumadeira e coloque numa tigela de água com gelo por 1 minuto.",
+      "4. Descasque todo o ovo debaixo de água corrente e sirva."
+    ],
     "observacoes": "*O tempo pode sofrer uma alteração devido à quantidade de ovos/temperatura da água. Para um melhor resultado utilize o ovo em temperatura ambiente. *Ao cortar a clara e a gema devem estar firmes (coaguladas)."
   },
   {
@@ -423,9 +1434,25 @@
     "categoria": "Ovos",
     "tempo_preparo": "10 minutos",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["ovo","manteiga","sal","pimenta do reino","creme de leite fresco"],
-    "ingredientes": ["1 ovo (de aproximadamente 60g)","10 g de manteiga derretida sem sal (aproximadamente 1/2 colher de sopa)","2 g de sal ou uma pitada","2 g de pimenta do reino ou uma pitada","30 g de creme de leite fresco (aproximadamente 2 colheres de sopa)"],
-    "modo_preparo": ["1. Pincelar uma forma de porcelana refratária com manteiga derretida. Tempere com sal e pimenta. Quebrar um ovo em um recipiente à parte e transferi-lo para a forma de porcelana. Temperar e despejar o creme de leite por cima.","2. Cozinhar no forno em banho-maria (a 160°C' por 10 minutos.","3. A clara deve ficar semicoagulada e a gema liquida."],
+    "tags_ingredientes": [
+      "ovo",
+      "manteiga",
+      "sal",
+      "pimenta-do-reino",
+      "creme de leite fresco"
+    ],
+    "ingredientes": [
+      "1 ovo (de aproximadamente 60g)",
+      "10 g de manteiga derretida sem sal (aproximadamente 1/2 colher de sopa)",
+      "2 g de sal ou uma pitada",
+      "2 g de pimenta do reino ou uma pitada",
+      "30 g de creme de leite fresco (aproximadamente 2 colheres de sopa)"
+    ],
+    "modo_preparo": [
+      "1. Pincelar uma forma de porcelana refratária com manteiga derretida. Tempere com sal e pimenta. Quebrar um ovo em um recipiente à parte e transferi-lo para a forma de porcelana. Temperar e despejar o creme de leite por cima.",
+      "2. Cozinhar no forno em banho-maria (a 160°C' por 10 minutos.",
+      "3. A clara deve ficar semicoagulada e a gema liquida."
+    ],
     "observacoes": ""
   },
   {
@@ -434,9 +1461,26 @@
     "categoria": "Ovos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["ovo","cebola","sal","pimenta do reino"],
-    "ingredientes": ["5 ovos (aproximadamente 60g cada)","150 g (aproximadamente 1 cebola grande)","2 g de sal ou uma pitada","2 g de pimenta do reino ou uma pitada"],
-    "modo_preparo": ["1. Bater os ovos em um recipiente. Temperar com sal e pimenta.","2. Aquecer um pouco de óleo ou manteiga em uma frigideira antiaderente.","3. Despejar os ovos batidos na frigideira.","4. Retirar a frigideira do fogo. Inclina-la para frente e dobrar as extremidades da omelete em direção ao centro.","5. Pressionar o meio da omelete com uma espátula, para ligar as duas extremidades e dar uma arredondada.","6. Colocar em um prato e servir."],
+    "tags_ingredientes": [
+      "ovo",
+      "cebola",
+      "sal",
+      "pimenta-do-reino"
+    ],
+    "ingredientes": [
+      "5 ovos (aproximadamente 60g cada)",
+      "150 g (aproximadamente 1 cebola grande)",
+      "2 g de sal ou uma pitada",
+      "2 g de pimenta do reino ou uma pitada"
+    ],
+    "modo_preparo": [
+      "1. Bater os ovos em um recipiente. Temperar com sal e pimenta.",
+      "2. Aquecer um pouco de óleo ou manteiga em uma frigideira antiaderente.",
+      "3. Despejar os ovos batidos na frigideira.",
+      "4. Retirar a frigideira do fogo. Inclina-la para frente e dobrar as extremidades da omelete em direção ao centro.",
+      "5. Pressionar o meio da omelete com uma espátula, para ligar as duas extremidades e dar uma arredondada.",
+      "6. Colocar em um prato e servir."
+    ],
     "observacoes": "☐ recheio pode variar de acordo com a sua preferência."
   },
   {
@@ -445,9 +1489,34 @@
     "categoria": "Molhos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["gema","vinagre branco","água","pimenta branca","manteiga clarificada","suco de limão","pimenta caiena","sal"],
-    "ingredientes": ["3 gemas","30 ml xícara de vinagre branco","40 ml xícara de água","3 grãos de pimenta branca","175 g de manteiga clarificada (estado líquido)","Suco de limão","Pimenta caiena","Sal"],
-    "modo_preparo": ["1. Combine a pimenta e o vinagre em uma panela pequena e reduza até quase secar.","2. Adicione a água à redução e coe passando para uma tigela de inox.","3. Bata as gemas com a redução e coloque em banho-maria sobre água fervendo suavemente. Cozinhe, batendo constantemente, até que os ovos engrossem e formem fitas quando caírem do batedor.","4. Retire do fogo e junte a manteiga pouco a pouco, em fio fino, batendo constantemente, até que toda a manteiga tenha sido adicionada e o molho esteja grosso.","5. Prove o molho e junte o suco de limão, o sal, a pimenta caiena.","6. O molho está pronto e pode ser mantido aquecido por até 2 horas."],
+    "tags_ingredientes": [
+      "gema",
+      "vinagre branco",
+      "água",
+      "pimenta branca",
+      "manteiga clarificada",
+      "suco de limão",
+      "pimenta caiena",
+      "sal"
+    ],
+    "ingredientes": [
+      "3 gemas",
+      "30 ml xícara de vinagre branco",
+      "40 ml xícara de água",
+      "3 grãos de pimenta branca",
+      "175 g de manteiga clarificada (estado líquido)",
+      "Suco de limão",
+      "Pimenta caiena",
+      "Sal"
+    ],
+    "modo_preparo": [
+      "1. Combine a pimenta e o vinagre em uma panela pequena e reduza até quase secar.",
+      "2. Adicione a água à redução e coe passando para uma tigela de inox.",
+      "3. Bata as gemas com a redução e coloque em banho-maria sobre água fervendo suavemente. Cozinhe, batendo constantemente, até que os ovos engrossem e formem fitas quando caírem do batedor.",
+      "4. Retire do fogo e junte a manteiga pouco a pouco, em fio fino, batendo constantemente, até que toda a manteiga tenha sido adicionada e o molho esteja grosso.",
+      "5. Prove o molho e junte o suco de limão, o sal, a pimenta caiena.",
+      "6. O molho está pronto e pode ser mantido aquecido por até 2 horas."
+    ],
     "observacoes": ""
   },
   {
@@ -456,9 +1525,22 @@
     "categoria": "Ovos",
     "tempo_preparo": "3 minutos e 15 segundos",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["água","vinagre branco","ovo"],
-    "ingredientes": ["1 I de água","50 ml de vinagre branco","4 ovos (retire da geladeira 30 minutos antes de usar)"],
-    "modo_preparo": ["1. Coloque a água para ferver em uma panela. Quando atingir a fervura alta, baixe o fogo.","2. Adicione o vinagre e deixe o ovo com casca dentro da água por 15 segundos.","3. Retire, quebre a casca e deslize o conteúdo do ovo (rápida e delicadamente) para a panela com fervura branda.","4. Cozinhe por mais 3 minutos e 15 segundos."],
+    "tags_ingredientes": [
+      "água",
+      "vinagre branco",
+      "ovo"
+    ],
+    "ingredientes": [
+      "1 I de água",
+      "50 ml de vinagre branco",
+      "4 ovos (retire da geladeira 30 minutos antes de usar)"
+    ],
+    "modo_preparo": [
+      "1. Coloque a água para ferver em uma panela. Quando atingir a fervura alta, baixe o fogo.",
+      "2. Adicione o vinagre e deixe o ovo com casca dentro da água por 15 segundos.",
+      "3. Retire, quebre a casca e deslize o conteúdo do ovo (rápida e delicadamente) para a panela com fervura branda.",
+      "4. Cozinhe por mais 3 minutos e 15 segundos."
+    ],
     "observacoes": ""
   },
   {
@@ -467,9 +1549,52 @@
     "categoria": "Arroz, Cereais e Grãos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["quirera de milho amarelo","fundo de legumes","fundo de frango","suã de porco","bacon","linguiça calabresa","alho","pimenta dedo-de-moça","cebola","alho poró","cenoura","salsão","tomate concassé","cheiro verde","óleo","sal","pimenta"],
-    "ingredientes": ["300 g de quirera de milho amarelo","Q.B. de fundo de legumes/frango","1 kg de sua de porco fresca","150 g bacon em cubos","1 linguiça calabresa em meia lua","2 dentes de alho picados","2 unidades de pimenta dedo-de-moça brunoise","1 cebola brunoise","1 bulbo de alho poró brunoise","1 cenoura pequena brunoise","2 talos de salsão brunoise","100 g de tomate concassé","Q.B. de cheiro verde","Q.B. de óleo","Q.B. de sal e pimenta"],
-    "modo_preparo": ["1. Temperar o sua de porco com o sal e pimenta e reservar por 30 minutos.","2. Fritar a linguiça calabresa até que fique dourada. Reservar.","3. Selar o sua suíno em uma panela de fundo grosso (dourando-as bem) e ir agregando água para que cozinhe e amoleça; reservar.","4. Fritar o bacon na mesma panela e depois agregar o mirepoix brunoise e a pimenta deixando caramelizar a mistura.","5. Voltar o suã e adicionar a quirera.","6. Cobrir com fundo de legumes e cozinhar até que a quirera fique macia.","7. Se necessário pode ir adicionando mais fundo até que a cocção do grão termine.","8. Adicione a linguiça calabresa frita e finalize com cheiro verde. Servir quente."],
+    "tags_ingredientes": [
+      "quirera de milho amarelo",
+      "fundo de legumes",
+      "fundo de frango",
+      "suã de porco",
+      "bacon",
+      "linguiça calabresa",
+      "alho",
+      "pimenta dedo-de-moça",
+      "cebola",
+      "alho-poró",
+      "cenoura",
+      "salsão",
+      "tomate concassé",
+      "cheiro verde",
+      "óleo",
+      "sal",
+      "pimenta"
+    ],
+    "ingredientes": [
+      "300 g de quirera de milho amarelo",
+      "Q.B. de fundo de legumes/frango",
+      "1 kg de sua de porco fresca",
+      "150 g bacon em cubos",
+      "1 linguiça calabresa em meia lua",
+      "2 dentes de alho picados",
+      "2 unidades de pimenta dedo-de-moça brunoise",
+      "1 cebola brunoise",
+      "1 bulbo de alho poró brunoise",
+      "1 cenoura pequena brunoise",
+      "2 talos de salsão brunoise",
+      "100 g de tomate concassé",
+      "Q.B. de cheiro verde",
+      "Q.B. de óleo",
+      "Q.B. de sal e pimenta"
+    ],
+    "modo_preparo": [
+      "1. Temperar o sua de porco com o sal e pimenta e reservar por 30 minutos.",
+      "2. Fritar a linguiça calabresa até que fique dourada. Reservar.",
+      "3. Selar o sua suíno em uma panela de fundo grosso (dourando-as bem) e ir agregando água para que cozinhe e amoleça; reservar.",
+      "4. Fritar o bacon na mesma panela e depois agregar o mirepoix brunoise e a pimenta deixando caramelizar a mistura.",
+      "5. Voltar o suã e adicionar a quirera.",
+      "6. Cobrir com fundo de legumes e cozinhar até que a quirera fique macia.",
+      "7. Se necessário pode ir adicionando mais fundo até que a cocção do grão termine.",
+      "8. Adicione a linguiça calabresa frita e finalize com cheiro verde. Servir quente."
+    ],
     "observacoes": ""
   },
   {
@@ -478,9 +1603,38 @@
     "categoria": "Arroz, Cereais e Grãos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["cevadinha","alho poró","cogumelo paris","cogumelo shitake","fundo de legumes","creme de leite fresco","queijo parmesão","abóbora","sal","pimenta","cebolete"],
-    "ingredientes": ["150 g de cevadinha cozida","2 bulbos alho poró chiffonade","1 bdj de cogumelo Paris cortado em 4 partes","1 bdj de cogumelo Shitake laminado","Q.B. de fundo de legumes","100 g de creme de leite fresco","100 g de queijo parmesão ralado","200 g de polpa abóbora cozida ou assada","Q.B. de sal e pimenta","1 maço de cebolete"],
-    "modo_preparo": ["1. Cozinhe a cevada em água abundante e sal por aproximadamente 25 minutos e reserve.","2. Salteie os cogumelos e reserve.","3. Na mesma panela, refogue o alho poró até murchar e, em seguida, volte os cogumelos salteados à panela.","4. Agregue a cevadinha cozida com um pouco de fundo de legumes, a abóbora cozida e amassada e apure em fogo médio por 5 minutos.","5. Adicione o queijo e o creme de leite, corrija o sal e finalize com cebolete."],
+    "tags_ingredientes": [
+      "cevadinha",
+      "alho-poró",
+      "cogumelo-de-paris",
+      "shiitake",
+      "fundo de legumes",
+      "creme de leite fresco",
+      "parmesão",
+      "abóbora",
+      "sal",
+      "pimenta",
+      "cebolete"
+    ],
+    "ingredientes": [
+      "150 g de cevadinha cozida",
+      "2 bulbos alho poró chiffonade",
+      "1 bdj de cogumelo Paris cortado em 4 partes",
+      "1 bdj de cogumelo Shitake laminado",
+      "Q.B. de fundo de legumes",
+      "100 g de creme de leite fresco",
+      "100 g de queijo parmesão ralado",
+      "200 g de polpa abóbora cozida ou assada",
+      "Q.B. de sal e pimenta",
+      "1 maço de cebolete"
+    ],
+    "modo_preparo": [
+      "1. Cozinhe a cevada em água abundante e sal por aproximadamente 25 minutos e reserve.",
+      "2. Salteie os cogumelos e reserve.",
+      "3. Na mesma panela, refogue o alho poró até murchar e, em seguida, volte os cogumelos salteados à panela.",
+      "4. Agregue a cevadinha cozida com um pouco de fundo de legumes, a abóbora cozida e amassada e apure em fogo médio por 5 minutos.",
+      "5. Adicione o queijo e o creme de leite, corrija o sal e finalize com cebolete."
+    ],
     "observacoes": ""
   },
   {
@@ -489,9 +1643,35 @@
     "categoria": "Peixes e Frutos do Mar",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["filé de pescado","vinho branco seco","cebola","fundo de peixe","manteiga","creme de leite fresco","cebolete","salsa"],
-    "ingredientes": ["2 unidades de filé de pescado","60 ml de vinho branco seco","40 g de cebola brunoise","60 ml de fundo de peixe","30 g de manteiga gelada","120 ml de creme de leite fresco","30 g de cebolete ou salsa"],
-    "modo_preparo": ["1. Unte uma sautese com manteiga e adicione a cebola. Refogue até murchar.","2. Junte o vinho e o fundo e aqueça até abrir fervura. Nesse momento abaixe o fogo para o mínimo.","3. Acrescente o peixe temperado com sal e pimenta.","4. Estabeleça uma fervura branda no fogão ou em forno pré aquecido a 160°C cubra com papel manteiga e cozinhe até que o peixe esteja firme.","5. Retire o peixe cozido com cuidado e reserve em local aquecido.","6. Reduza o líquido da cocção à metade.","7. Acrescente o creme de leite fresco e deixe reduzir, porém em fogo baixo para não soltar a gordura do creme.","8. Sirva o molho sobre o peixe e decore com o cheiro verde."],
+    "tags_ingredientes": [
+      "filé de pescado",
+      "vinho branco seco",
+      "cebola",
+      "fundo de peixe",
+      "manteiga",
+      "creme de leite fresco",
+      "cebolete",
+      "salsa"
+    ],
+    "ingredientes": [
+      "2 unidades de filé de pescado",
+      "60 ml de vinho branco seco",
+      "40 g de cebola brunoise",
+      "60 ml de fundo de peixe",
+      "30 g de manteiga gelada",
+      "120 ml de creme de leite fresco",
+      "30 g de cebolete ou salsa"
+    ],
+    "modo_preparo": [
+      "1. Unte uma sautese com manteiga e adicione a cebola. Refogue até murchar.",
+      "2. Junte o vinho e o fundo e aqueça até abrir fervura. Nesse momento abaixe o fogo para o mínimo.",
+      "3. Acrescente o peixe temperado com sal e pimenta.",
+      "4. Estabeleça uma fervura branda no fogão ou em forno pré aquecido a 160°C cubra com papel manteiga e cozinhe até que o peixe esteja firme.",
+      "5. Retire o peixe cozido com cuidado e reserve em local aquecido.",
+      "6. Reduza o líquido da cocção à metade.",
+      "7. Acrescente o creme de leite fresco e deixe reduzir, porém em fogo baixo para não soltar a gordura do creme.",
+      "8. Sirva o molho sobre o peixe e decore com o cheiro verde."
+    ],
     "observacoes": ""
   },
   {
@@ -500,9 +1680,24 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["batata","manteiga","leite","sal"],
-    "ingredientes": ["1 kg batata","100 g manteiga em temperatura ambiente","200ml a 260 ml de leite aquecido","Sal"],
-    "modo_preparo": ["1. Lave, descasque as batatas e corte-as em pedaços médios. Transfira para uma panela, cubra com água.","2. Leve para cozinhar em fogo alto. Quando começar a ferver, abaixe o fogo e cozinhe até que as batatas fiquem bem macias.","3. Escorra a água e passe as batatas ainda quentes por um espremedor ou peneira.","4. Coloque a manteiga na batata espremida. Tempere com sal mexendo vigorosamente até o purê começar a borbulhar e fique liso. Sirva quente."],
+    "tags_ingredientes": [
+      "batata",
+      "manteiga",
+      "leite",
+      "sal"
+    ],
+    "ingredientes": [
+      "1 kg batata",
+      "100 g manteiga em temperatura ambiente",
+      "200ml a 260 ml de leite aquecido",
+      "Sal"
+    ],
+    "modo_preparo": [
+      "1. Lave, descasque as batatas e corte-as em pedaços médios. Transfira para uma panela, cubra com água.",
+      "2. Leve para cozinhar em fogo alto. Quando começar a ferver, abaixe o fogo e cozinhe até que as batatas fiquem bem macias.",
+      "3. Escorra a água e passe as batatas ainda quentes por um espremedor ou peneira.",
+      "4. Coloque a manteiga na batata espremida. Tempere com sal mexendo vigorosamente até o purê começar a borbulhar e fique liso. Sirva quente."
+    ],
     "observacoes": ""
   },
   {
@@ -511,9 +1706,45 @@
     "categoria": "Peixes e Frutos do Mar",
     "tempo_preparo": "8 a 10 minutos",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["filé de tilápia","cogumelo paris","cebola","alho poró","cenoura","limão siciliano","alfavaca","manjericão","tomate cereja","sal","pimenta","vinho branco seco","azeite de oliva","cebolete"],
-    "ingredientes": ["500 g de filé de tilápia sem pele","200 g de cogumelo Paris cortado em 4 partes","1 cebola julienne","1 bulbo alho poró julienne","1 cenoura julienne","1 limão siciliano (raspas)","Folhas de alfavaca ou manjericão (opcional)","1 bdj tomate cereja","Q.B. de sal e pimenta","Q.B de vinho branco seco","Q.B. de azeite de oliva","1 maço de cebolete","Papel alumínio ou papel manteiga cortado em retângulos de 30X15cm"],
-    "modo_preparo": ["1. Temperar o peixe com sal, pimenta, raspas de limão e azeite; reservar.","2. Misturar a cebola, o alho poró, a cenoura e o cogumelo em um bowl e temperar com sal, pimenta e azeite.","3. Fazer uma \"cama\" com os vegetais e dispor o filé de peixe temperado por cima.","4. Adicionar o vinho branco e fechar o papelote.","5. Assar em forno pré-aquecido a 180°C por 8 a 10 minutos.","6. Abrir e servir fora do alumínio com cebolete."],
+    "tags_ingredientes": [
+      "filé de tilápia",
+      "cogumelo-de-paris",
+      "cebola",
+      "alho-poró",
+      "cenoura",
+      "limão siciliano",
+      "alfavaca",
+      "manjericão",
+      "tomate cereja",
+      "sal",
+      "pimenta",
+      "vinho branco seco",
+      "azeite de oliva",
+      "cebolete"
+    ],
+    "ingredientes": [
+      "500 g de filé de tilápia sem pele",
+      "200 g de cogumelo Paris cortado em 4 partes",
+      "1 cebola julienne",
+      "1 bulbo alho poró julienne",
+      "1 cenoura julienne",
+      "1 limão siciliano (raspas)",
+      "Folhas de alfavaca ou manjericão (opcional)",
+      "1 bdj tomate cereja",
+      "Q.B. de sal e pimenta",
+      "Q.B de vinho branco seco",
+      "Q.B. de azeite de oliva",
+      "1 maço de cebolete",
+      "Papel alumínio ou papel manteiga cortado em retângulos de 30X15cm"
+    ],
+    "modo_preparo": [
+      "1. Temperar o peixe com sal, pimenta, raspas de limão e azeite; reservar.",
+      "2. Misturar a cebola, o alho poró, a cenoura e o cogumelo em um bowl e temperar com sal, pimenta e azeite.",
+      "3. Fazer uma \"cama\" com os vegetais e dispor o filé de peixe temperado por cima.",
+      "4. Adicionar o vinho branco e fechar o papelote.",
+      "5. Assar em forno pré-aquecido a 180°C por 8 a 10 minutos.",
+      "6. Abrir e servir fora do alumínio com cebolete."
+    ],
     "observacoes": ""
   },
   {
@@ -522,9 +1753,22 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["batata asterix","óleo","sal"],
-    "ingredientes": ["3 batatas médias asterix","Q.B. de óleo para fritura em imersão","Sal a gosto"],
-    "modo_preparo": ["1. Lave bem as batatas e passe no mandolim longitudinalmente, buscando uma espessura fina e padronizada.","2. Deixe em solução de água e álcool por 15 minutos.","3. Escorra as batatas e seque-as em papel absorvente.","4. Frite em imersão a 180°C até dourar."],
+    "tags_ingredientes": [
+      "batata asterix",
+      "óleo",
+      "sal"
+    ],
+    "ingredientes": [
+      "3 batatas médias asterix",
+      "Q.B. de óleo para fritura em imersão",
+      "Sal a gosto"
+    ],
+    "modo_preparo": [
+      "1. Lave bem as batatas e passe no mandolim longitudinalmente, buscando uma espessura fina e padronizada.",
+      "2. Deixe em solução de água e álcool por 15 minutos.",
+      "3. Escorra as batatas e seque-as em papel absorvente.",
+      "4. Frite em imersão a 180°C até dourar."
+    ],
     "observacoes": ""
   },
   {
@@ -533,9 +1777,36 @@
     "categoria": "Carnes",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["paleta de cordeiro","cebola","alho poró","salsão","cenoura","alecrim","tomilho","vinho branco seco","sal","pimenta","água"],
-    "ingredientes": ["1 paleta de cordeiro","1 cebola mirepoix","1 bulbo alho poró mirepoix","3 talos de salsão mirepoix","1 cenoura mirepoix","8 ramos de alecrim fresco","5 ramos de tomilho fresco","400 ml de vinho branco seco","Q.B. de sal e pimenta moída","Q.B. de água para cobrir a marinada"],
-    "modo_preparo": ["1. Fazer uma marinada para a carne com todos os ingredientes e deixar descansando por pelo menos 30 minutos.","2. Fazer uma \"cama\" com os temperos e dispor a proteína sobre ela e levar ao forno até que o meio da carne atinja 70°C.","3. Pincelar óleo sobre a pele e levar à salamandra para pururucar a pele."],
+    "tags_ingredientes": [
+      "paleta de cordeiro",
+      "cebola",
+      "alho-poró",
+      "salsão",
+      "cenoura",
+      "alecrim",
+      "tomilho",
+      "vinho branco seco",
+      "sal",
+      "pimenta",
+      "água"
+    ],
+    "ingredientes": [
+      "1 paleta de cordeiro",
+      "1 cebola mirepoix",
+      "1 bulbo alho poró mirepoix",
+      "3 talos de salsão mirepoix",
+      "1 cenoura mirepoix",
+      "8 ramos de alecrim fresco",
+      "5 ramos de tomilho fresco",
+      "400 ml de vinho branco seco",
+      "Q.B. de sal e pimenta moída",
+      "Q.B. de água para cobrir a marinada"
+    ],
+    "modo_preparo": [
+      "1. Fazer uma marinada para a carne com todos os ingredientes e deixar descansando por pelo menos 30 minutos.",
+      "2. Fazer uma \"cama\" com os temperos e dispor a proteína sobre ela e levar ao forno até que o meio da carne atinja 70°C.",
+      "3. Pincelar óleo sobre a pele e levar à salamandra para pururucar a pele."
+    ],
     "observacoes": ""
   },
   {
@@ -544,9 +1815,36 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["batata asterix","queijo gruyere","mussarela","sal","pimenta","óleo","cebola","bacon","cream cheese","salsinha"],
-    "ingredientes": ["6 a 8 batatas Asterix com casca","200 g de queijo gruyere ou mussarela (opcional)","Q.B. de sal e pimenta moída","Q.B. de óleo para fritar","Recheio","4 cebolas julienne","100 g de bacon em cubos","200 g de cream cheese","1½¼ maço salsinha picada"],
-    "modo_preparo": ["1. Caramelizar a cebola e reservar.","2. Cozinhar a batata com casca por 7 minutos a partir da fervura; resfriar; descascar; ralar no ralo grosso, temperar e reservar.","3. Untar uma frigideira antiaderente e dispor a batata cobrindo o fundo e a lateral da panela.","4. Rechear e cobrir com mais uma camada de batata ralada. Despejar óleo em abundância em volta da batata buscando realizar uma fritura rasa.","5. Levar ao fogo alto até dourar e assim que dourar vire sobre um prato para facilitar a mudança de posição e doure o outro lado também."],
+    "tags_ingredientes": [
+      "batata asterix",
+      "gruyère",
+      "mussarela",
+      "sal",
+      "pimenta",
+      "óleo",
+      "cebola",
+      "bacon",
+      "cream cheese",
+      "salsinha"
+    ],
+    "ingredientes": [
+      "6 a 8 batatas Asterix com casca",
+      "200 g de queijo gruyere ou mussarela (opcional)",
+      "Q.B. de sal e pimenta moída",
+      "Q.B. de óleo para fritar",
+      "Recheio",
+      "4 cebolas julienne",
+      "100 g de bacon em cubos",
+      "200 g de cream cheese",
+      "1½¼ maço salsinha picada"
+    ],
+    "modo_preparo": [
+      "1. Caramelizar a cebola e reservar.",
+      "2. Cozinhar a batata com casca por 7 minutos a partir da fervura; resfriar; descascar; ralar no ralo grosso, temperar e reservar.",
+      "3. Untar uma frigideira antiaderente e dispor a batata cobrindo o fundo e a lateral da panela.",
+      "4. Rechear e cobrir com mais uma camada de batata ralada. Despejar óleo em abundância em volta da batata buscando realizar uma fritura rasa.",
+      "5. Levar ao fogo alto até dourar e assim que dourar vire sobre um prato para facilitar a mudança de posição e doure o outro lado também."
+    ],
     "observacoes": ""
   },
   {
@@ -555,9 +1853,34 @@
     "categoria": "Carnes",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["lombo suíno","copa lombo suíno","farinha de trigo","ovo","limão tahiti","farinha panko","farinha de rosca","sal","pimenta","óleo"],
-    "ingredientes": ["Schnitzel","300 g de lombo ou copa lombo suíno","1 xícara de farinha de trigo","2 ovos","1 limão tahiti","200 g de farinha panko ou de rosca","Q.B. de sal e pimenta","Q.B. de Óleo para fritura"],
-    "modo_preparo": ["1. Faça escalopes finos com o lombo e bata até ficar fininho.","2. Temperar com sal, pimenta e suco de limão.","3. Empanar no trigo, depois nos ovos batidos e, por último, na farinha panko.","4. Coccionar em processo de fritura rasa com óleo e servir em seguida com o molho de sua preferência."],
+    "tags_ingredientes": [
+      "lombo suíno",
+      "copa lombo suíno",
+      "farinha de trigo",
+      "ovo",
+      "limão tahiti",
+      "farinha panko",
+      "farinha de rosca",
+      "sal",
+      "pimenta",
+      "óleo"
+    ],
+    "ingredientes": [
+      "Schnitzel",
+      "300 g de lombo ou copa lombo suíno",
+      "1 xícara de farinha de trigo",
+      "2 ovos",
+      "1 limão tahiti",
+      "200 g de farinha panko ou de rosca",
+      "Q.B. de sal e pimenta",
+      "Q.B. de Óleo para fritura"
+    ],
+    "modo_preparo": [
+      "1. Faça escalopes finos com o lombo e bata até ficar fininho.",
+      "2. Temperar com sal, pimenta e suco de limão.",
+      "3. Empanar no trigo, depois nos ovos batidos e, por último, na farinha panko.",
+      "4. Coccionar em processo de fritura rasa com óleo e servir em seguida com o molho de sua preferência."
+    ],
     "observacoes": ""
   },
   {
@@ -566,9 +1889,24 @@
     "categoria": "Massas",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["farinha de trigo","amido de milho","fermento","água","sal"],
-    "ingredientes": ["100 g de farinha de trigo","100 g de amido de milho","5 g de fermento","200 ml de água gelada","Q.B. de sal"],
-    "modo_preparo": ["1. Misturar todos os ingredientes com fouet um pouco antes da fritura e manter resfriado.","O importante é dar um choque de temperatura para que o empanado fique bem crocante!!!"],
+    "tags_ingredientes": [
+      "farinha de trigo",
+      "amido de milho",
+      "fermento",
+      "água",
+      "sal"
+    ],
+    "ingredientes": [
+      "100 g de farinha de trigo",
+      "100 g de amido de milho",
+      "5 g de fermento",
+      "200 ml de água gelada",
+      "Q.B. de sal"
+    ],
+    "modo_preparo": [
+      "1. Misturar todos os ingredientes com fouet um pouco antes da fritura e manter resfriado.",
+      "O importante é dar um choque de temperatura para que o empanado fique bem crocante!!!"
+    ],
     "observacoes": ""
   },
   {
@@ -577,9 +1915,47 @@
     "categoria": "Carnes",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["sobrecoxa de frango","azeite de oliva extra virgem","bouquet garni","cebolete","tomate concassé","cebola","alho","alho poró","cenoura","salsão","extrato de tomate","fundo de legumes","fundo de frango","sal","pimenta preta"],
-    "ingredientes": ["4 unidades de sobrecoxa de frango","50 ml de azeite de oliva extra virgem","1 Bouquet garni","1 maço de cebolete","1 lata de tomate concassê","1 cebola brunoise","6 dentes de alho amassado","1½ bulbo de alho poro brunoise","1½ cenoura brunoise","2 talos de salsão brunoise","15 g de extrato de tomate","150 ml de fundo de legumes ou de frango","Q.B. de sal e pimenta preta moída"],
-    "modo_preparo": ["1. Temperar as sobrecoxas com sal, pimenta, azeite e os dentes de alho amassado e deixar marinando por 20 minutos.","2. Aquecer uma panela de fundo grosso e selar a proteína (sem o alho) até dourar. Retirar e reservar.","3. Refogar o mirepoix brunoise até que adquira coloração dourada.","4. Acrescentar o tomate concassê e refogar até caramelizar a mistura.","5. Retornar o frango para a panela, cobrir com o fundo de legumes e adicionar o bouquet garni.","6. Temperar com sal e pimenta e cozinhar por 20 min aproximadamente, até que o frango esteja bem cozido.","7. Finalizar com cebolete picada."],
+    "tags_ingredientes": [
+      "sobrecoxa de frango",
+      "azeite de oliva extra virgem",
+      "bouquet garni",
+      "cebolete",
+      "tomate concassé",
+      "cebola",
+      "alho",
+      "alho-poró",
+      "cenoura",
+      "salsão",
+      "extrato de tomate",
+      "fundo de legumes",
+      "fundo de frango",
+      "sal",
+      "pimenta preta"
+    ],
+    "ingredientes": [
+      "4 unidades de sobrecoxa de frango",
+      "50 ml de azeite de oliva extra virgem",
+      "1 Bouquet garni",
+      "1 maço de cebolete",
+      "1 lata de tomate concassê",
+      "1 cebola brunoise",
+      "6 dentes de alho amassado",
+      "1½ bulbo de alho poro brunoise",
+      "1½ cenoura brunoise",
+      "2 talos de salsão brunoise",
+      "15 g de extrato de tomate",
+      "150 ml de fundo de legumes ou de frango",
+      "Q.B. de sal e pimenta preta moída"
+    ],
+    "modo_preparo": [
+      "1. Temperar as sobrecoxas com sal, pimenta, azeite e os dentes de alho amassado e deixar marinando por 20 minutos.",
+      "2. Aquecer uma panela de fundo grosso e selar a proteína (sem o alho) até dourar. Retirar e reservar.",
+      "3. Refogar o mirepoix brunoise até que adquira coloração dourada.",
+      "4. Acrescentar o tomate concassê e refogar até caramelizar a mistura.",
+      "5. Retornar o frango para a panela, cobrir com o fundo de legumes e adicionar o bouquet garni.",
+      "6. Temperar com sal e pimenta e cozinhar por 20 min aproximadamente, até que o frango esteja bem cozido.",
+      "7. Finalizar com cebolete picada."
+    ],
     "observacoes": ""
   },
   {
@@ -588,20 +1964,74 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["fubá","leite","bouquet garni","queijo parmesão","manteiga","água","caldo de legumes"],
-    "ingredientes": ["200 g de fubá hidratado","1200 ml de leite","1 bouquet garni","100 g de queijo parmesão ralado","20 g de manteiga","Q.B. de água quente ou caldo de legumes para ir diluindo a polenta caso fique pesada"],
-    "modo_preparo": ["1. Cobrir o fubá com água fria e deixar hidratar por 15 minutos.","2. Em uma panela funda com fundo grosso aquecer o leite, com o sal e o bouquet garni para aromatizar.","3. Adicionar o fubá com a água em fogo baixo, mexendo sempre com um fouet para não formar grumos.","4. Cozinhar até o fubá deixar de ter gosto amargo (aproximadamente 30 minutos).","5. Quando o fubá estiver cozido adicionar a manteiga gelada, o queijo e corrigir o sal. Desligar o fogo e servir na sequência."],
+    "tags_ingredientes": [
+      "fubá",
+      "leite",
+      "bouquet garni",
+      "parmesão",
+      "manteiga",
+      "água",
+      "caldo de legumes"
+    ],
+    "ingredientes": [
+      "200 g de fubá hidratado",
+      "1200 ml de leite",
+      "1 bouquet garni",
+      "100 g de queijo parmesão ralado",
+      "20 g de manteiga",
+      "Q.B. de água quente ou caldo de legumes para ir diluindo a polenta caso fique pesada"
+    ],
+    "modo_preparo": [
+      "1. Cobrir o fubá com água fria e deixar hidratar por 15 minutos.",
+      "2. Em uma panela funda com fundo grosso aquecer o leite, com o sal e o bouquet garni para aromatizar.",
+      "3. Adicionar o fubá com a água em fogo baixo, mexendo sempre com um fouet para não formar grumos.",
+      "4. Cozinhar até o fubá deixar de ter gosto amargo (aproximadamente 30 minutos).",
+      "5. Quando o fubá estiver cozido adicionar a manteiga gelada, o queijo e corrigir o sal. Desligar o fogo e servir na sequência."
+    ],
     "observacoes": "Pode ser utilizado também o creme de leite fresco/requeijão/cream cheese para dar cremosidade à polenta"
   },
   {
     "id": "55-barreado-sob-pressao",
-    "titulo": "Barreado",
+    "titulo": "Barreado — Panela de Pressão",
     "categoria": "Carnes",
     "tempo_preparo": "50 min sob pressão",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["semente de cominho","pimenta calabresa","louro","bacon","toucinho","cebola","alho","carne","coxão duro","acém","músculo","caldo de carne"],
-    "ingredientes": ["1 colher (sopa) de semente de cominho","1 colher de chá de pimenta calabresa","2 folhas de louro","200 g de bacon brunoise ou toucinho","2 cebolas brunoise","5 dentes de alho picado","1 kg de carne (coxão duro/ acém/músculo) cortado em cubos de 3X3cm","1 I de caldo de carne","Guarnições","Arroz branco","Farinha de mandioca","Banana"],
-    "modo_preparo": ["1. Aquecer o cominho com a pimenta calabresa até liberar os aromas e depois processar ou picar as especiarias para utilizar como tempero","2. Temperar a carne com sal e pimenta e selar até caramelizar. Reservar","3. Na mesma panela fritar o bacon até dourar e, em seguida, adicionar a cebola e o alho, refogando até dourar","4. Adicionar os tomates, a carne selada, o louro e as especiarias picadas","5. Cobrir com fundo de carne, temperar com sal e cozinhar por 50 min sob pressão","6. Assim que abrir a panela utilizar um fouet para desfiar a carne e servir em seguida com as guarnições."],
+    "tags_ingredientes": [
+      "semente de cominho",
+      "pimenta calabresa",
+      "louro",
+      "bacon",
+      "toucinho",
+      "cebola",
+      "alho",
+      "carne",
+      "coxão duro",
+      "acém",
+      "músculo",
+      "caldo de carne"
+    ],
+    "ingredientes": [
+      "1 colher (sopa) de semente de cominho",
+      "1 colher de chá de pimenta calabresa",
+      "2 folhas de louro",
+      "200 g de bacon brunoise ou toucinho",
+      "2 cebolas brunoise",
+      "5 dentes de alho picado",
+      "1 kg de carne (coxão duro/ acém/músculo) cortado em cubos de 3X3cm",
+      "1 I de caldo de carne",
+      "Guarnições",
+      "Arroz branco",
+      "Farinha de mandioca",
+      "Banana"
+    ],
+    "modo_preparo": [
+      "1. Aquecer o cominho com a pimenta calabresa até liberar os aromas e depois processar ou picar as especiarias para utilizar como tempero",
+      "2. Temperar a carne com sal e pimenta e selar até caramelizar. Reservar",
+      "3. Na mesma panela fritar o bacon até dourar e, em seguida, adicionar a cebola e o alho, refogando até dourar",
+      "4. Adicionar os tomates, a carne selada, o louro e as especiarias picadas",
+      "5. Cobrir com fundo de carne, temperar com sal e cozinhar por 50 min sob pressão",
+      "6. Assim que abrir a panela utilizar um fouet para desfiar a carne e servir em seguida com as guarnições."
+    ],
     "observacoes": "Método tradicional (ESTUFADO): pelo método tradicional e mais demorado todos os ingredientes são colocados crus e em camadas e a panela de barro é fechada com uma massa (Farinha + água + vinagre) e levada ao fogo baixo por um longo período de cocção. Neste processo os elementos são cozidos com o líquido que verte dos próprios ingredientes."
   },
   {
@@ -610,9 +2040,39 @@
     "categoria": "Carnes",
     "tempo_preparo": "Aproximadamente 50 min",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["maminha","cebola","cenoura","alho-poró","salsão","cerveja preta","sal","pimenta","azeite de oliva","bouquet garni","bacon"],
-    "ingredientes": ["1 peça de maminha inteira e limpa","1 cebola brunoise","1 cenoura brunoise","1 bulbo de alho-poró brunoise","2 talos de salsão brunoise","2 cervejas pretas","Q.B. de sal e pimenta","Q.B. de azeite de oliva","1 bouquet garni","100 g de bacon em cubos"],
-    "modo_preparo": ["1. Temperar a peça com sal e pimenta.","2. Selar todos os lados em fogo alto utilizando uma panela de fundo grosso e reservar.","3. Na mesma panela adicione o bacon e refogue até dourar. Em seguida regue o mirepoix, deglaçando o fundo até que fique dourado.","4. Acrescentar as cervejas e deitar a peça selada no molho.","5. Acrescentar o aromático e cozinhar por aproximadamente 50 min em panela tampada e em fogo baixo.","6. Fatiar a peça e servir com o molho."],
+    "tags_ingredientes": [
+      "maminha",
+      "cebola",
+      "cenoura",
+      "alho-poró",
+      "salsão",
+      "cerveja preta",
+      "sal",
+      "pimenta",
+      "azeite de oliva",
+      "bouquet garni",
+      "bacon"
+    ],
+    "ingredientes": [
+      "1 peça de maminha inteira e limpa",
+      "1 cebola brunoise",
+      "1 cenoura brunoise",
+      "1 bulbo de alho-poró brunoise",
+      "2 talos de salsão brunoise",
+      "2 cervejas pretas",
+      "Q.B. de sal e pimenta",
+      "Q.B. de azeite de oliva",
+      "1 bouquet garni",
+      "100 g de bacon em cubos"
+    ],
+    "modo_preparo": [
+      "1. Temperar a peça com sal e pimenta.",
+      "2. Selar todos os lados em fogo alto utilizando uma panela de fundo grosso e reservar.",
+      "3. Na mesma panela adicione o bacon e refogue até dourar. Em seguida regue o mirepoix, deglaçando o fundo até que fique dourado.",
+      "4. Acrescentar as cervejas e deitar a peça selada no molho.",
+      "5. Acrescentar o aromático e cozinhar por aproximadamente 50 min em panela tampada e em fogo baixo.",
+      "6. Fatiar a peça e servir com o molho."
+    ],
     "observacoes": ""
   },
   {
@@ -621,9 +2081,24 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["batata","leite","sal","queijo parmesão"],
-    "ingredientes": ["1,5 kg batata descascada e em cubos","Q.B. de leite para fervura","Q.B. de sal","100 g de queijo parmesão ralado"],
-    "modo_preparo": ["1. Cozinhar as batatas no leite e sal até que amoleçam.","2. Coe as batatas e leve ao processador com o queijo.","3. Processe até ter textura de creme.","4. Corrija o sal e sirva."],
+    "tags_ingredientes": [
+      "batata",
+      "leite",
+      "sal",
+      "parmesão"
+    ],
+    "ingredientes": [
+      "1,5 kg batata descascada e em cubos",
+      "Q.B. de leite para fervura",
+      "Q.B. de sal",
+      "100 g de queijo parmesão ralado"
+    ],
+    "modo_preparo": [
+      "1. Cozinhar as batatas no leite e sal até que amoleçam.",
+      "2. Coe as batatas e leve ao processador com o queijo.",
+      "3. Processe até ter textura de creme.",
+      "4. Corrija o sal e sirva."
+    ],
     "observacoes": ""
   },
   {
@@ -632,9 +2107,54 @@
     "categoria": "Peixes e Frutos do Mar",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["peixe branco","sal","pimenta","azeite de oliva","tomate rasteiro","cebola","pimentão vermelho","pimentão verde","pimentão amarelo","coentro","azeite de dendê","leite de coco","alho","pimenta dedo-de-moça","pimenta calabresa","cebolete"],
-    "ingredientes": ["700 g de peixe branco","Q.B. de sal e pimenta moída","30 ml de azeite de oliva","4 unidades tomate rasteiro em cubos pequenos","1 cebola brunoise","1½ pimentão vermelho em cubos pequenos","½ pimentão verde em cubos pequenos","½ pimentão amarelo em cubos pequenos","1½ de maço de coentro","1½ xícara de azeite de dendê","300 ml de leite de coco","3 dentes de alho picados","Q.B. de pimenta dedo-de-moça brunoise ou pimenta calabresa","Finalização","½ cebola em rodelas","½ pimentão vermelho em rodelas","½ pimentão verde em rodelas","½ pimentão amarelo em rodelas","1 maço de cebolete"],
-    "modo_preparo": ["1. Aquecer uma panela de fundo grosso ou panela de barro e adicionar o azeite de dendê.","2. Refogar a cebola brunoise, a pimenta dedo-de-moça e o alho até murchar; em seguida, adicionar os tomates e os pimentões cortados em cubos.","3. Temperar com sal e refogar até murchar.","4. Agregar o leite de coco, parte do coentro e deixar o molho cozinhar até espessar.","5. Corrigir o sal e adicionar o peixe temperado, cobrindo com o molho.","6. Cozinhar com panela tampada até que o peixe esteja cozido; finalizar com cebolete e coentro fresco.","7. Saltear a cebola e os pimentões em rodelas para utilizar na finalização do prato."],
+    "tags_ingredientes": [
+      "peixe branco",
+      "sal",
+      "pimenta",
+      "azeite de oliva",
+      "tomate rasteiro",
+      "cebola",
+      "pimentão vermelho",
+      "pimentão verde",
+      "pimentão amarelo",
+      "coentro",
+      "azeite de dendê",
+      "leite de coco",
+      "alho",
+      "pimenta dedo-de-moça",
+      "pimenta calabresa",
+      "cebolete"
+    ],
+    "ingredientes": [
+      "700 g de peixe branco",
+      "Q.B. de sal e pimenta moída",
+      "30 ml de azeite de oliva",
+      "4 unidades tomate rasteiro em cubos pequenos",
+      "1 cebola brunoise",
+      "1½ pimentão vermelho em cubos pequenos",
+      "½ pimentão verde em cubos pequenos",
+      "½ pimentão amarelo em cubos pequenos",
+      "1½ de maço de coentro",
+      "1½ xícara de azeite de dendê",
+      "300 ml de leite de coco",
+      "3 dentes de alho picados",
+      "Q.B. de pimenta dedo-de-moça brunoise ou pimenta calabresa",
+      "Finalização",
+      "½ cebola em rodelas",
+      "½ pimentão vermelho em rodelas",
+      "½ pimentão verde em rodelas",
+      "½ pimentão amarelo em rodelas",
+      "1 maço de cebolete"
+    ],
+    "modo_preparo": [
+      "1. Aquecer uma panela de fundo grosso ou panela de barro e adicionar o azeite de dendê.",
+      "2. Refogar a cebola brunoise, a pimenta dedo-de-moça e o alho até murchar; em seguida, adicionar os tomates e os pimentões cortados em cubos.",
+      "3. Temperar com sal e refogar até murchar.",
+      "4. Agregar o leite de coco, parte do coentro e deixar o molho cozinhar até espessar.",
+      "5. Corrigir o sal e adicionar o peixe temperado, cobrindo com o molho.",
+      "6. Cozinhar com panela tampada até que o peixe esteja cozido; finalizar com cebolete e coentro fresco.",
+      "7. Saltear a cebola e os pimentões em rodelas para utilizar na finalização do prato."
+    ],
     "observacoes": ""
   },
   {
@@ -643,9 +2163,25 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["azeite de dendê","cebola","farinha de mandioca","sal"],
-    "ingredientes": ["1/2 xícara (120 ml) de azeite de dendê","1 cebola pequena brunoise","2 xícaras de farinha de mandioca","Q.B. de de sal"],
-    "modo_preparo": ["1. Coloque o azeite de dendê em uma panela, leve ao fogo médio e deixe aquecer.","2. Junte a cebola picada e frite, mexendo com uma colher até ficar macia.","3. Acrescente a farinha de mandioca aos poucos, mexendo sempre.","4. Continue a fritar até a mistura ficar incorporada.","5. Tempere com sal e misture."],
+    "tags_ingredientes": [
+      "azeite de dendê",
+      "cebola",
+      "farinha de mandioca",
+      "sal"
+    ],
+    "ingredientes": [
+      "1/2 xícara (120 ml) de azeite de dendê",
+      "1 cebola pequena brunoise",
+      "2 xícaras de farinha de mandioca",
+      "Q.B. de de sal"
+    ],
+    "modo_preparo": [
+      "1. Coloque o azeite de dendê em uma panela, leve ao fogo médio e deixe aquecer.",
+      "2. Junte a cebola picada e frite, mexendo com uma colher até ficar macia.",
+      "3. Acrescente a farinha de mandioca aos poucos, mexendo sempre.",
+      "4. Continue a fritar até a mistura ficar incorporada.",
+      "5. Tempere com sal e misture."
+    ],
     "observacoes": "Se quiser uma farofa mais úmida é só adicionar mais azeite de dendê."
   },
   {
@@ -654,9 +2190,21 @@
     "categoria": "Arroz, Cereais e Grãos",
     "tempo_preparo": "Cerca de 20 minutos (15 min cozinhando + 5 min abafado)",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["arroz basmati","água","sal"],
-    "ingredientes": ["2 xícaras de arroz basmati lavado","4 xícaras de água fervente","1 colher de chá de sal"],
-    "modo_preparo": ["1. Coloque o arroz numa peneira e lave os grãos sob água corrente até a água sair transparente isso ajuda a deixar o arroz mais soltinho depois de cozido.","2. Numa panela média, coloque a água e leve ao fogo alto. Assim que ferver, adicione o arroz, o sal e misture. Diminua o fogo para médio e deixe cozinhar com a tampa entreaberta, por cerca de 15 minutos, até o arroz absorver toda a água - para verificar, fure o arroz com um garfo e afaste delicadamente alguns grãos do fundo da panela; se ainda estiver molhado, deixe cozinhar mais um pouquinho.","3. Desligue o fogo, tampe a panela e mantenha abafado por mais 5 minutos para os grãos terminarem de cozinhar no próprio vapor. Solte os grãos com um garfo e sirva a seguir."],
+    "tags_ingredientes": [
+      "arroz basmati",
+      "água",
+      "sal"
+    ],
+    "ingredientes": [
+      "2 xícaras de arroz basmati lavado",
+      "4 xícaras de água fervente",
+      "1 colher de chá de sal"
+    ],
+    "modo_preparo": [
+      "1. Coloque o arroz numa peneira e lave os grãos sob água corrente até a água sair transparente isso ajuda a deixar o arroz mais soltinho depois de cozido.",
+      "2. Numa panela média, coloque a água e leve ao fogo alto. Assim que ferver, adicione o arroz, o sal e misture. Diminua o fogo para médio e deixe cozinhar com a tampa entreaberta, por cerca de 15 minutos, até o arroz absorver toda a água - para verificar, fure o arroz com um garfo e afaste delicadamente alguns grãos do fundo da panela; se ainda estiver molhado, deixe cozinhar mais um pouquinho.",
+      "3. Desligue o fogo, tampe a panela e mantenha abafado por mais 5 minutos para os grãos terminarem de cozinhar no próprio vapor. Solte os grãos com um garfo e sirva a seguir."
+    ],
     "observacoes": ""
   },
   {
@@ -665,9 +2213,33 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Aproximadamente 35 minutos (15 min na panela + 20 min assando)",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["batata","leite","creme de leite fresco","alho","tomilho","sal","pimenta-do-reino","queijo parmesão"],
-    "ingredientes": ["1 kg de batatas","350 g de leite","250 g de creme de leite fresco","3 dentes de alho descascado","6 galhos de tomilho fresco","Sal e pimenta-do-reino moída na hora a gosto","125 g de queijo parmesão ralado"],
-    "modo_preparo": ["1. Pré-aqueça o forno a 180°C","2. Numa panela, junte o leite, o creme de leite, os dentes de alho, os galhos de tomilho, tempere bem com sal, pimenta-do-reino.","3. Lave, seque e descasque as batatas. Corte cada uma delas em fatias finas com uma faca ou passe no mandolim.","4. Coloque as fatias na panela com os outros ingredientes e leve para cozinhar por, aproximadamente 15 minutos, ou até que fiquem levemente macias.","5. Disponha as fatias em um refratário formando \"escamas\".","6. Polvilhe o queijo parmesão ralado e leve para assar por aproximadamente 20 minutos, ou até que esteja bem dourado."],
+    "tags_ingredientes": [
+      "batata",
+      "leite",
+      "creme de leite fresco",
+      "alho",
+      "tomilho",
+      "sal",
+      "pimenta-do-reino",
+      "parmesão"
+    ],
+    "ingredientes": [
+      "1 kg de batatas",
+      "350 g de leite",
+      "250 g de creme de leite fresco",
+      "3 dentes de alho descascado",
+      "6 galhos de tomilho fresco",
+      "Sal e pimenta-do-reino moída na hora a gosto",
+      "125 g de queijo parmesão ralado"
+    ],
+    "modo_preparo": [
+      "1. Pré-aqueça o forno a 180°C",
+      "2. Numa panela, junte o leite, o creme de leite, os dentes de alho, os galhos de tomilho, tempere bem com sal, pimenta-do-reino.",
+      "3. Lave, seque e descasque as batatas. Corte cada uma delas em fatias finas com uma faca ou passe no mandolim.",
+      "4. Coloque as fatias na panela com os outros ingredientes e leve para cozinhar por, aproximadamente 15 minutos, ou até que fiquem levemente macias.",
+      "5. Disponha as fatias em um refratário formando \"escamas\".",
+      "6. Polvilhe o queijo parmesão ralado e leve para assar por aproximadamente 20 minutos, ou até que esteja bem dourado."
+    ],
     "observacoes": ""
   },
   {
@@ -676,9 +2248,34 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Aproximadamente 46 minutos (6 min cozinhando + 40 min assando)",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["batata","alecrim","tomilho","sálvia","azeite","alho","sal","pimenta-do-reino"],
-    "ingredientes": ["3 batatas","3 ramos de alecrim","4 ramos de tomilho","10 folhas de sálvia","3 colheres (sopa) de azeite","5 dentes de alho com casca","sal e pimenta-do-reino moída na hora a gosto"],
-    "modo_preparo": ["1. Pré-aqueça o forno a 200°C. Lave e seque bem as batatas e as ervas.","2. Numa tábua, corte as batatas em gomos ou \"canoa\".","3. Transfira os gomos para uma panela, cubra com água e tempere com uma colher (chá) de sal. Leve ao fogo alto e, quando água começar a ferver, deixe cozinhar por 6 minutos.","4. Retire do fogo, passe as batatas para uma peneira e deixe por alguns minutos para escorrer bem a água.","5. Transfira para uma assadeira (de preferência antiaderente), junte as ervas, os dentes de alho com casca e regue com o azeite. Misture bem para envolver as batatas e ervas com o azeite. Espalhe os gomos na assadeira, sem encostar ou sobrepor.","6. Tempere com sal grosso e pimenta-do-reino moída na hora. Leve ao forno preaquecido para assar por cerca de 40 minutos. Chacoalhe a assadeira de tempos em tempos ou, na metade do tempo, vire os pedaços com uma pinça.","7. Retire do forno e, com ajuda de uma espátula, solte as batatas da assadeira. Sirva imediatamente."],
+    "tags_ingredientes": [
+      "batata",
+      "alecrim",
+      "tomilho",
+      "sálvia",
+      "azeite",
+      "alho",
+      "sal",
+      "pimenta-do-reino"
+    ],
+    "ingredientes": [
+      "3 batatas",
+      "3 ramos de alecrim",
+      "4 ramos de tomilho",
+      "10 folhas de sálvia",
+      "3 colheres (sopa) de azeite",
+      "5 dentes de alho com casca",
+      "sal e pimenta-do-reino moída na hora a gosto"
+    ],
+    "modo_preparo": [
+      "1. Pré-aqueça o forno a 200°C. Lave e seque bem as batatas e as ervas.",
+      "2. Numa tábua, corte as batatas em gomos ou \"canoa\".",
+      "3. Transfira os gomos para uma panela, cubra com água e tempere com uma colher (chá) de sal. Leve ao fogo alto e, quando água começar a ferver, deixe cozinhar por 6 minutos.",
+      "4. Retire do fogo, passe as batatas para uma peneira e deixe por alguns minutos para escorrer bem a água.",
+      "5. Transfira para uma assadeira (de preferência antiaderente), junte as ervas, os dentes de alho com casca e regue com o azeite. Misture bem para envolver as batatas e ervas com o azeite. Espalhe os gomos na assadeira, sem encostar ou sobrepor.",
+      "6. Tempere com sal grosso e pimenta-do-reino moída na hora. Leve ao forno preaquecido para assar por cerca de 40 minutos. Chacoalhe a assadeira de tempos em tempos ou, na metade do tempo, vire os pedaços com uma pinça.",
+      "7. Retire do forno e, com ajuda de uma espátula, solte as batatas da assadeira. Sirva imediatamente."
+    ],
     "observacoes": ""
   },
   {
@@ -687,9 +2284,27 @@
     "categoria": "Molhos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["manteiga","farinha de trigo","fundo de legumes","espinafre","sal","noz moscada"],
-    "ingredientes": ["35 g de manteiga","35 g de farinha de trigo","500 ml de fundo de legumes","1 maço de espinafre (só as folhas branqueadas)","Q.B. de sal e noz moscada ralada"],
-    "modo_preparo": ["1. Bater o espinafre branqueado com o fundo de legumes e reservar.","2. Fazer o roux levemente dourado e em seguida agregar o líquido batido previamente.","3. Mexer com um fouet para homogeneizar e temperar.","4. Assim que espessar desligar o fogo e despejar o velouté em uma forma para resfriar e manter a coloração."],
+    "tags_ingredientes": [
+      "manteiga",
+      "farinha de trigo",
+      "fundo de legumes",
+      "espinafre",
+      "sal",
+      "noz moscada"
+    ],
+    "ingredientes": [
+      "35 g de manteiga",
+      "35 g de farinha de trigo",
+      "500 ml de fundo de legumes",
+      "1 maço de espinafre (só as folhas branqueadas)",
+      "Q.B. de sal e noz moscada ralada"
+    ],
+    "modo_preparo": [
+      "1. Bater o espinafre branqueado com o fundo de legumes e reservar.",
+      "2. Fazer o roux levemente dourado e em seguida agregar o líquido batido previamente.",
+      "3. Mexer com um fouet para homogeneizar e temperar.",
+      "4. Assim que espessar desligar o fogo e despejar o velouté em uma forma para resfriar e manter a coloração."
+    ],
     "observacoes": ""
   },
   {
@@ -698,9 +2313,28 @@
     "categoria": "Molhos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["manteiga","farinha de trigo","fundo de peixe","paellero","açafrão","limão siciliano","sal"],
-    "ingredientes": ["70 g de manteiga","70 g de farinha de trigo","1 I de fundo de peixe","Q.B. de paellero ou açafrão","1½ limão siciliano (suco)","Q.B. de sal"],
-    "modo_preparo": ["1. Fazer um roux \"louro\" e adicionar o fundo de peixe.","2. Temperar com sal e paellero.","3. Quando o molho estiver espesso pode ser adicionado parte do suco de limão até atingir a acidez desejada."],
+    "tags_ingredientes": [
+      "manteiga",
+      "farinha de trigo",
+      "fundo de peixe",
+      "paellero",
+      "açafrão",
+      "limão siciliano",
+      "sal"
+    ],
+    "ingredientes": [
+      "70 g de manteiga",
+      "70 g de farinha de trigo",
+      "1 I de fundo de peixe",
+      "Q.B. de paellero ou açafrão",
+      "1½ limão siciliano (suco)",
+      "Q.B. de sal"
+    ],
+    "modo_preparo": [
+      "1. Fazer um roux \"louro\" e adicionar o fundo de peixe.",
+      "2. Temperar com sal e paellero.",
+      "3. Quando o molho estiver espesso pode ser adicionado parte do suco de limão até atingir a acidez desejada."
+    ],
     "observacoes": ""
   },
   {
@@ -709,9 +2343,26 @@
     "categoria": "Peixes e Frutos do Mar",
     "tempo_preparo": "Cerca de 15 minutos",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["farinha panko","amêndoa","sal","pimenta","manteiga","salsinha"],
-    "ingredientes": ["100 g de farinha panko","100 g de amêndoas quebradas","Q.B. de sal e pimenta moída na hora","100 g de manteiga em ponto de pomada","20 g de salsinha picada"],
-    "modo_preparo": ["1. Numa tigela, misture as amêndoas com a farinha, tempere com sal e pimenta a gosto. Junte a manteiga e misture com as pontas dos dedos, até formar uma \"massa úmida\".","2. Tempere o peixe com sal e pimenta a gosto. Transfira o pescado para a assadeira untada com um fio de azeite. Disponha a crosta sobre cada tranche/filé, pressionando delicadamente para fixar.","3. Leve ao forno para assar por cerca de 15 minutos, ou até a crosta ficar dourada - o peixe deve estar assado, mas ainda úmido no centro. Retire do forno e sirva a seguir."],
+    "tags_ingredientes": [
+      "farinha panko",
+      "amêndoa",
+      "sal",
+      "pimenta",
+      "manteiga",
+      "salsinha"
+    ],
+    "ingredientes": [
+      "100 g de farinha panko",
+      "100 g de amêndoas quebradas",
+      "Q.B. de sal e pimenta moída na hora",
+      "100 g de manteiga em ponto de pomada",
+      "20 g de salsinha picada"
+    ],
+    "modo_preparo": [
+      "1. Numa tigela, misture as amêndoas com a farinha, tempere com sal e pimenta a gosto. Junte a manteiga e misture com as pontas dos dedos, até formar uma \"massa úmida\".",
+      "2. Tempere o peixe com sal e pimenta a gosto. Transfira o pescado para a assadeira untada com um fio de azeite. Disponha a crosta sobre cada tranche/filé, pressionando delicadamente para fixar.",
+      "3. Leve ao forno para assar por cerca de 15 minutos, ou até a crosta ficar dourada - o peixe deve estar assado, mas ainda úmido no centro. Retire do forno e sirva a seguir."
+    ],
     "observacoes": ""
   },
   {
@@ -720,9 +2371,41 @@
     "categoria": "Carnes",
     "tempo_preparo": "1 hora e 30 minutos (mais pelo menos 24h de marinada)",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["frango","cebola","cenoura","salsão","alho poró","vinho branco seco","laranja","sálvia","tomilho","sal","água"],
-    "ingredientes": ["Marinada","1 frango inteiro","1 cebola mirepoix","1 cenoura mirepoix","3 talos de salsão mirepoix","1 bulbo de alho poró mirepoix","500 ml de vinho branco seco","2 laranjas em rodelas","1 bdj de sálvia","½ bdj de tomilho","Q.B. de sal","Água para cobrir"],
-    "modo_preparo": ["1. Fazer uma marinada com todos os ingredientes deixando o líquido levemente salgado e conservar na geladeira por 24h, pelo menos.","2. Pré-aqueça o forno a 220°C","3. Retire o frango da marinada, recheie com a farofa e amarre as coxinhas com um barbante. Corte uma tampa da cabeça de alho e coloque a parte de baixo no refratário. Leve ao forno para assar por 1 hora e 30 minutos. Atenção: nos primeiros 15 minutos, mantenha a temperatura a 220°C em seguida, abaixe para 170°C (temperatura média) e mantenha no forno por mais 1 hora e 15 minutos. O cálculo é de 45 minutos no forno para cada quilo.","4. No final do tempo, quando o frango estiver dourado, verifique se ele está completamente assado. Basta furar a coxa com uma faquinha: se o líquido escorrer limpo, sem sangue, está no ponto. Se ainda tiver sangue, é sinal de que ainda está cru e deve voltar ao forno por mais alguns minutos. Se a parte externa do frango estiver começando a queimar, cubra com papel-alumínio. Teste novamente até que o líquido saia limpo.","5. Retire o frango do forno e deixe descansar em temperatura ambiente, coberto com papel-alumínio, por cerca de 15 minutos, isso faz com que ele fique mais suculento.","6. Destrinche o frango começando pela coxa, depois corte as asas e, por último, o peito. Transfira para uma travessa com a cabeça de alho assada. Sirva a seguir."],
+    "tags_ingredientes": [
+      "frango",
+      "cebola",
+      "cenoura",
+      "salsão",
+      "alho-poró",
+      "vinho branco seco",
+      "laranja",
+      "sálvia",
+      "tomilho",
+      "sal",
+      "água"
+    ],
+    "ingredientes": [
+      "Marinada",
+      "1 frango inteiro",
+      "1 cebola mirepoix",
+      "1 cenoura mirepoix",
+      "3 talos de salsão mirepoix",
+      "1 bulbo de alho poró mirepoix",
+      "500 ml de vinho branco seco",
+      "2 laranjas em rodelas",
+      "1 bdj de sálvia",
+      "½ bdj de tomilho",
+      "Q.B. de sal",
+      "Água para cobrir"
+    ],
+    "modo_preparo": [
+      "1. Fazer uma marinada com todos os ingredientes deixando o líquido levemente salgado e conservar na geladeira por 24h, pelo menos.",
+      "2. Pré-aqueça o forno a 220°C",
+      "3. Retire o frango da marinada, recheie com a farofa e amarre as coxinhas com um barbante. Corte uma tampa da cabeça de alho e coloque a parte de baixo no refratário. Leve ao forno para assar por 1 hora e 30 minutos. Atenção: nos primeiros 15 minutos, mantenha a temperatura a 220°C em seguida, abaixe para 170°C (temperatura média) e mantenha no forno por mais 1 hora e 15 minutos. O cálculo é de 45 minutos no forno para cada quilo.",
+      "4. No final do tempo, quando o frango estiver dourado, verifique se ele está completamente assado. Basta furar a coxa com uma faquinha: se o líquido escorrer limpo, sem sangue, está no ponto. Se ainda tiver sangue, é sinal de que ainda está cru e deve voltar ao forno por mais alguns minutos. Se a parte externa do frango estiver começando a queimar, cubra com papel-alumínio. Teste novamente até que o líquido saia limpo.",
+      "5. Retire o frango do forno e deixe descansar em temperatura ambiente, coberto com papel-alumínio, por cerca de 15 minutos, isso faz com que ele fique mais suculento.",
+      "6. Destrinche o frango começando pela coxa, depois corte as asas e, por último, o peito. Transfira para uma travessa com a cabeça de alho assada. Sirva a seguir."
+    ],
     "observacoes": ""
   },
   {
@@ -731,9 +2414,39 @@
     "categoria": "Acompanhamentos",
     "tempo_preparo": "Não informado",
     "rendimento": "Não informado",
-    "tags_ingredientes": ["farinha de mandioca biju","farinha de milho flocada","manteiga","bacon","cebola","uva-passa preta","damasco","cenoura","oleaginosa","sal","pimenta","salsinha"],
-    "ingredientes": ["400 g de farinha de mandioca biju ou de milho flocada","100 g de manteiga","60 g de bacon","100 g de cebola","100 g de uvas-passas pretas","60 g de damasco","1 cenoura ralada","100 g de oleaginosas picadas","Q.B. de sal e pimenta","20 g de salsinha picada"],
-    "modo_preparo": ["1. Corte o bacon e a cebola em cubos bem pequenos.","2. Em uma panela, coloque a manteiga para derreter e frite o bacon e a cebola para dourarem.","3. Acrescente as uvas-passas, a cenoura e o damasco. Deixe fritar um pouco e tempere com sal.","4. Adicione a as farinhas, mexa até ficar soltinha, desligue o fogo e ajuste o sal.","5. Finalize com as oleaginosas torradas e a salsinha."],
+    "tags_ingredientes": [
+      "farinha de mandioca biju",
+      "farinha de milho flocada",
+      "manteiga",
+      "bacon",
+      "cebola",
+      "uva-passa preta",
+      "damasco",
+      "cenoura",
+      "oleaginosa",
+      "sal",
+      "pimenta",
+      "salsinha"
+    ],
+    "ingredientes": [
+      "400 g de farinha de mandioca biju ou de milho flocada",
+      "100 g de manteiga",
+      "60 g de bacon",
+      "100 g de cebola",
+      "100 g de uvas-passas pretas",
+      "60 g de damasco",
+      "1 cenoura ralada",
+      "100 g de oleaginosas picadas",
+      "Q.B. de sal e pimenta",
+      "20 g de salsinha picada"
+    ],
+    "modo_preparo": [
+      "1. Corte o bacon e a cebola em cubos bem pequenos.",
+      "2. Em uma panela, coloque a manteiga para derreter e frite o bacon e a cebola para dourarem.",
+      "3. Acrescente as uvas-passas, a cenoura e o damasco. Deixe fritar um pouco e tempere com sal.",
+      "4. Adicione a as farinhas, mexa até ficar soltinha, desligue o fogo e ajuste o sal.",
+      "5. Finalize com as oleaginosas torradas e a salsinha."
+    ],
     "observacoes": ""
   }
 ]
