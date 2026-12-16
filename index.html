@@ -101,8 +101,6 @@ main{margin:0}
 <a class="nav" href="tecnicas.html">Técnicas culinárias</a>
 <hr class="nav-sep">
 <button class="nav" id="add">+ Nova receita</button>
-<button class="nav" id="btn-gh">↑ Salvar no GitHub</button>
-<button class="nav" id="btn-settings">⚙ GitHub — config.</button>
 </aside>
 <main id="app"></main>
 <div id="cook" hidden></div>
@@ -112,7 +110,6 @@ main{margin:0}
 <script>
 const KEY="receitas-v1";
 const KEY_PHOTOS="receitas-fotos-v1";
-const KEY_GH="gh-config-v1";
 const RECIPES_JSON_URL="receitas.json";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
@@ -161,10 +158,7 @@ function draftBanner(){
   const n=data.filter(r=>r._draft).length;
   if(!n)return"";
   return`<div class="draft-banner"><span>${n} receita${n>1?"s":""} local${n>1?"is":""} não publicada${n>1?"s":""} — exporte ou salve no GitHub para persistir.</span>
-  <div class="draft-banner-btns"><button class="pill" id="banner-gh">↑ Salvar no GitHub</button></div></div>`;
-}
-function bindBanner(){
-  document.getElementById("banner-gh")?.addEventListener("click",ghSave);
+  </div>`;
 }
 
 function list(){
@@ -184,7 +178,6 @@ function list(){
   <div class="chips">${all.map(t=>chip(t,tags.has(t),"data-tag")).join("")}</div>`:""}
   <div class="grid">${found.map(r=>`<a class="card" href="#r/${encodeURIComponent(r.id)}">${photo(r)}<b>${esc(r.titulo)}${r._draft?`<span class="draft-badge">rascunho</span>`:""}</b><small>${esc(r.categoria)}</small></a>`).join("")}</div>
   ${found.length?"":"<p>Nenhuma receita encontrada. Ajuste a busca ou os filtros.</p>"}</div>`;
-  bindBanner();
 }
 
 function confeitariaList(){
@@ -195,7 +188,6 @@ function confeitariaList(){
   ${found.length?`<div class="grid">${found.map(r=>`<a class="card" href="#r/${encodeURIComponent(r.id)}">${photo(r)}<b>${esc(r.titulo)}${r._draft?`<span class="draft-badge">rascunho</span>`:""}</b><small>${esc(r.categoria)}</small></a>`).join("")}</div>`
   :`<div class="empty-state"><p>Nenhuma receita de confeitaria ainda.</p><button class="cta" id="add-conf">+ Adicionar receita de confeitaria</button></div>`}
   </div>`;
-  bindBanner();
   document.getElementById("add-conf")?.addEventListener("click",()=>form({tipo:"confeitaria"}));
 }
 
@@ -312,52 +304,11 @@ async function save(f,old){
   location.hash==="#r/"+encodeURIComponent(r.id)?route():location.hash="#r/"+encodeURIComponent(r.id);
 }
 
-function ghSettings(){
-  const cfg=JSON.parse(localStorage.getItem(KEY_GH)||"{}");
-  $("#dlg").innerHTML=`<form id="gh-form"><h3>Configurações GitHub</h3>
-  <label>Fine-grained PAT (token)<input name="token" type="password" value="${esc(cfg.token||"")}" placeholder="github_pat_…" autocomplete="off"></label>
-  <label>Owner (usuário ou organização)<input name="owner" value="${esc(cfg.owner||"")}" placeholder="seu-usuario"></label>
-  <label>Repositório<input name="repo" value="${esc(cfg.repo||"")}" placeholder="nome-do-repo"></label>
-  <label>Branch<input name="branch" value="${esc(cfg.branch||"main")}" placeholder="main"></label>
-  <p style="font-size:13px;color:var(--mut);margin-bottom:12px">O token precisa de permissão <b>Contents: Read and write</b> no repositório.</p>
-  <button class="cta" type="submit">Salvar configurações</button> <button type="button" class="pill" data-cancel>Cancelar</button></form>`;
-  $("#dlg form").onsubmit=e=>{
-    e.preventDefault();const f=e.target,v=n=>f.elements[n].value.trim();
-    localStorage.setItem(KEY_GH,JSON.stringify({token:v("token"),owner:v("owner"),repo:v("repo"),branch:v("branch")||"main"}));
-    toast("Configurações salvas.");$("#dlg").close();
-  };
-  $("#dlg").showModal();
-}
-
-async function ghSave(){
-  const cfg=JSON.parse(localStorage.getItem(KEY_GH)||"{}");
-  if(!cfg.token||!cfg.owner||!cfg.repo){toast("Configure o GitHub primeiro.");return ghSettings()}
-  const out=data.map(r=>{const c={...r};delete c._draft;return c});
-  const json=JSON.stringify(out,null,2);
-  const content=btoa(unescape(encodeURIComponent(json)));
-  toast("Enviando para o GitHub…");
-  try{
-    const url=`https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/receitas.json`;
-    const headers={Authorization:`Bearer ${cfg.token}`,Accept:"application/vnd.github+json","Content-Type":"application/json"};
-    const getRes=await fetch(url,{headers});
-    const sha=getRes.ok?(await getRes.json()).sha:undefined;
-    const putRes=await fetch(url,{method:"PUT",headers,body:JSON.stringify({message:"chore: atualizar receitas.json",content,branch:cfg.branch||"main",...(sha?{sha}:{})})});
-    if(!putRes.ok){const err=await putRes.json().catch(()=>({}));toast("Erro: "+(err.message||putRes.status))}
-    else{
-      data=data.map(r=>{const c={...r};delete c._draft;return c});
-      try{localStorage.setItem(KEY,JSON.stringify(data))}catch{}
-      toast("Salvo no GitHub ✓");
-      route();
-    }
-  }catch(e){toast("Falha na conexão: "+e.message)}
-}
 
 document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   const d=b.dataset;
   if(b.id==="add")form();
-  else if(b.id==="btn-gh")ghSave();
-  else if(b.id==="btn-settings")ghSettings();
   else if("cat" in d){cat=cat===d.cat?"":d.cat;list()}
   else if("tag" in d){tags.has(d.tag)?tags.delete(d.tag):tags.add(d.tag);list()}
   else if("mode" in d){mode=d.mode;list()}
