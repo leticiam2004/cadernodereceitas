@@ -2890,33 +2890,5 @@
     ],
     "observacoes": "Receita alternativa da professora.",
     "imagem": ""
-  },
-  {
-    "id": "c11-brigadeiro-caramelo-salgado",
-    "titulo": "Brigadeiro Caramelo Salgado",
-    "tipo": "confeitaria",
-    "categoria": "Docinhos de Festa",
-    "tempo_preparo": "Não informado",
-    "rendimento": "Não informado",
-    "tags_ingredientes": [
-      "leite condensado",
-      "açúcar",
-      "sal",
-      "manteiga"
-    ],
-    "ingredientes": [
-      "2 latas de leite condensado (790 g cada)",
-      "2 xícaras de açúcar",
-      "2 pitadas generosas de sal",
-      "1 colher (sopa) de manteiga"
-    ],
-    "modo_preparo": [
-      "1. Derreta o açúcar até caramelar.",
-      "2. Despeje o leite condensado, a manteiga e o sal.",
-      "3. Mexa até descolar do fundo da panela (95°C).",
-      "4. Deixe esfriar antes de bolear."
-    ],
-    "observacoes": "",
-    "imagem": ""
   }
 ]
