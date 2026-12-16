@@ -101,7 +101,6 @@ main{margin:0}
 <a class="nav" href="tecnicas.html">Técnicas culinárias</a>
 <hr class="nav-sep">
 <button class="nav" id="add">+ Nova receita</button>
-<button class="nav" id="btn-imgbb">📷 ImgBB — config.</button>
 </aside>
 <main id="app"></main>
 <div id="cook" hidden></div>
@@ -141,6 +140,8 @@ async function loadRecipesJson(){
     const local=saved.filter(r=>!jsonIds.has(r.id));
     // JSON = source of truth for all existing recipes; keep local photos; keep local-only recipes
     data=[...json.map(r=>({...r,imagem:photos(r.id)||r.imagem||""})),...local];
+    console.log("[load] json:",json.length,"| saved:",saved.length,"| KEY_PHOTOS ids:",Object.keys(photoStore));
+    console.log("[load] receitas com foto:",data.filter(r=>r.imagem).map(r=>r.id+":"+r.imagem.slice(0,60)));
     try{localStorage.setItem(KEY,JSON.stringify(data))}catch{}
     route();
   }catch{}
@@ -266,7 +267,7 @@ function form(r={}){
   ${field("observacoes","Observações",r.observacoes||"",2)}
   ${field("url",up?"URL da foto (já existe foto enviada)":"URL da foto",up?"":r.imagem||"")}
   <label>Ou envie um arquivo<input type="file" name="file" accept="image/*">
-  <small style="color:var(--mut);display:block;margin-top:4px">${localStorage.getItem(KEY_IMGBB)?"✓ ImgBB configurado — foto vai ser hospedada permanentemente":"Sem ImgBB: foto fica só no navegador. Configure em 📷 ImgBB — config. na sidebar."}</small></label>
+  <small style="color:var(--mut);display:block;margin-top:4px">${localStorage.getItem(KEY_IMGBB)?"✓ ImgBB configurado — foto permanente. <button type='button' id='btn-imgbb' style='font-size:12px;text-decoration:underline;color:var(--mut);background:none;border:0;cursor:pointer;padding:0'>alterar chave</button>":"Foto fica só nesse navegador. <button type='button' id='btn-imgbb' style='font-size:12px;text-decoration:underline;color:var(--text);background:none;border:0;cursor:pointer;padding:0'>Configurar ImgBB</button>"}</small></label>
   <label><input type="checkbox" name="remove"> Remover foto</label>
   <button class="cta">Salvar receita</button> <button type="button" class="pill" data-cancel>Cancelar</button></form>`;
   $("#dlg form").onsubmit=e=>{e.preventDefault();save(e.target,r)};
@@ -290,15 +291,19 @@ function imgbbSettings(){
 
 async function imgbbUpload(file){
   const key=localStorage.getItem(KEY_IMGBB);
+  console.log("[imgbb] key configurada:",!!key,"| arquivo:",file.name,file.size+"b");
   const b64url=await shrink(file);
-  if(!key)return b64url; // sem chave: usa base64 local
+  if(!key){console.log("[imgbb] sem chave → base64 local");return b64url;}
   const b64=b64url.split(",")[1];
   const fd=new FormData();fd.append("image",b64);
   toast("Enviando foto para ImgBB…");
   const res=await fetch(`https://api.imgbb.com/1/upload?key=${encodeURIComponent(key)}`,{method:"POST",body:fd});
+  console.log("[imgbb] resposta HTTP:",res.status);
   if(!res.ok)throw new Error("ImgBB retornou erro "+res.status);
   const json=await res.json();
+  console.log("[imgbb] resposta JSON:",json);
   if(!json.success)throw new Error(json.error?.message||"Falha no upload");
+  console.log("[imgbb] URL final:",json.data.display_url);
   return json.data.display_url;
 }
 
@@ -316,9 +321,16 @@ async function save(f,old){
   try{if(f.elements.file.files[0])imagem=await imgbbUpload(f.elements.file.files[0])}catch(e){return toast("Erro no upload: "+e.message)}
   if(f.elements.remove.checked)imagem="";
   const id=old.id||"r-"+Date.now();
-  // Persist photos separately to avoid bloating the main localStorage key
-  if(imagem&&imagem.startsWith("data:")){
-    try{const ph=JSON.parse(localStorage.getItem(KEY_PHOTOS)||"{}");ph[id]=imagem;localStorage.setItem(KEY_PHOTOS,JSON.stringify(ph))}catch{}
+  console.log("[save] id:",id,"| imagem:",imagem?.slice(0,80)||"(vazio)");
+  // Save any photo (base64 or URL) to KEY_PHOTOS so the merge always finds it
+  if(imagem){
+    try{const ph=JSON.parse(localStorage.getItem(KEY_PHOTOS)||"{}");ph[id]=imagem;localStorage.setItem(KEY_PHOTOS,JSON.stringify(ph));console.log("[save] KEY_PHOTOS atualizado para",id)}catch(e){console.error("[save] falha KEY_PHOTOS:",e)}
+    // If ImgBB URL and recipe already exists in JSON, persist to receitas.json via dev server
+    if(!imagem.startsWith("data:")&&old.id){
+      fetch("/save-photo",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,url:imagem})})
+        .then(r=>{if(r.ok){toast("Foto salva no JSON ✓");loadRecipesJson()}})
+        .catch(()=>{}); // silently ignore if not running server.py
+    }
   }else if(f.elements.remove.checked){
     try{const ph=JSON.parse(localStorage.getItem(KEY_PHOTOS)||"{}");delete ph[id];localStorage.setItem(KEY_PHOTOS,JSON.stringify(ph))}catch{}
   }
@@ -341,7 +353,7 @@ document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   const d=b.dataset;
   if(b.id==="add")form();
-  else if(b.id==="btn-imgbb")imgbbSettings();
+  else if(b.id==="btn-imgbb"){$("#dlg").close();imgbbSettings()}
   else if("cat" in d){cat=cat===d.cat?"":d.cat;list()}
   else if("tag" in d){tags.has(d.tag)?tags.delete(d.tag):tags.add(d.tag);list()}
   else if("mode" in d){mode=d.mode;list()}
