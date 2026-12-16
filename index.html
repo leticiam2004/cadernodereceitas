@@ -101,6 +101,7 @@ main{margin:0}
 <a class="nav" href="tecnicas.html">Técnicas culinárias</a>
 <hr class="nav-sep">
 <button class="nav" id="add">+ Nova receita</button>
+<button class="nav" id="btn-imgbb">📷 ImgBB — config.</button>
 </aside>
 <main id="app"></main>
 <div id="cook" hidden></div>
@@ -110,6 +111,7 @@ main{margin:0}
 <script>
 const KEY="receitas-v1";
 const KEY_PHOTOS="receitas-fotos-v1";
+const KEY_IMGBB="imgbb-key-v1";
 const RECIPES_JSON_URL="receitas.json";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
@@ -263,11 +265,41 @@ function form(r={}){
   ${field("modo","Modo de preparo (um passo por linha)",(r.modo_preparo||[]).join("\n"),6)}
   ${field("observacoes","Observações",r.observacoes||"",2)}
   ${field("url",up?"URL da foto (já existe foto enviada)":"URL da foto",up?"":r.imagem||"")}
-  <label>Ou envie um arquivo<input type="file" name="file" accept="image/*"></label>
+  <label>Ou envie um arquivo<input type="file" name="file" accept="image/*">
+  <small style="color:var(--mut);display:block;margin-top:4px">${localStorage.getItem(KEY_IMGBB)?"✓ ImgBB configurado — foto vai ser hospedada permanentemente":"Sem ImgBB: foto fica só no navegador. Configure em 📷 ImgBB — config. na sidebar."}</small></label>
   <label><input type="checkbox" name="remove"> Remover foto</label>
   <button class="cta">Salvar receita</button> <button type="button" class="pill" data-cancel>Cancelar</button></form>`;
   $("#dlg form").onsubmit=e=>{e.preventDefault();save(e.target,r)};
   $("#dlg").showModal();
+}
+
+function imgbbSettings(){
+  const key=localStorage.getItem(KEY_IMGBB)||"";
+  $("#dlg").innerHTML=`<form id="imgbb-form"><h3>ImgBB — hospedagem de fotos</h3>
+  <p style="font-size:13px;color:var(--mut);margin-bottom:12px">Crie uma conta gratuita em <b>imgbb.com</b>, vá em <b>API</b> e copie sua chave.</p>
+  <label>API Key<input name="key" value="${esc(key)}" placeholder="sua-chave-aqui" autocomplete="off"></label>
+  ${key?`<p style="font-size:13px;color:var(--mut);margin-top:8px">✓ Chave configurada. Deixe vazio para remover.</p>`:""}
+  <button class="cta" type="submit">Salvar</button> <button type="button" class="pill" data-cancel>Cancelar</button></form>`;
+  $("#dlg form").onsubmit=e=>{
+    e.preventDefault();const k=e.target.elements.key.value.trim();
+    if(k)localStorage.setItem(KEY_IMGBB,k);else localStorage.removeItem(KEY_IMGBB);
+    toast(k?"Chave ImgBB salva ✓":"Chave removida.");$("#dlg").close();
+  };
+  $("#dlg").showModal();
+}
+
+async function imgbbUpload(file){
+  const key=localStorage.getItem(KEY_IMGBB);
+  const b64url=await shrink(file);
+  if(!key)return b64url; // sem chave: usa base64 local
+  const b64=b64url.split(",")[1];
+  const fd=new FormData();fd.append("image",b64);
+  toast("Enviando foto para ImgBB…");
+  const res=await fetch(`https://api.imgbb.com/1/upload?key=${encodeURIComponent(key)}`,{method:"POST",body:fd});
+  if(!res.ok)throw new Error("ImgBB retornou erro "+res.status);
+  const json=await res.json();
+  if(!json.success)throw new Error(json.error?.message||"Falha no upload");
+  return json.data.display_url;
 }
 
 async function shrink(file){
@@ -281,7 +313,7 @@ async function save(f,old){
   const v=n=>f.elements[n].value.trim(),lines=n=>v(n).split("\n").map(s=>s.trim()).filter(Boolean);
   if(!v("titulo")||!v("categoria"))return toast("Preencha título e categoria.");
   let imagem=v("url")||((old.imagem||"").startsWith("data:")?old.imagem:"");
-  try{if(f.elements.file.files[0])imagem=await shrink(f.elements.file.files[0])}catch{return toast("Não consegui ler essa imagem. Tente JPG ou PNG.")}
+  try{if(f.elements.file.files[0])imagem=await imgbbUpload(f.elements.file.files[0])}catch(e){return toast("Erro no upload: "+e.message)}
   if(f.elements.remove.checked)imagem="";
   const id=old.id||"r-"+Date.now();
   // Persist photos separately to avoid bloating the main localStorage key
@@ -309,6 +341,7 @@ document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   const d=b.dataset;
   if(b.id==="add")form();
+  else if(b.id==="btn-imgbb")imgbbSettings();
   else if("cat" in d){cat=cat===d.cat?"":d.cat;list()}
   else if("tag" in d){tags.has(d.tag)?tags.delete(d.tag):tags.add(d.tag);list()}
   else if("mode" in d){mode=d.mode;list()}
